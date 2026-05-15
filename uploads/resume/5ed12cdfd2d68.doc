@@ -1,0 +1,31 @@
+  
+
+
+<html>
+  <head>
+  <title></title>
+  <style type='text/css'>
+   td { font-family: verdana, arial, Helvetica, sans-serif; font-size:11px; border: 1px solid  #fff;}
+   table { font-family: verdana, arial, Helvetica, sans-serif; font-size:11px; border: 1px none #fff;  BORDER-COLLAPSE: collapse;}
+   p {
+    color: #000000;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    line-height 100%; margin-top: 0; margin-bottom: 0;
+   }    
+    hr.hrd {
+      border-top: 1px dashed #545047;
+      color: #fff;
+      background-color: #fff;
+      height: 2px;
+    }
+   }
+  </style>   
+  </head> 
+  <body leftmargin='0' topmargin='0' marginwidth='0' marginheight='0'>
+  
+  <table border=0 cellpadding=0 cellspacing=0 width='100%'>
+    <tr>                                      
+    <td valign='top'>           
+            <table border='0' cellpadding='2' cellspacing='2' width='100%'>
+            <tr><td colspan='2'><b><font size=3 face='Arial'><span id='applicantname'>Jayaseelan  Ayyasamy</span></font></b><br><div id='contactinfo'>East street,Namakkal<br>Tamil nadu, India <br>Cellphone No.: +919600197299<br>Email Add: <a href='mailto:jjeevajayaseelan@gmail.com'>jjeevajayaseelan@gmail.com</a><br><b>Current Location:</b> Philippines<br><b>Avai

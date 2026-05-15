@@ -1,0 +1,1062 @@
+[22-Jan-2026 11:00:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[22-Jan-2026 11:00:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[22-Jan-2026 11:00:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[22-Jan-2026 11:00:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[22-Jan-2026 11:00:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[22-Jan-2026 11:00:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 11:00:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[22-Jan-2026 11:03:59 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[22-Jan-2026 11:03:59 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[22-Jan-2026 11:03:59 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[22-Jan-2026 11:03:59 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[22-Jan-2026 11:03:59 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[22-Jan-2026 11:03:59 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:03:59 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[22-Jan-2026 11:11:14 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[22-Jan-2026 11:11:14 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[22-Jan-2026 11:11:14 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[22-Jan-2026 11:11:14 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[22-Jan-2026 11:11:14 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[22-Jan-2026 11:11:14 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 11:11:14 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[22-Jan-2026 12:36:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[22-Jan-2026 12:36:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[22-Jan-2026 12:36:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[22-Jan-2026 12:36:55 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[22-Jan-2026 12:36:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[22-Jan-2026 12:36:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 12:36:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[22-Jan-2026 12:37:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[22-Jan-2026 12:37:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[22-Jan-2026 12:37:25 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[22-Jan-2026 12:37:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[22-Jan-2026 12:37:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[22-Jan-2026 12:37:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 12:37:25 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[22-Jan-2026 12:37:42 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[22-Jan-2026 12:37:42 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[22-Jan-2026 12:37:42 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[22-Jan-2026 12:37:42 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[22-Jan-2026 12:37:42 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[22-Jan-2026 12:37:42 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[22-Jan-2026 12:37:42 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[23-Jan-2026 10:16:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[23-Jan-2026 10:16:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[23-Jan-2026 10:16:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[23-Jan-2026 10:16:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[23-Jan-2026 10:16:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[23-Jan-2026 10:16:39 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[23-Jan-2026 10:16:39 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[23-Jan-2026 10:16:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[23-Jan-2026 10:16:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[23-Jan-2026 10:16:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[23-Jan-2026 10:16:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[23-Jan-2026 10:16:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[23-Jan-2026 10:16:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[23-Jan-2026 10:16:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[23-Jan-2026 10:16:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[23-Jan-2026 10:16:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:26:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:26:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:26:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:26:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:26:38 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:26:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:26:55 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:07 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:27:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:12 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:18 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:27:18 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:18 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:18 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:18 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:18 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:18 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:27:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:26 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:30 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:30 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:27:30 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:30 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:30 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:30 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:30 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:27:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:35 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:27:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:27:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:27:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:27:51 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:27:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:27:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:28:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:28:16 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:28:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:28:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:28:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:28:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:28:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:30:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:30:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:30:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:30:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:30:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:30:38 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:30:38 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:30:49 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:30:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:30:49 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:30:49 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 10:30:49 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:30:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:30:49 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:30:49 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:49 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:30:49 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:30:50 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:30:50 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:30:50 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:50 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:30:50 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:31:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 10:31:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 10:31:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 10:31:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[24-Jan-2026 10:31:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 10:31:02 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 10:31:02 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 12:10:37 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[24-Jan-2026 12:10:37 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[24-Jan-2026 12:10:37 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[24-Jan-2026 12:10:37 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[24-Jan-2026 12:10:37 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[24-Jan-2026 12:10:37 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[24-Jan-2026 12:10:37 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:22 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:22 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:22 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:22 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:22 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:22 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:22 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:27 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:27 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:27 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:27 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:27 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:27 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:27 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:28 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:28 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:28 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:28 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:28 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:28 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:28 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:29 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:40 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:40 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:45 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:45 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:45 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:45 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:45 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:45 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:45 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:48 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:48 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:48 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:48 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:48 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:24:48 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:48 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:24:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:24:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:24:51 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:24:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:24:51 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:24:51 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:26:54 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:26:54 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:26:54 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:26:55 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:26:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:26:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:26:58 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:26:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:26:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:26:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:26:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:26:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:27:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:27:02 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:27:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:27:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:27:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:27:02 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:02 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[26-Jan-2026 06:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[26-Jan-2026 06:27:07 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[26-Jan-2026 06:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[26-Jan-2026 06:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[26-Jan-2026 06:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[26-Jan-2026 06:27:07 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[26-Jan-2026 06:27:07 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[27-Jan-2026 11:22:09 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[27-Jan-2026 11:22:09 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[27-Jan-2026 11:22:09 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[27-Jan-2026 11:22:09 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[27-Jan-2026 11:22:09 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[27-Jan-2026 11:22:09 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:09 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[27-Jan-2026 11:22:13 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[27-Jan-2026 11:22:13 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[27-Jan-2026 11:22:13 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[27-Jan-2026 11:22:13 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[27-Jan-2026 11:22:13 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:13 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[27-Jan-2026 11:22:13 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[27-Jan-2026 11:22:20 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[27-Jan-2026 11:22:20 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[27-Jan-2026 11:22:20 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[27-Jan-2026 11:22:20 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[27-Jan-2026 11:22:20 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[27-Jan-2026 11:22:20 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:20 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[27-Jan-2026 11:22:33 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[27-Jan-2026 11:22:33 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[27-Jan-2026 11:22:33 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[27-Jan-2026 11:22:33 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[27-Jan-2026 11:22:33 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[27-Jan-2026 11:22:33 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:33 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[27-Jan-2026 11:22:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[27-Jan-2026 11:22:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[27-Jan-2026 11:22:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[27-Jan-2026 11:22:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[27-Jan-2026 11:22:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[27-Jan-2026 11:22:39 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[27-Jan-2026 11:22:39 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[29-Jan-2026 08:38:32 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[29-Jan-2026 08:38:32 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[29-Jan-2026 08:38:32 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[29-Jan-2026 08:38:32 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[29-Jan-2026 08:38:32 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[29-Jan-2026 08:38:32 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 08:38:32 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[29-Jan-2026 22:18:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[29-Jan-2026 22:18:16 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[29-Jan-2026 22:18:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[29-Jan-2026 22:18:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[29-Jan-2026 22:18:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[29-Jan-2026 22:18:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[29-Jan-2026 22:18:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[02-Feb-2026 06:35:11 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[02-Feb-2026 06:35:11 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[02-Feb-2026 06:35:11 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[02-Feb-2026 06:35:11 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[02-Feb-2026 06:35:11 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[02-Feb-2026 06:35:11 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 06:35:11 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[02-Feb-2026 08:02:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[02-Feb-2026 08:02:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[02-Feb-2026 08:02:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[02-Feb-2026 08:02:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[02-Feb-2026 08:02:47 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[02-Feb-2026 08:02:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 08:02:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[02-Feb-2026 10:09:36 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[02-Feb-2026 10:09:36 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[02-Feb-2026 10:09:36 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[02-Feb-2026 10:09:36 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[02-Feb-2026 10:09:36 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[02-Feb-2026 10:09:36 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 10:09:36 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[02-Feb-2026 19:00:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[02-Feb-2026 19:00:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[02-Feb-2026 19:00:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[02-Feb-2026 19:00:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[02-Feb-2026 19:00:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[02-Feb-2026 19:00:47 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[02-Feb-2026 19:00:47 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[07-Feb-2026 10:43:00 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[07-Feb-2026 10:43:00 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[07-Feb-2026 10:43:00 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[07-Feb-2026 10:43:00 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[07-Feb-2026 10:43:00 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[07-Feb-2026 10:43:00 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[07-Feb-2026 10:43:00 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[08-Feb-2026 08:32:31 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[08-Feb-2026 08:32:31 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[08-Feb-2026 08:32:31 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[08-Feb-2026 08:32:32 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[08-Feb-2026 08:32:32 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[08-Feb-2026 08:32:32 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[08-Feb-2026 08:32:32 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[08-Feb-2026 08:32:33 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[08-Feb-2026 08:32:33 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[08-Feb-2026 08:32:33 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[08-Feb-2026 08:32:34 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[08-Feb-2026 08:32:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[08-Feb-2026 08:32:34 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[08-Feb-2026 08:32:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[08-Feb-2026 08:32:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[08-Feb-2026 08:32:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[12-Feb-2026 12:42:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[12-Feb-2026 12:42:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[12-Feb-2026 12:42:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[12-Feb-2026 12:42:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[12-Feb-2026 12:42:38 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[12-Feb-2026 12:42:38 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[12-Feb-2026 12:42:38 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[13-Feb-2026 05:54:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[13-Feb-2026 05:54:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[13-Feb-2026 05:54:39 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[13-Feb-2026 05:54:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[13-Feb-2026 05:54:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[13-Feb-2026 05:54:39 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[13-Feb-2026 05:54:39 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[28-Feb-2026 11:14:34 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[28-Feb-2026 11:14:34 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[28-Feb-2026 11:14:34 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[28-Feb-2026 11:14:34 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[28-Feb-2026 11:14:34 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[28-Feb-2026 11:14:34 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[28-Feb-2026 11:14:34 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[01-Mar-2026 11:15:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[01-Mar-2026 11:15:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 27
+[01-Mar-2026 11:15:25 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 28
+[01-Mar-2026 11:15:25 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[01-Mar-2026 11:15:25 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 191
+[01-Mar-2026 11:15:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 9
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 10
+[01-Mar-2026 11:15:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 188
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 217
+[01-Mar-2026 11:15:26 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 171
+[01-Mar-2026 11:15:26 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/action.php on line 172
+[01-Mar-2026 11:15:26 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/action.php on line 173
+[12-Mar-2026 06:51:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 06:51:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 06:51:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 06:51:47 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 06:51:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 06:51:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 06:52:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 11:59:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 11:59:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 11:59:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 12:00:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 12:00:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 12:00:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 12:00:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[12-Mar-2026 12:00:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:00:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:01:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:01:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:01:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:02:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:02:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:02:16 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[12-Mar-2026 12:02:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:18:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:18:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:19:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:19:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:19:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:19:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:19:23 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:20:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:20:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:20:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:21:02 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:21:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:21:14 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Mar-2026 11:21:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 12:22:16 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[16-Mar-2026 12:22:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[16-Mar-2026 12:22:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[16-Mar-2026 12:22:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[16-Mar-2026 12:22:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[16-Mar-2026 12:22:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[16-Mar-2026 12:22:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[16-Mar-2026 13:11:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Mar-2026 00:05:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Mar-2026 00:05:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Mar-2026 00:05:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 05:07:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 05:07:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 05:07:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 05:07:23 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 05:07:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 05:07:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 05:07:39 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:16:39 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 06:16:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:16:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:16:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:16:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:17:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:17:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:17:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 06:17:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:17:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:17:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:18:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:18:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:18:16 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:18:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 06:19:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:19:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:19:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:19:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:19:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:19:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:21:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:21:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:22:04 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:22:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 06:22:16 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:22:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:22:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:26:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Mar-2026 06:27:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:27:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:27:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:27:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:27:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[19-Mar-2026 06:27:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:14:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:14:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:15:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:16:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:16:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:16:12 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:27:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:27:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:27:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:27:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:27:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:27:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:27:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:48:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 06:48:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:48:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:48:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:48:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:48:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 06:48:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 07:15:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 07:15:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 07:16:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[26-Mar-2026 07:16:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 07:16:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 07:16:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[26-Mar-2026 07:16:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 06:41:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[02-Apr-2026 06:41:39 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 06:41:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 06:41:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 06:41:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 06:41:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 06:42:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 18:30:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[02-Apr-2026 18:31:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 18:31:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 18:31:12 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 18:31:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 18:31:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[02-Apr-2026 18:31:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[04-Apr-2026 21:49:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[04-Apr-2026 21:49:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[04-Apr-2026 21:49:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[04-Apr-2026 21:49:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[04-Apr-2026 21:49:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[04-Apr-2026 21:49:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[04-Apr-2026 21:49:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 04:13:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 04:13:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:55:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:55:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:55:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:55:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:55:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:55:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[08-Apr-2026 11:56:04 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-Apr-2026 07:29:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:31:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[15-Apr-2026 11:35:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:16:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:00 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:16 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[17-Apr-2026 09:17:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:35:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:35:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:35:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:35:47 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:35:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:35:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[19-Apr-2026 21:36:00 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[20-Apr-2026 13:09:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[20-Apr-2026 13:09:50 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[20-Apr-2026 13:09:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[20-Apr-2026 13:09:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[20-Apr-2026 13:10:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[20-Apr-2026 13:10:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[20-Apr-2026 13:10:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 32
+[22-Apr-2026 08:44:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[22-Apr-2026 08:44:14 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[22-Apr-2026 08:44:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[22-Apr-2026 08:44:23 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[22-Apr-2026 08:44:28 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[22-Apr-2026 08:44:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[22-Apr-2026 08:44:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[25-Apr-2026 14:28:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[25-Apr-2026 14:28:12 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[25-Apr-2026 14:28:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:47:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:47:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:47:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:47:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:47:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:47:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[29-Apr-2026 07:48:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:27:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:27:45 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:27:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:27:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:27:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:28:02 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[30-Apr-2026 19:28:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:32 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:47 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[06-May-2026 12:32:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:47 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:55 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:03:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:04 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:09 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23
+[13-May-2026 11:04:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/db.php on line 23

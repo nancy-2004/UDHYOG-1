@@ -1,0 +1,410 @@
+{\rtf1\ansi\ansicpg1252\uc1\deff0\stshfdbch0\stshfloch0\stshfhich0\stshfbi0\deflang1033\deflangfe1033{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f36\froman\fcharset238\fprq2 Times New Roman CE;}
+{\f37\froman\fcharset204\fprq2 Times New Roman Cyr;}{\f39\froman\fcharset161\fprq2 Times New Roman Greek;}{\f40\froman\fcharset162\fprq2 Times New Roman Tur;}{\f41\froman\fcharset177\fprq2 Times New Roman (Hebrew);}
+{\f42\froman\fcharset178\fprq2 Times New Roman (Arabic);}{\f43\froman\fcharset186\fprq2 Times New Roman Baltic;}{\f44\froman\fcharset163\fprq2 Times New Roman (Vietnamese);}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;
+\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;
+\red128\green128\blue128;\red192\green192\blue192;}{\stylesheet{\ql \li0\ri0\widctlpar\aspalpha\aspnum\faauto\adjustright\rin0\lin0\itap0 \fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 \snext0 Normal;}{\*\cs10 \additive \ssemihidden 
+Default Paragraph Font;}{\*\ts11\tsrowd\trftsWidthB3\trpaddl108\trpaddr108\trpaddfl3\trpaddft3\trpaddfb3\trpaddfr3\trcbpat1\trcfpat1\tscellwidthfts0\tsvertalt\tsbrdrt\tsbrdrl\tsbrdrb\tsbrdrr\tsbrdrdgl\tsbrdrdgr\tsbrdrh\tsbrdrv 
+\ql \li0\ri0\widctlpar\aspalpha\aspnum\faauto\adjustright\rin0\lin0\itap0 \fs20\lang1024\langfe1024\cgrid\langnp1024\langfenp1024 \snext11 \ssemihidden Normal Table;}}{\*\listtable{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0
+\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid138347481}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0
+\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid278607467}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid607857737}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0
+\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid629945346}{\list\listtemplateid-389393566\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1
+\levelspace0\levelindent0{\leveltext\leveltemplateid-1351943738\'01\'00;}{\levelnumbers\'01;}\fbias0 \fi-360\li1785\jclisttab\tx1785\lin1785 }{\listlevel\levelnfc4\levelnfcn4\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0
+{\leveltext\leveltemplateid67698713\'02\'01.;}{\levelnumbers\'01;}\fi-360\li2505\jclisttab\tx2505\lin2505 }{\listlevel\levelnfc2\levelnfcn2\leveljc2\leveljcn2\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid67698715
+\'02\'02.;}{\levelnumbers\'01;}\fi-180\li3225\jclisttab\tx3225\lin3225 }{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid67698703\'02\'03.;}{\levelnumbers\'01;}\fi-360\li3945
+\jclisttab\tx3945\lin3945 }{\listlevel\levelnfc4\levelnfcn4\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid67698713\'02\'04.;}{\levelnumbers\'01;}\fi-360\li4665\jclisttab\tx4665\lin4665 }{\listlevel
+\levelnfc2\levelnfcn2\leveljc2\leveljcn2\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid67698715\'02\'05.;}{\levelnumbers\'01;}\fi-180\li5385\jclisttab\tx5385\lin5385 }{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\leveltemplateid67698703\'02\'06.;}{\levelnumbers\'01;}\fi-360\li6105\jclisttab\tx6105\lin6105 }{\listlevel\levelnfc4\levelnfcn4\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace0
+\levelindent0{\leveltext\leveltemplateid67698713\'02\'07.;}{\levelnumbers\'01;}\fi-360\li6825\jclisttab\tx6825\lin6825 }{\listlevel\levelnfc2\levelnfcn2\leveljc2\leveljcn2\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext
+\leveltemplateid67698715\'02\'08.;}{\levelnumbers\'01;}\fi-180\li7545\jclisttab\tx7545\lin7545 }{\listname ;}\listid766118944}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold
+\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid830100179}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0
+\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid969163921}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1014695926}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext
+\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1054892951}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext
+\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1091048650}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext
+\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1493527714}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext
+\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1588922173}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext
+\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1858497008}{\list\listtemplateid992773660\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext
+\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }{\listname ;}\listid1908953671}}{\*\listoverridetable{\listoverride\listid138347481\listoverridecount0\ls1}{\listoverride\listid138347481\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0
+\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls2}{\listoverride\listid138347481\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0
+\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls3}{\listoverride\listid138347481\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0
+\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls4}{\listoverride\listid138347481\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0
+\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls5}{\listoverride\listid1054892951\listoverridecount0\ls6}{\listoverride\listid1054892951
+\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls7}{\listoverride\listid1054892951
+\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls8}{\listoverride\listid1493527714
+\listoverridecount0\ls9}{\listoverride\listid1493527714\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers
+\'01;}\f0\fbias0 }}\ls10}{\listoverride\listid1014695926\listoverridecount0\ls11}{\listoverride\listid629945346\listoverridecount0\ls12}{\listoverride\listid629945346\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0
+\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls13}{\listoverride\listid629945346\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0
+\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls14}{\listoverride\listid629945346\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0
+\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls15}{\listoverride\listid629945346\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0
+\leveljcn0\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls16}{\listoverride\listid629945346\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0
+\leveljcn0\levelfollow0\levelstartat7\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls17}{\listoverride\listid1091048650\listoverridecount0\ls18}{\listoverride\listid1091048650\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls19}{\listoverride\listid1091048650\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls20}{\listoverride\listid1091048650\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls21}{\listoverride\listid1091048650\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls22}{\listoverride\listid969163921\listoverridecount0\ls23}
+{\listoverride\listid1858497008\listoverridecount0\ls24}{\listoverride\listid1858497008\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls25}{\listoverride\listid1858497008\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls26}{\listoverride\listid1858497008\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls27}{\listoverride\listid1858497008\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls28}{\listoverride\listid1858497008\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat7\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls29}{\listoverride\listid1908953671\listoverridecount0\ls30}{\listoverride\listid278607467\listoverridecount0\ls31}{\listoverride\listid278607467\listoverridecount1{\lfolevel\listoverrideformat
+{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls32}{\listoverride\listid278607467\listoverridecount1{\lfolevel\listoverrideformat
+{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls33}{\listoverride\listid278607467\listoverridecount1{\lfolevel\listoverrideformat
+{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls34}{\listoverride\listid278607467\listoverridecount1{\lfolevel\listoverrideformat
+{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls35}{\listoverride\listid278607467\listoverridecount1{\lfolevel\listoverrideformat
+{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat7\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls36}{\listoverride\listid1588922173\listoverridecount0\ls37}
+{\listoverride\listid830100179\listoverridecount0\ls38}{\listoverride\listid830100179\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls39}{\listoverride\listid830100179\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls40}{\listoverride\listid830100179\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls41}{\listoverride\listid830100179\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls42}{\listoverride\listid830100179\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat7\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls43}{\listoverride\listid607857737\listoverridecount0\ls44}{\listoverride\listid607857737\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls45}{\listoverride\listid607857737\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls46}{\listoverride\listid607857737\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f0\fbias0 }}\ls47}{\listoverride\listid766118944\listoverridecount0\ls48}}{\*\rsidtbl \rsid199702\rsid609650\rsid613662\rsid741881\rsid787240
+\rsid1063039\rsid1526596\rsid1530786\rsid1602456\rsid1649010\rsid2305727\rsid2365799\rsid2374921\rsid2441479\rsid2495825\rsid2520248\rsid2647092\rsid2697437\rsid2893656\rsid3214226\rsid3409823\rsid3810801\rsid3941808\rsid4326611\rsid4554178\rsid4601198
+\rsid4615738\rsid4816705\rsid4925613\rsid5203874\rsid5253559\rsid5466710\rsid5505055\rsid5529946\rsid5706144\rsid5907471\rsid5976408\rsid6102789\rsid6515447\rsid6630132\rsid6828269\rsid6957801\rsid6962951\rsid7160474\rsid7281818\rsid7294262\rsid7489777
+\rsid7619295\rsid7621722\rsid7622030\rsid7696016\rsid7762934\rsid8081082\rsid8346527\rsid8353547\rsid8720821\rsid8942275\rsid9010058\rsid9048634\rsid9055870\rsid9124027\rsid9130030\rsid9130191\rsid9596080\rsid9639086\rsid9849460\rsid9980624\rsid10102804
+\rsid10168285\rsid10171341\rsid10187130\rsid10234696\rsid10686695\rsid10707334\rsid10844305\rsid11147123\rsid11296336\rsid11480297\rsid11685688\rsid11947615\rsid12215223\rsid12604279\rsid12672871\rsid12739421\rsid12809971\rsid12941660\rsid12981590
+\rsid13376702\rsid13586275\rsid13963897\rsid14096720\rsid14120462\rsid14313578\rsid14363987\rsid14428736\rsid14515686\rsid14683904\rsid15286506\rsid15471278\rsid15759114\rsid15795114\rsid16007165\rsid16412333\rsid16541143\rsid16735511}
+{\*\generator Microsoft Word 10.0.2627;}{\info{\author Anson Thomas}{\operator Anson Thomas}{\creatim\yr2008\mo7\dy19\min12}{\revtim\yr2008\mo12\dy5\hr23\min15}{\version156}{\edmins271}{\nofpages6}{\nofwords1275}{\nofchars7272}{\*\company Kannayath}
+{\nofcharsws8530}{\vern16437}}\widowctrl\ftnbj\aenddoc\noxlattoyen\expshrtn\noultrlspc\dntblnsbdb\nospaceforul\hyphcaps0\horzdoc\dghspace120\dgvspace120\dghorigin1701\dgvorigin1984\dghshow0\dgvshow3
+\jcompress\viewkind1\viewscale100\nolnhtadjtbl\rsidroot5253559 \fet0\sectd \linex0\pgbrdropt32\pgbrdrt\brdrdb\brdrw10\brsp480 \pgbrdrl\brdrdb\brdrw10\brsp480 \pgbrdrb\brdrdb\brdrw10\brsp480 \pgbrdrr\brdrdb\brdrw10\brsp480 
+\sectdefaultcl\sectrsid8346527\sftnbj {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang {\pntxta .}}{\*\pnseclvl2\pnucltr\pnstart1\pnindent720\pnhang {\pntxta .}}{\*\pnseclvl3\pndec\pnstart1\pnindent720\pnhang {\pntxta .}}{\*\pnseclvl4
+\pnlcltr\pnstart1\pnindent720\pnhang {\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}{\*\pnseclvl6\pnlcltr\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang {\pntxtb (}
+{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}\pard\plain \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid9639086 
+\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\fs28\insrsid9639086\charrsid9639086 Anson K Thomas\tab }{\b\fs28\insrsid7621722 \tab \tab \tab \tab \tab \tab \tab \tab \tab }{\b\fs20\insrsid7621722\charrsid9639086 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid9639086 {\b\fs20\insrsid7621722 Mail     :  }{\i\fs20\insrsid7621722  }{\fs20\insrsid7621722 ansonkthomas@gmail.com}{\i\fs20\insrsid7621722 
+\par }{\b\fs20\insrsid7621722 Mobile :   }{\fs20\insrsid7621722 9744}{\fs20\insrsid8346527  }{\fs20\insrsid7621722 830360}{\i\fs20\insrsid7621722 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\i\fs20\insrsid7621722 
+\par }{\b\fs22\ul\insrsid7621722 Profile
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid4601198 {\fs22\insrsid7621722 Developer}{\fs22\insrsid8346527  }{\fs22\insrsid7621722  }{\fs22\insrsid8346527  }{\fs22\insrsid7621722 with }{\fs22\insrsid15795114 2 year}{\fs22\insrsid7621722 
+ experience in Web Application development. Past }{\fs22\insrsid2697437 2 years}{\fs22\insrsid7621722  in }{\fs22\insrsid8346527 coding }{\fs22\insrsid7621722 
+ and design of  databases for custom applications.  Strong inter-personal skills; allowing good communication at all levels. Able to prioritize and complete given tasks within strict deadlines whilst maintaining high standards. Experienced in all aspects 
+of the PHP, XSL, XML and MySQL development life cycle.
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\ul\insrsid7621722 
+\par }{\b\fs22\insrsid7621722\charrsid5706144 Skills:}{\fs22\insrsid7621722\charrsid5706144   }{\fs22\insrsid5706144\charrsid5706144 
+\par }{\fs22\insrsid5706144       }{\fs22\insrsid7621722 Systems Analysis, Design, Programming and Testing, Open Sources }{\fs22\insrsid8346527 Customization (}{\fs22\insrsid7621722 Specialized in CRE Loaded Pro)
+\par }{\b\fs20\insrsid5706144 
+\par }{\b\insrsid5706144\charrsid10234696 Development Enviornment}{\b\fs20\insrsid5706144\charrsid5706144 :}{\b\fs20\insrsid7621722 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid4601198 {\b\fs20\insrsid5706144        }{\fs20\insrsid5706144 PHP, HTML, JavaScript,}{\fs20\insrsid2374921  Ajax}{\fs20\insrsid5466710 ,}{\fs20\insrsid5706144  XML, XSLT,}{
+\fs20\insrsid9596080\charrsid9596080  }{\fs20\insrsid9596080 My-SQL , }{\fs20\insrsid3409823 Macromedia Dream viewer}{\fs20\insrsid4601198 ,}{\fs20\insrsid3409823  ,}{\fs20\insrsid9596080 Joomla
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs20\insrsid7621722 
+\par }{\b\fs22\insrsid7621722 EDUCATION:
+\par }\pard \ql \li-450\ri-360\nowidctlpar\faauto\rin-360\lin-450\itap0\pararsid1530786 {\fs22\insrsid1530786         }{\fs22\insrsid7621722 BTech in Computer Science, Mahatma Gandhi University}{\fs22\insrsid1530786 , India        \tab              }{
+\fs22\insrsid7621722 2002-2006        65%
+\par }\pard \ql \li0\ri-540\nowidctlpar\faauto\rin-540\lin0\itap0\pararsid1530786 {\fs22\insrsid7621722 Higher Secondary, Board of Higher Secondary Examin}{\fs22\insrsid1530786 ation, Govt of Kerala        }{\fs22\insrsid7621722 2000-2002        }{
+\fs22\insrsid1530786 75%}{\fs22\insrsid7621722 
+\par }\pard \ql \li0\ri-360\nowidctlpar\faauto\rin-360\lin0\itap0\pararsid13586275 {\fs22\insrsid7621722 Secondary School Leaving }{\fs22\insrsid8346527 Certificate (}{\fs22\insrsid7621722 SSLC)                             }{\fs22\insrsid13586275 
+                            }{\fs22\insrsid7621722 2000                 85%
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs22\insrsid7621722 
+\par }{\b\insrsid7621722 EXPERIENCE
+\par 
+\par }{\b\fs22\insrsid7621722 Chirayil Infoteckh Pvt Ltd\tab \tab \tab \tab 2006/12/18  \endash   Till
+\par }{\b\fs22\insrsid9124027 
+\par }{\b\fs22\insrsid9124027\charrsid9124027 http://www.chirayil.biz
+\par }{\fs22\insrsid15759114 Chirayil Infoteckh }{\fs22\insrsid7621722 provides high-quality information technology solutions to corporations}{\fs22\insrsid9124027  since 1997}{\fs22\insrsid7621722 . As a member of }{\fs22\insrsid15759114 development}{
+\fs22\insrsid7621722  team, responsible for}{\fs22\insrsid15759114  developing and}{\fs22\insrsid7621722  installation}{\fs22\insrsid15759114  of web applications according to the client requirements.}{\fs22\insrsid7621722 
+\par }{\b\insrsid16412333 
+\par }{\b\insrsid7621722 PROJECT DETAILS
+\par }{\b\fs22\insrsid7621722 
+\par }{\b\fs22\ul\insrsid7621722 OASIS System(Training Project)
+\par }{\b\fs22\insrsid7621722 Duration               :}{\fs22\insrsid7621722  1 Months
+\par }{\b\fs22\insrsid7621722 Group Members  : }{\fs22\insrsid7621722 3}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 OASIS is an HR Management Application developed for the own usage of Chirayil Infoteckh Pvt Ltd. The purpose of this application is to manage all the employee details in the company .
+\par The main components are 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls6\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls6\rin0\lin1800\itap0\pararsid9130191 {\fs22\insrsid7621722 
+Punch In Punch Out Timecard system
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls7\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls7\rin0\lin1800\itap0\pararsid9130191 {\fs22\insrsid7621722 
+Leave Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1845\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls8\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls8\rin0\lin1845\itap0\pararsid9130191 {\fs22\insrsid7621722 
+Peer Review Management 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1845\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls8\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls8\rin0\lin1845\itap0\pararsid9130191 {\fs22\insrsid7621722 
+Salary Management
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid7621722 Responsibilities}{\fs22\insrsid7621722 :
+\par 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls9\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls9\rin0\lin1785\itap0\pararsid5253559 {\fs22\insrsid7621722 
+Punch In Punch Out Timecard system
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls10\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls10\rin0\lin1785\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Leave Management system
+\par }\pard \ql \li1425\ri0\nowidctlpar\faauto\rin0\lin1425\itap0 {\fs22\insrsid7621722 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\i\fs22\insrsid7621722 Environment:\tab }{\fs20\insrsid7621722 My-SQL, PHP, JavaScript}{\b\fs22\insrsid7621722 
+\par }{\b\fs22\ul\insrsid7621722 Mangalam Daily News Portal
+\par }{\b\fs22\insrsid7621722 
+\par URL                      :  }{\fs22\insrsid7621722 www.mangalam.com}{\b\fs22\insrsid7621722 \tab \tab \tab \tab \tab \tab   \tab \tab 
+\par Duration               :}{\fs22\insrsid7621722  9 Months
+\par }{\b\fs22\insrsid7621722 Group Members  : }{\fs22\insrsid7621722 4}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 Mangalam Daily News Portal is}{\fs22\insrsid9130191  a Content Management System}{\fs22\insrsid8942275 (CMS)}{\fs22\insrsid7621722  developed in the mother tounge language \lquote Malayalam\rquote . Th
+e key feature is that , the software is having all the major functioning in the current online portal strategy. And also the portal is having English version too
+\par The main components are 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls11\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls11\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 News Management
+\par }\pard \ql \li1470\ri0\nowidctlpar\faauto\rin0\lin1470\itap0 {\fs22\insrsid7621722            1. Daily News 
+\par            2. Classified News
+\par            3. Horoscope News
+\par            4. Obituary News
+\par           5. Publication
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls12\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls12\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Polling Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls13\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls13\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Blogging Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls14\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls14\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Shopping Cart(CreLoadedPro)
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 5\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls15\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls15\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Forum Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 6\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls16\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls16\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Image Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 7\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls17\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls17\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Advertisement Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 8\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls17\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls17\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Archive Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 9\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls17\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls17\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 English Version
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 10\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls17\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls17\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Managing the news XMLs and Databases
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid7621722 Responsibilities}{\fs22\insrsid7621722 :
+\par 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1800{\*\pn \pnlvlbody\ilvl0\ls18\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls18\rin0\lin1800\itap0\pararsid5253559 {
+\fs22\insrsid7621722 XSL Transformation for user side.
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1800{\*\pn \pnlvlbody\ilvl0\ls19\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls19\rin0\lin1800\itap0\pararsid5253559 {
+\fs22\insrsid7621722 XML creation for news using PHP.
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1800{\*\pn \pnlvlbody\ilvl0\ls20\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls20\rin0\lin1800\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Customized the Open Source Word Press for sending readers comments for each news.
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1800{\*\pn \pnlvlbody\ilvl0\ls21\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls21\rin0\lin1800\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Customized an Open Source for polling purpose.
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 5\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1800{\*\pn \pnlvlbody\ilvl0\ls22\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls22\rin0\lin1800\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Customized the Open Source CRE Loaded Pro for shopping cart in news paper
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 6\tab}}\pard \ql \fi-360\li1800\ri0\nowidctlpar\tx1800{\*\pn \pnlvlbody\ilvl0\ls22\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls22\rin0\lin1800\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Admin side components for upload and manage the Daily, Obituary, Matrimonial, Classifieds, Publication, Horoscope and Exchange rate news 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs22\insrsid7621722 \tab 
+\par }{\i\fs22\insrsid7621722 
+\par Environment:\tab }{\fs20\insrsid7621722 My-SQL, XSL, XML, PHP, JavaScript
+\par 
+\par }{\b\fs22\ul\insrsid7621722 Aswamedham Daily News Portal
+\par }{\b\fs22\insrsid7621722 
+\par URL                      :  }{\fs22\insrsid7621722 www.aswamedham.com}{\b\fs22\insrsid13376702 \tab \tab \tab \tab \tab \tab   }{\b\fs22\insrsid7621722 Duration               :}{\fs22\insrsid7621722  2 Months}{\b\fs22\insrsid7621722\charrsid13376702 
+
+\par }{\b\fs22\insrsid7621722 Group Members  : }{\fs22\insrsid7621722 2}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 Aswamedham Daily News Portal is}{\fs22\insrsid14096720  a Content Management System}{\fs22\insrsid12941660 (CMS) }{\fs22\insrsid7621722  developed in the mother tounge language \lquote Malayalam\rquote 
+ for FOKANA (Federation of Kerala Associations in North America). 
+\par }{\b\fs22\insrsid7621722 
+\par }{\fs22\insrsid7621722 The main components are 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls23\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls23\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 News Management
+\par }\pard \ql \li1470\ri0\nowidctlpar\faauto\rin0\lin1470\itap0 {\fs22\insrsid7621722            1. Daily News 
+\par            2. Classified News
+\par            3. Horoscope News
+\par            4. Obituary News
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls24\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls24\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Polling Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls25\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls25\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Blogging Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls26\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls26\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Shopping Cart(CreLoadedPro)
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 5\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls27\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls27\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Forum Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 6\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls28\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls28\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Image Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 7\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls29\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls29\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Advertisement Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 8\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls29\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls29\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Video playback
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 9\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls29\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls29\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Managing the news XMLs and Databases
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid11147123 
+\par }{\b\fs22\insrsid7621722 Responsibilities}{\fs22\insrsid7621722 :
+\par }{\fs22\insrsid609650       }{\fs22\insrsid7621722 Customization of Mangalam News Portal as per the Aswamedham Management requirements
+\par }{\i\fs22\insrsid7621722 
+\par Environment:\tab }{\fs20\insrsid7621722 My-SQL, XSL, XML, PHP, JavaScript
+\par 
+\par }{\b\fs22\ul\insrsid7621722 Smart Family Magazine News Portal
+\par }{\b\fs22\insrsid7621722 
+\par URL                      :  }{\fs22\insrsid7621722 www.smartfamilyonline.com}{\b\fs22\insrsid7621722 \tab \tab \tab \tab \tab \tab   \tab \tab 
+\par Duration               :}{\fs22\insrsid7621722   2 Months
+\par }{\b\fs22\insrsid7621722 Group Members  :  }{\fs22\insrsid7621722 2}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 Smart Family Magazine News Portal is}{\fs22\insrsid13963897  a Content Management System(CMS)}{\fs22\insrsid7621722  developing in the mother tounge language \lquote Malayalam\rquote 
+ for CMI Fathers. Unlike other portals this is a paid magazine  The magazine is having an additional feature of managing different levels of paid users
+\par The main components are 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls30\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls30\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 News Management
+\par }\pard \ql \li1470\ri0\nowidctlpar\faauto\rin0\lin1470\itap0 {\fs22\insrsid7621722            1. Daily News 
+\par            2. Classified News
+\par            3. Horoscope News
+\par            4. Obituary News
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls31\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls31\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Polling Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls32\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls32\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Blogging Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls33\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls33\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Shopping Cart(CreLoadedPro)
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 5\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls34\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls34\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Forum Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 6\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls35\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls35\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Image Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 7\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls36\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls36\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Advertisement Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 8\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls36\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls36\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Managing the news XMLs and Databases
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid7621722 
+\par Responsibilities}{\fs22\insrsid7621722 :
+\par 
+\par                  Customization of Mangalam News Portal as per the SmartFamily Magazine Management requirements
+\par }{\i\fs22\insrsid6102789 
+\par }{\i\fs22\insrsid7621722 Environment:\tab }{\fs20\insrsid7621722 My-SQL, XSL, XML, PHP, JavaScript}{\fs22\insrsid10171341 
+\par }{\b\fs22\ul\insrsid15286506 
+\par }{\b\fs22\ul\insrsid7621722 Kerala Bhushanam Daily News Portal}{\fs22\insrsid7621722\charrsid10171341 
+\par }{\b\fs22\insrsid7621722 
+\par URL                      :  }{\fs22\insrsid4615738\charrsid4615738 www}{\b\fs22\insrsid4615738 .}{\fs22\insrsid7621722 keralabhushanam.}{\fs22\insrsid4615738 net}{\b\fs22\insrsid7621722 \tab \tab \tab \tab \tab   \tab \tab 
+\par Duration               :}{\fs22\insrsid7621722   2 Months
+\par }{\b\fs22\insrsid7621722 Group Members  : }{\b\fs22\insrsid2647092  }{\fs22\insrsid7621722 2}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 Kerala Bhushanam Daily News Portal is}{\fs22\insrsid2365799  a Content Management System(CMS)}{\fs22\insrsid7621722  developed in the mother tounge language \lquote Malayalam\rquote  for Kerala Bhushanam Management 
+\par }{\b\fs22\insrsid7621722 
+\par }{\fs22\insrsid7621722 The main components are 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls37\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls37\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 News Management
+\par }\pard \ql \li1470\ri0\nowidctlpar\faauto\rin0\lin1470\itap0 {\fs22\insrsid7621722            1. Daily News 
+\par            2. Classified News
+\par            3. Horoscope News
+\par            4. Obituary News
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls38\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls38\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Polling Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls39\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls39\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Blogging Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls40\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls40\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Shopping Cart(CreLoadedPro)
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 5\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls41\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls41\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Forum Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 6\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls42\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls42\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Image Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 7\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls43\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls43\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Advertisement Management
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 8\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls43\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls43\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Video playback
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 9\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls43\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls43\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Managing the news XMLs and Databases
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 10\tab}}\pard \ql \fi-360\li1830\ri0\nowidctlpar\tx1830{\*\pn \pnlvlbody\ilvl0\ls43\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls43\rin0\lin1830\itap0\pararsid5253559 {
+\fs22\insrsid7621722 English Version
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\ul\insrsid7621722 
+\par }{\b\fs22\insrsid7621722 Responsibilities}{\fs22\insrsid7621722 :
+\par }{\fs22\insrsid10187130      }{\fs22\insrsid7621722 Customization of Mangalam News Portal as per the Kerala Bhushanam Management requirements
+\par }{\i\fs22\insrsid7621722 
+\par Environment:\tab }{\fs20\insrsid7621722 My-SQL, XSL, XML, PHP, JavaScript}{\b\fs22\ul\insrsid7621722 
+\par 
+\par Ridgeline Artisans
+\par }{\b\fs22\insrsid7621722 
+\par URL                      :  }{\fs22\insrsid7621722 www.ridgelineartisans.com}{\b\fs22\insrsid7621722 \tab \tab \tab \tab \tab \tab   \tab \tab 
+\par Duration               :}{\fs22\insrsid7621722  2 Months
+\par }{\b\fs22\insrsid7621722 Group Members  : }{\fs22\insrsid7621722 5}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 Ridgeline Artisans is well known in marketing the hand made artisans in USA. The project is to incorporate self growing  party conducting system in to t
+he Open Source CreLoadedPro. The main effort was to develop an auto growing  party conducting system for marketting the Artisans by inviting a number of persons as invitees to that party by a hostess. And then to make that invitees to the hostess for cond
+ucting a party and thus growing the party conducting network
+\par }{\b\fs22\insrsid7621722 
+\par 
+\par Responsibilities}{\fs22\insrsid7621722 :
+\par 
+\par                 Developed all the Virtual Party, Invitee and Hostess management components in the admin side
+\par }{\i\fs22\insrsid7621722 
+\par Environment:\tab }{\fs20\insrsid7621722 My-SQL, XSL, XML, PHP, JavaScript}{\fs20\insrsid1526596 
+\par }{\b\fs22\ul\insrsid7621722 Freight Express International Ltd}{\fs20\insrsid7621722\charrsid1526596 
+\par }{\b\fs22\insrsid7621722 
+\par Duration               :}{\fs22\insrsid7621722  2 Months
+\par }{\b\fs22\insrsid7621722 Group Members  : }{\fs22\insrsid7621722 4}{\b\fs22\insrsid7621722 
+\par  
+\par }{\fs22\insrsid7621722 Freight Express International Ltd (FEI) is famous cargoing service provider in India, having their offices almost in 24 countries. The project is to create the cargoing reports  in Excel sheet based on their requirements 
+\par }{\b\fs22\insrsid7621722 
+\par Responsibilities}{\fs22\insrsid7621722 :
+\par 
+\par                 Created the reports on
+\par 
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls44\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls44\rin0\lin1785\itap0\pararsid5253559 {
+\fs22\insrsid7621722 AirPort wise
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls45\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls45\rin0\lin1785\itap0\pararsid5253559 {
+\fs22\insrsid7621722 SeaPort wise
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 3\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls46\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls46\rin0\lin1785\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Job Type wise
+\par {\pntext\pard\plain\fs22\insrsid7621722 \hich\af0\dbch\af0\loch\f0 4\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\tx1785{\*\pn \pnlvlbody\ilvl0\ls47\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls47\rin0\lin1785\itap0\pararsid5253559 {
+\fs22\insrsid7621722 Month wise
+\par }\pard \ql \li1425\ri0\nowidctlpar\faauto\rin0\lin1425\itap0 {\fs22\insrsid7621722 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\i\fs22\insrsid7621722 Environment:\tab }{\fs20\insrsid7621722 My-SQL, XSL, XML, PHP, JavaScript
+\par }{\fs20\insrsid1063039 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid1063039 {\b\fs22\ul\insrsid2441479 Medspace}{\fs20\insrsid1063039\charrsid1526596 
+\par }{\b\fs22\insrsid1063039 
+\par }\pard \ql \li0\ri-180\nowidctlpar\faauto\rin-180\lin0\itap0\pararsid12215223 {\b\fs22\insrsid1063039 Duration               :}{\fs22\insrsid1063039  2 Months}{\fs22\insrsid2495825 (Under Development. Expected to complete wit}{\fs22\insrsid12604279 
+h a total of 3 months}{\fs22\insrsid2495825 )}{\fs22\insrsid1063039 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid1063039 {\b\fs22\insrsid1063039 Group Members  : }{\fs22\insrsid7619295 3}{\b\fs22\insrsid1063039 
+\par  
+\par }{\fs22\insrsid9055870 Medspace is an online examination conducting application, developing for a Medical Agency located in United Kingdom}{\fs22\insrsid1602456 . The purpose is to conduct}{\fs22\insrsid3941808  }{\fs22\insrsid1602456 
+online examinations for Medical Students in different Medical Specialities}{\fs22\insrsid2305727  and providing Certifications}{\fs22\insrsid7281818 .}{\fs22\insrsid1063039 
+\par }{\b\fs22\insrsid1063039 
+\par Responsibilities}{\fs22\insrsid1063039 :
+\par 
+\par                 }{\fs22\insrsid741881 Admin Side}{\fs22\insrsid1063039 
+\par {\listtext\pard\plain\fs22\insrsid7489777 \hich\af0\dbch\af0\loch\f0 1\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\jclisttab\tx1785\faauto\ls48\rin0\lin1785\itap0\pararsid9048634 {\fs22\insrsid7489777 Define Medical Instructors}{\fs22\insrsid9048634 
+
+\par {\listtext\pard\plain\fs22\insrsid14313578 \hich\af0\dbch\af0\loch\f0 2\tab}}\pard \ql \fi-360\li1785\ri0\nowidctlpar\jclisttab\tx1785\faauto\ls48\rin0\lin1785\itap0\pararsid4554178 {\fs22\insrsid14313578 Preparing Question bank}{\fs22\insrsid9048634 
+
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid1063039 {\fs22\insrsid9048634 
+\par }\pard \ql \li1425\ri0\nowidctlpar\faauto\rin0\lin1425\itap0\pararsid1063039 {\fs22\insrsid1063039 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid1063039 {\i\fs22\insrsid1063039 Environment:\tab }{\fs20\insrsid1063039 My-SQL, XSL, XML, PHP, JavaScript
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid1063039 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid9124027 {\fs20\insrsid9124027 
+\par }{\b\fs22\ul\insrsid9124027 Vaidyaratnam Oushadhasala
+\par }{\b\fs22\ul\insrsid12981590 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid12981590 {\b\fs22\insrsid12981590 URL                      :  }{\fs22\insrsid12981590\charrsid12981590 www.vaidyaratnammooss.com}{\fs22\insrsid9124027\charrsid12981590 
+\par }\pard \ql \li0\ri-180\nowidctlpar\faauto\rin-180\lin0\itap0\pararsid9124027 {\b\fs22\insrsid9124027 Duration               :}{\fs22\insrsid9124027  1 Month
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid9124027 {\b\fs22\insrsid9124027 Group Members  : }{\fs22\insrsid9124027 2}{\b\fs22\insrsid9124027 
+\par  
+\par }{\fs22\insrsid9124027 This is the official website of }{\b\fs22\insrsid9124027\charrsid9124027 Vaidyaratnam Oushadhasala}{\fs22\insrsid9124027  Pvt Ltd}{\fs22\insrsid12981590  describing about their whole organization}{\fs22\insrsid9124027  developed in 
+}{\b\fs22\insrsid9124027\charrsid12981590 Joomla}{\fs22\insrsid9124027 
+\par }{\b\fs22\insrsid9124027 
+\par }{\fs22\insrsid9124027 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid3810801 {\i\fs22\insrsid9124027 Environment:\tab }{\fs20\insrsid9124027 PHP,}{\fs20\insrsid3810801  Joomla}{\fs20\insrsid9124027 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\insrsid7696016 
+\par }{\b\insrsid7621722 PERSONAL DETAILS
+\par 
+\par }\pard \qj \fi720\li0\ri0\sb120\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid7621722 Date of Birth}{\fs22\insrsid7621722 \tab \tab \tab :\tab 22-02-1985
+\par }{\b\fs22\insrsid7621722 Marital Status}{\fs22\insrsid7621722 \tab \tab \tab :\tab Sigle
+\par }{\b\fs22\insrsid7621722 Religion}{\fs22\insrsid7621722 \tab \tab \tab :\tab Christian
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs22\insrsid7621722             }{\fs22\insrsid5529946  }{\b\fs22\insrsid7621722 Languages Known}{\fs22\insrsid7621722                   }{\fs22\insrsid2520248   }{\fs22\insrsid7621722 :          }{
+\fs22\insrsid8081082   }{\fs22\insrsid7621722 English, Hindi  and  Malayalam
+\par 
+\par            }{\b\fs22\insrsid7621722  Address                                 }{\b\fs22\insrsid8081082      }{\b\fs22\insrsid7621722  }{\fs22\insrsid7621722 :           }{\fs22\insrsid8081082  }{\fs22\insrsid7621722 Kannayath House
+\par                                                                         }{\fs22\insrsid8081082       }{\fs22\insrsid7621722 Judjemukku
+\par \tab \tab \tab \tab \tab \tab Thrikkakara PO
+\par \tab \tab \tab \tab \tab \tab Cochin
+\par \tab \tab \tab \tab \tab \tab PIN- 682021
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid5907471 {\fs22\insrsid7621722             }{\b\fs22\insrsid7621722 Current Salary                       }{\b\fs22\insrsid8081082    }{\b\fs22\insrsid7621722  }{\fs22\insrsid7621722 
+:           }{\fs22\insrsid8081082  }{\fs22\insrsid7621722 1}{\fs22\insrsid5907471 4}{\fs22\insrsid7621722 000
+\par             }{\b\fs22\insrsid7621722 Expected Salary                  }{\b\fs22\insrsid8081082    }{\b\fs22\insrsid7621722     }{\fs22\insrsid7621722 :           }{\fs22\insrsid8081082  }{\fs22\insrsid7621722 2}{\fs22\insrsid16735511 2}{
+\fs22\insrsid7621722 000
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs22\insrsid7621722 
+\par 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid15471278 {\fs22\insrsid7621722   }{\b\fs22\insrsid14363987 06}{\b\fs22\insrsid7621722 -}{\b\fs22\insrsid16541143 1}{\b\fs22\insrsid14363987 2}{\b\fs22\insrsid7621722 
+-2008                                                  \tab \tab \tab \tab Anson K Thomas
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid7621722   Cochin}{\fs22\insrsid7621722 
+\par 
+\par 
+\par                                     }{\fs20\insrsid7621722 
+\par }{\i\fs22\insrsid7621722 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par }{\b\fs20\insrsid7621722 
+\par }{\b\fs22\insrsid7621722 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs22\insrsid7621722 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs22\insrsid7621722 
+\par 
+\par }{\fs20\insrsid7621722 
+\par 
+\par }{\insrsid7621722 
+\par 
+\par }}

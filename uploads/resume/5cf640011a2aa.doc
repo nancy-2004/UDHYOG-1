@@ -1,0 +1,380 @@
+{\rtf1\ansi\ansicpg1252\uc1\deff36\stshfdbch0\stshfloch0\stshfhich0\stshfbi0\deflang1033\deflangfe1033{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f3\froman\fcharset2\fprq2{\*\panose 05050102010706020507}Symbol;}
+{\f4\fswiss\fcharset0\fprq2{\*\panose 020b0604020202020204}Helvetica;}{\f36\fswiss\fcharset0\fprq2{\*\panose 020b0604030504040204}Verdana;}{\f37\fswiss\fcharset0\fprq0{\*\panose 00000000000000000000}Calibri;}
+{\f38\fswiss\fcharset0\fprq2{\*\panose 020b0603020202020204}Trebuchet MS;}{\f39\fnil\fcharset0\fprq0{\*\panose 00000000000000000000}Helvetica-Bold;}{\f74\froman\fcharset238\fprq2 Times New Roman CE;}{\f75\froman\fcharset204\fprq2 Times New Roman Cyr;}
+{\f77\froman\fcharset161\fprq2 Times New Roman Greek;}{\f78\froman\fcharset162\fprq2 Times New Roman Tur;}{\f79\froman\fcharset177\fprq2 Times New Roman (Hebrew);}{\f80\froman\fcharset178\fprq2 Times New Roman (Arabic);}
+{\f81\froman\fcharset186\fprq2 Times New Roman Baltic;}{\f82\froman\fcharset163\fprq2 Times New Roman (Vietnamese);}{\f114\fswiss\fcharset238\fprq2 Helvetica CE;}{\f115\fswiss\fcharset204\fprq2 Helvetica Cyr;}
+{\f117\fswiss\fcharset161\fprq2 Helvetica Greek;}{\f118\fswiss\fcharset162\fprq2 Helvetica Tur;}{\f119\fswiss\fcharset177\fprq2 Helvetica (Hebrew);}{\f120\fswiss\fcharset178\fprq2 Helvetica (Arabic);}{\f121\fswiss\fcharset186\fprq2 Helvetica Baltic;}
+{\f122\fswiss\fcharset163\fprq2 Helvetica (Vietnamese);}{\f434\fswiss\fcharset238\fprq2 Verdana CE;}{\f435\fswiss\fcharset204\fprq2 Verdana Cyr;}{\f437\fswiss\fcharset161\fprq2 Verdana Greek;}{\f438\fswiss\fcharset162\fprq2 Verdana Tur;}
+{\f441\fswiss\fcharset186\fprq2 Verdana Baltic;}{\f442\fswiss\fcharset163\fprq2 Verdana (Vietnamese);}{\f454\fswiss\fcharset238\fprq2 Trebuchet MS CE;}{\f455\fswiss\fcharset204\fprq2 Trebuchet MS Cyr;}{\f457\fswiss\fcharset161\fprq2 Trebuchet MS Greek;}
+{\f458\fswiss\fcharset162\fprq2 Trebuchet MS Tur;}{\f461\fswiss\fcharset186\fprq2 Trebuchet MS Baltic;}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;
+\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;\red255\green255\blue255;
+}{\stylesheet{\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 \snext0 Normal;}{\s1\ql \li0\ri0\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 
+\f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 \sbasedon0 \snext0 heading 1;}{\s2\ql \li0\ri0\nowidctlpar\faauto\outlinelevel1\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 \sbasedon0 \snext0 heading 2;}{
+\s3\ql \li0\ri0\nowidctlpar\faauto\outlinelevel2\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 \sbasedon0 \snext0 heading 3;}{\s4\ql \li0\ri0\nowidctlpar\faauto\outlinelevel3\rin0\lin0\itap0 
+\f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 \sbasedon0 \snext0 heading 4;}{\*\cs10 \additive \ssemihidden Default Paragraph Font;}{\*
+\ts11\tsrowd\trftsWidthB3\trpaddl108\trpaddr108\trpaddfl3\trpaddft3\trpaddfb3\trpaddfr3\tscellwidthfts0\tsvertalt\tsbrdrt\tsbrdrl\tsbrdrb\tsbrdrr\tsbrdrdgl\tsbrdrdgr\tsbrdrh\tsbrdrv 
+\ql \li0\ri0\widctlpar\aspalpha\aspnum\faauto\adjustright\rin0\lin0\itap0 \fs20\lang1024\langfe1024\cgrid\langnp1024\langfenp1024 \snext11 \ssemihidden Normal Table;}}{\*\latentstyles\lsdstimax156\lsdlockeddef0}{\*\listtable{\list\listtemplateid-133691832
+\listsimple{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }{\listname ;}\listid448932216}{\list\listtemplateid-133691832\listsimple
+{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }{\listname ;}\listid774902633}{\list\listtemplateid-133691832\listsimple{\listlevel
+\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }{\listname ;}\listid955526316}{\list\listtemplateid-133691832\listsimple{\listlevel\levelnfc0
+\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }{\listname ;}\listid1019157299}{\list\listtemplateid-133691832\listsimple{\listlevel\levelnfc0\levelnfcn0
+\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }{\listname ;}\listid1682120151}}{\*\listoverridetable{\listoverride\listid774902633\listoverridecount0\ls1}
+{\listoverride\listid774902633\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls2}
+{\listoverride\listid774902633\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls3}
+{\listoverride\listid774902633\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls4}
+{\listoverride\listid774902633\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls5}
+{\listoverride\listid774902633\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls6}
+{\listoverride\listid1019157299\listoverridecount0\ls7}{\listoverride\listid1019157299\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360
+{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls8}{\listoverride\listid1682120151\listoverridecount0\ls9}{\listoverride\listid1682120151\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls10}{\listoverride\listid1682120151\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls11}{\listoverride\listid1682120151\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls12}{\listoverride\listid1682120151\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls13}{\listoverride\listid1682120151\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0
+\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls14}{\listoverride\listid448932216\listoverridecount0\ls15}{\listoverride\listid448932216\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls16}{\listoverride\listid448932216\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat3\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls17}{\listoverride\listid448932216\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat4\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls18}{\listoverride\listid448932216\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat5\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls19}{\listoverride\listid448932216\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat6\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls20}{\listoverride\listid448932216\listoverridecount1{\lfolevel
+\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat7\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls21}{\listoverride\listid955526316\listoverridecount0\ls22}
+{\listoverride\listid955526316\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat2\levelold\levelspace0\levelindent360{\leveltext\'01\'00;}{\levelnumbers\'01;}\f36\fbias0 }}\ls23}}
+{\*\rsidtbl \rsid792357\rsid1723672\rsid1909595\rsid2188886\rsid2708177\rsid2833067\rsid3031436\rsid3490326\rsid3684013\rsid4350982\rsid4850899\rsid5320774\rsid5722132\rsid5791211\rsid5900838\rsid6692465\rsid6909690\rsid7283877\rsid7671623\rsid8329098
+\rsid8540380\rsid9326709\rsid9661272\rsid9928615\rsid10444036\rsid11408977\rsid11816625\rsid12405730\rsid12520930\rsid12544228\rsid12791190\rsid12941490\rsid13243555\rsid13650818\rsid13777948\rsid13841763\rsid14165216\rsid14295856\rsid14642154
+\rsid15102238\rsid15608003\rsid15814588}{\*\generator Microsoft Word 11.0.5604;}{\info{\author pruthviraaj}{\operator db2admin}{\creatim\yr2009\mo11\dy1\hr8\min39}{\revtim\yr2003\mo1\dy1\hr1\min26}{\version44}{\edmins22}{\nofpages8}{\nofwords1370}
+{\nofchars7812}{\nofcharsws9164}{\vern24689}}\widowctrl\ftnbj\aenddoc\noxlattoyen\expshrtn\noultrlspc\dntblnsbdb\nospaceforul\hyphcaps0\horzdoc\dghspace120\dgvspace120\dghorigin1701\dgvorigin1984\dghshow0\dgvshow3
+\jcompress\viewkind4\viewscale100\nolnhtadjtbl\rsidroot12544228 \fet0\sectd \linex0\sectdefaultcl\sftnbj {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang {\pntxta .}}{\*\pnseclvl2\pnucltr\pnstart1\pnindent720\pnhang {\pntxta .}}{\*\pnseclvl3
+\pndec\pnstart1\pnindent720\pnhang {\pntxta .}}{\*\pnseclvl4\pnlcltr\pnstart1\pnindent720\pnhang {\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}{\*\pnseclvl6\pnlcltr\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}
+{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang {\pntxtb (}{\pntxta )}}\pard\plain 
+\s1\ql \li0\ri0\keepn\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\insrsid14165216 \tab \tab \tab \tab \tab \tab \tab \tab                       
+\par }\pard\plain \ql \fi3540\li2160\ri0\nowidctlpar\faauto\rin0\lin2160\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs22\insrsid14165216 Phone No:  +91-9611622661\tab \tab \tab \tab \tab \tab \tab \tab \tab \tab \tab                  
+\tab Email:jeebannath@gmail.com
+\par jeebannath@yahoo.co.in
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs28\insrsid14165216 Jeeban Kumar Nath
+\par }{\b\fs20\insrsid14165216  
+\par 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\ul\insrsid14165216 OBJECTIVE:
+\par 
+\par }\pard \qj \li720\ri0\nowidctlpar\faauto\rin0\lin720\itap0 {\fs18\insrsid14165216 
+To work with an organization where I can meaningfully contribute my functional, technical and analytical skills towards the betterment of my organization, and also enhance my own worth in the process.
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs20\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\ul\insrsid14165216 Experience Summary:
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs20\insrsid14165216 
+\par {\pntext\pard\plain\f36\fs18\insrsid13243555 \hich\af36\dbch\af0\loch\f36 1\tab}}\pard \qj \fi-360\li720\ri0\nowidctlpar\tx360\tx720{\*\pn \pnlvlbody\ilvl0\ls1\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls1\rin0\lin720\itap0\pararsid12544228 {
+\fs18\insrsid13243555 Previously working for MindTree Ltd, }{\fs18\insrsid14165216 Currently working in }{\b\i\fs18\cf1\insrsid12405730 Narus Networks Pvt Ltd.}{\b\i\fs18\cf1\insrsid14165216  }{\fs18\insrsid14165216 as a }{\b\fs18\insrsid14165216 
+Software Engineer.
+\par {\pntext\pard\plain\f36\fs18\insrsid11408977 \hich\af36\dbch\af0\loch\f36 2\tab}}\pard \qj \fi-360\li720\ri0\nowidctlpar\tx360\tx720{\*\pn \pnlvlbody\ilvl0\ls2\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls2\rin0\lin720\itap0\pararsid12544228 {
+\fs18\insrsid11408977 2.7}{\fs18\insrsid14165216  years of work experience in JAVA/J2EE
+\par {\pntext\pard\plain\f36\fs18\insrsid14165216 \hich\af36\dbch\af0\loch\f36 3\tab}}\pard \qj \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls3\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls3\rin0\lin720\itap0\pararsid12544228 {
+\fs18\insrsid14165216 Good understanding of Core JAVA Concepts,}{\fs18\insrsid4350982  J2EE,}{\fs18\insrsid14165216  software Development Life Cycle (SDLC) models and Exposure to all phases of Software Development Life Cycle.
+\par {\pntext\pard\plain\f36\fs18\insrsid14165216 \hich\af36\dbch\af0\loch\f36 4\tab}}\pard \qj \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls4\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls4\rin0\lin720\itap0\pararsid12544228 {
+\fs18\insrsid14165216 Experience in database related activities.
+\par {\pntext\pard\plain\f36\fs18\insrsid14165216 \hich\af36\dbch\af0\loch\f36 5\tab}}\pard \qj \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls5\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls5\rin0\lin720\itap0\pararsid12544228 {
+\fs18\insrsid14165216 Involved in constant Client Interaction.
+\par {\pntext\pard\plain\f36\fs18\insrsid14165216 \hich\af36\dbch\af0\loch\f36 6\tab}}\pard \qj \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls6\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls6\rin0\lin720\itap0\pararsid12544228 {
+\fs18\insrsid14165216 Worked on configuration and Data Ware House Feeds.
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs20\insrsid14165216 
+\par 
+\par }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\i\insrsid14165216 Educational Qualification \endash }{\i\insrsid14165216  
+\par }\pard\plain \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs20\insrsid14165216 
+\par }\trowd \irow0\irowband0\ts11\trgaph108\trrh323\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\b\fs20\insrsid14165216 Name of Exam\cell University/College\cell Year of passing\cell %\cell }\pard 
+\ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\b\fs20\insrsid14165216 \trowd \irow0\irowband0\ts11\trgaph108\trrh323\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl
+\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\row }\trowd \irow1\irowband1\ts11\trgaph108\trrh377\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\fs20\insrsid14165216 B. Tech (I.T.)\cell BPUT, Orissa\cell 2007\cell 82
+\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs20\insrsid14165216 \trowd \irow1\irowband1\ts11\trgaph108\trrh377\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\row }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\fs20\insrsid14165216 Diploma in I.T.\cell SCTE & VT,Orissa\cell 
+2003-04\cell 72.72\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs20\insrsid14165216 \trowd \irow2\irowband2\ts11\trgaph108\trrh377\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\row }\trowd \irow3\irowband3\ts11\trgaph108\trrh293\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\fs20\insrsid14165216 +2 Science\cell CHSE, Orissa \cell 2000\cell 73.37
+\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs20\insrsid14165216 \trowd \irow3\irowband3\ts11\trgaph108\trrh293\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\row }\trowd \irow4\irowband4\lastrow \ts11\trgaph108\trrh277\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 
+\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr
+\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt
+\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\fs20\insrsid14165216 HSC\cell BSE, Orissa\cell 1998\cell 
+76.26\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs20\insrsid14165216 \trowd \irow4\irowband4\lastrow \ts11\trgaph108\trrh277\trleft-108\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt
+\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2215\clshdrawnil \cellx2107\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth2892\clshdrawnil \cellx4999\clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2322\clshdrawnil \cellx7321\clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth2039\clshdrawnil \cellx9360\row }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par }{\b\fs20\insrsid14165216 
+\par }{\fs20\insrsid14165216     
+\par     
+\par }\pard\plain \s1\ql \li0\ri0\keepn\nowidctlpar\brdrb\brdrs\brdrw30\brsp40 \faauto\outlinelevel0\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\scaps\fs19\insrsid14165216 Technical Profile}{
+\b\scaps\fs19\cf1\insrsid14165216 
+\par }{\b\scaps\fs19\insrsid14165216 
+\par }\trowd \irow0\irowband0\ts11\trgaph108\trrh403\trleft0\trbrdrb\brdrs\brdrw30\brsp40 \trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\pard\plain 
+\ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\tx702\hyphpar0\faauto\rin0\lin360 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\fs19\insrsid14165216 Languages\cell }\pard \ql \li0\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin0 {
+\fs19\lang1046\langfe1033\langnp1046\insrsid14165216      Java\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\lang1046\langfe1033\langnp1046\insrsid14165216 \trowd \irow0\irowband0
+\ts11\trgaph108\trrh403\trleft0\trbrdrb\brdrs\brdrw30\brsp40 \trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\trowd \irow1\irowband1
+\ts11\trgaph108\trrh403\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\tx702\hyphpar0\faauto\rin0\lin360 {
+\b\fs19\insrsid14165216 Technology\cell }\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {\fs19\lang1046\langfe1033\langnp1046\insrsid14165216 J2EE(Servlet,JSP), Java Swings, JAXB, EJB, RMI\cell }\pard 
+\ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\lang1046\langfe1033\langnp1046\insrsid14165216 \trowd \irow1\irowband1\ts11\trgaph108\trrh403\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt
+\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\tx702\hyphpar0\faauto\rin0\lin360 {\b\fs19\insrsid14165216 Frame Work\cell }\pard 
+\ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {\fs19\lang1046\langfe1033\langnp1046\insrsid14165216 Struts 1.2, NetUI fr}{\fs19\lang1046\langfe1033\langnp1046\insrsid9928615 amework, WebLogic WorkShop,}{
+\f38\fs20\lang2057\langfe1033\langnp2057\insrsid9928615  Struts2,}{\f37\fs22\insrsid9928615  }{\f37\fs22\insrsid9928615\charrsid15814588 H}{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid9928615 ibernate}{
+\fs19\lang1046\langfe1033\langnp1046\insrsid14165216 \cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\lang1046\langfe1033\langnp1046\insrsid14165216 \trowd \irow2\irowband2
+\ts11\trgaph108\trrh403\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\trowd \irow3\irowband3
+\ts11\trgaph108\trrh388\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {\b\fs19\insrsid14165216 
+Operating Systems\cell }{\fs19\insrsid14165216 Windows 2000, Windows 98, Windows XP, Unix, Linux\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\insrsid14165216 \trowd \irow3\irowband3
+\ts11\trgaph108\trrh388\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {
+\b\fs19\insrsid14165216 Server Technologies\cell }{\fs19\insrsid14165216 Sunone Web Server, Tomcat , JBoss, & Web logic\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\insrsid14165216 \trowd \irow4\irowband4
+\ts11\trgaph108\trrh388\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\trowd \irow5\irowband5
+\ts11\trgaph108\trrh450\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {\b\fs19\insrsid14165216 
+Web Tools\cell }{\fs19\insrsid14165216 Java Script, HTML, XML\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\insrsid14165216 \trowd \irow5\irowband5
+\ts11\trgaph108\trrh450\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {
+\b\fs19\insrsid14165216 Database\cell }{\fs19\insrsid14165216 Oracle-9i \cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\insrsid14165216 \trowd \irow6\irowband6
+\ts11\trgaph108\trrh450\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc
+\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {
+\b\fs19\insrsid14165216 Automated Tools\cell }{\fs19\insrsid14165216 Inquira \endash  Search tool, BMC \endash  Performance Monitoring tool, }{\fs20\insrsid14165216 MyEclipse 3.3, PUTTY, WINSCP, HTTPWATCH, Wily}{\fs19\insrsid14165216 \cell }\pard 
+\ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\insrsid14165216 \trowd \irow7\irowband7\ts11\trgaph108\trrh450\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 \clbrdrl
+\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\pard \ql \li360\ri0\sb80\sa80\nowidctlpar\intbl\hyphpar0\faauto\rin0\lin360 {\b\fs19\insrsid14165216 Design Patterns\cell }{\fs19\insrsid14165216 Single Ton, Factory\cell }\pard 
+\ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\fs19\insrsid14165216 \trowd \irow8\irowband8\lastrow \ts11\trgaph108\trrh450\trleft0\trftsWidth1\trpaddl108\trpaddr108\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw15 
+\clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 \cltxlrtb\clftsWidth3\clwWidth3330\clshdrawnil \cellx3330\clvertalc\clbrdrt\brdrs\brdrw15 \clbrdrl\brdrs\brdrw15 \clbrdrb\brdrs\brdrw15 \clbrdrr\brdrs\brdrw15 
+\cltxlrtb\clftsWidth3\clwWidth5580\clshdrawnil \cellx8910\row }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\i\insrsid14165216 
+Certifications: 
+\par }\pard\plain \ql \li720\ri0\nowidctlpar\faauto\rin0\lin720\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs20\insrsid14165216 
+\par {\pntext\pard\plain\b\f36\fs22\insrsid14165216 \hich\af36\dbch\af0\loch\f36 1\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx540\tx720{\*\pn \pnlvlbody\ilvl0\ls7\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls7\rin0\lin720\itap0\pararsid12544228 {
+\b\fs22\insrsid14165216    SUN CERTIFIED JAVA PROGRAMMER (SCJP)}{\fs22\insrsid14165216 
+\par {\pntext\pard\plain\b\f36\fs22\insrsid14165216 \hich\af36\dbch\af0\loch\f36 2\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx540\tx720{\*\pn \pnlvlbody\ilvl0\ls8\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls8\rin0\lin720\itap0\pararsid12544228 {
+\b\fs22\insrsid14165216    SUN CERTIFIED JAVA WEB COMPONENT DEVELOPER(SCJWCD)}{\fs22\insrsid14165216 
+\par }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\i\insrsid14165216 Strengths:}{\i\insrsid14165216  
+\par }\pard\plain \ql \li720\ri0\nowidctlpar\faauto\rin0\lin720\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs20\insrsid14165216 
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 1\tab}}\pard \ql \fi-360\li1080\ri0\nowidctlpar\tx1080{\*\pn \pnlvlbody\ilvl0\ls9\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls9\rin0\lin1080\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Comprehensive problem solving abilities.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 2\tab}}\pard \ql \fi-360\li1080\ri0\nowidctlpar\tx1080{\*\pn \pnlvlbody\ilvl0\ls10\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls10\rin0\lin1080\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Excellent verbal & written communication skills.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 3\tab}}\pard \ql \fi-360\li1080\ri0\nowidctlpar\tx1080{\*\pn \pnlvlbody\ilvl0\ls11\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls11\rin0\lin1080\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Listening things properly.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 4\tab}}\pard \ql \fi-360\li1080\ri0\nowidctlpar\tx1080{\*\pn \pnlvlbody\ilvl0\ls12\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls12\rin0\lin1080\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Willingness to learn.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 5\tab}}\pard \ql \fi-360\li1080\ri0\nowidctlpar\tx1080{\*\pn \pnlvlbody\ilvl0\ls13\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls13\rin0\lin1080\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Confidence in self.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 6\tab}}\pard \ql \fi-360\li1080\ri0\nowidctlpar\tx1080{\*\pn \pnlvlbody\ilvl0\ls14\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls14\rin0\lin1080\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Deriving satisfaction from job. 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par 
+\par }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\i\insrsid14165216 Projects:
+\par }\pard\plain \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\sa120\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\ul\insrsid14165216 PROJECT DETAILS1:}{\b\fs19\insrsid14165216  
+\par 
+\par Title                                  }{\fs19\insrsid14165216 :}{\b\fs19\insrsid14165216   }{\f0\fs16\insrsid14165216  }{\b\i\fs18\insrsid14165216 Avis Rent a Car }{\b\i\fs19\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Client}{\fs19\insrsid14165216 \tab \tab \tab        :    }{\insrsid14165216 Avis Budget Group}{\fs19\insrsid14165216 .
+\par }{\b\fs19\insrsid14165216 Duration}{\fs19\insrsid14165216 \tab \tab        :    1.5 years (2}{\fs19\super\insrsid14165216 nd}{\fs19\insrsid14165216  Jul 2007 \endash  Dec 12th 2008)
+\par }{\b\fs19\insrsid14165216 Technology Used}{\fs19\insrsid14165216             :     JDK1.5, J2EE , Bea Web Logic Server 9.2,
+\par }\pard \qj \li3060\ri0\nowidctlpar\faauto\rin0\lin3060\itap0 {\fs19\insrsid14165216 Eclipse 3.2 and Oracle 9i, Inquira \endash  Search tool, BMC \endash  Performance Monitoring tool}{\fs20\insrsid14165216 
+, PutTy, WINSCP, HTTPWATCH, Wily, EJB, Spring, Struts 1.2}{\fs19\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Description}{\fs19\insrsid14165216 : 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par }\pard \qj \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 {\fs18\cf1\insrsid14165216 Avis Rent A Car System, LLC and its subsidiaries operate one of the world's leading car rental brand
+s, providing business and leisure customers with a wide range of services at more than 2,000 locations in the United States, Canada, Australia, New Zealand, Latin America and the Caribbean region. Avis.com is a web based application developed for Avis Ren
+t a Car System, LLC. It contains the major modules like Reservation, Profile, Renter\rquote 
+s Guide, Customer Service and Deals. Reservation module is a vital module which allows users to make reservations with a specific rental Parameters like Pickup location, Pickup and Return Date & time, specific car with discounts. 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs20\insrsid14165216 
+\par Job Responsibilities}{\fs20\insrsid14165216  \endash  
+\par 
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 1\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls15\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls15\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Carried out Impact analysis for the trackers and external project covering the details of code changes and its impact around.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 2\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls16\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls16\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Coded from the analysis made for the classes and methods impacted.}{\b\fs20\insrsid14165216 
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 3\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls17\pnrnot0\pndec\pnstart3\pnindent360 }\faauto\ls17\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Performed Unit Testing and to ensure for the flows implemented is working to the Unit level according to specifications}{\b\fs20\insrsid14165216 
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 4\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls18\pnrnot0\pndec\pnstart4\pnindent360 }\faauto\ls18\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Involved in defect fixing.}{\b\fs20\insrsid14165216 
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 5\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls19\pnrnot0\pndec\pnstart5\pnindent360 }\faauto\ls19\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Handled external projects.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 6\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls20\pnrnot0\pndec\pnstart6\pnindent360 }\faauto\ls20\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Worked on Data Base related activities.
+\par {\pntext\pard\plain\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 7\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls21\pnrnot0\pndec\pnstart7\pnindent360 }\faauto\ls21\rin0\lin720\itap0\pararsid12544228 {
+\fs20\insrsid14165216 Worked on configuration and DW Feeds. 
+\par }\pard \ql \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\fs20\insrsid14165216 
+\par 
+\par 
+\par }\pard \ql \li0\ri0\sa120\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\ul\insrsid14165216 PROJECT DETAILS2:}{\b\fs19\insrsid14165216  
+\par 
+\par Title                                  }{\fs19\insrsid14165216 :}{\b\fs19\insrsid14165216   }{\b\i\fs18\insrsid14165216 PortNet}{\b\i\fs19\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Client}{\fs19\insrsid14165216 \tab \tab \tab        :    }{\insrsid14165216 Port Of Singapore Authority.}{\fs19\insrsid14165216 
+\par }{\b\fs19\insrsid14165216 Duration}{\fs19\insrsid14165216 \tab \tab        :    6+ months (15}{\fs19\super\insrsid14165216 th}{\fs19\insrsid14165216  Dec 2008 \endash  Till date)
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Technology Used}{\fs19\insrsid14165216             :    Windows XP,  JDK 1.5, Oracle 10g, Weblogic 8.1, JMS, Servlets, JSP, Weblogic WorkShop, NetUI framework.
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par }{\b\fs19\insrsid14165216 Description}{\fs19\insrsid14165216 : 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\f37\fs22\insrsid14165216 
+\par }\trowd \irow0\irowband0\lastrow \ts11\trgaph10\trrh5197\trleft-118\trftsWidth1\trpaddl10\trpaddr10\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrs\brdrw20 \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 
+\cltxlrtb\clftsWidth3\clwWidth3510\clshdrawnil \cellx3392\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth1701\clshdrawnil \cellx5093\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl
+\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth3357\clshdrawnil \cellx8450\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\b\f38\fs20\cf1\insrsid14165216 PortNet, Singapore
+\par }\pard \qj \li360\ri0\sa60\sl220\slmult0\nowidctlpar\intbl\faauto\rin0\lin360 {\b\f38\fs20\insrsid14165216 MindTree}{\f38\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\b\f39\fs20\insrsid14165216 PORTNET}{\b\f39\fs13\insrsid14165216 \'ae }{\f4\fs20\insrsid14165216 - the all-in-one integrated portal in Singapore that can handle all your}{\f37\fs22\insrsid14165216 
+
+\par }{\f4\fs20\insrsid14165216 shipping and logistics needs. Connected to all the relevant industry players, from shipping}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 agents to logistics providers including the government agencies, PORTNET}{\f4\fs13\insrsid14165216 \'ae }{\f4\fs20\insrsid14165216 provides users}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 with the ease and efficiency of an integrated system for shipping processes.}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 PORTNET}{\f4\fs13\insrsid14165216 \'ae }{\f4\fs20\insrsid14165216 comprises a comprehensive suite of business applications that facilitate the}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 operations and management of vessels, containers and cargoes by the maritime service}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 community. It is built using the latest web technologies on a robust and scalable enterprise level}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 platform. Leveraging on the best of industry innovation and based upon a standards-based}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 service oriented architecture, PORTNET}{\f4\fs13\insrsid14165216 \'ae }{\f4\fs20\insrsid14165216 is equipped to efficiently and reliably serve the}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 requirements of the Singapore port community well into the future. By using a commercially}{\f37\fs22\insrsid14165216 
+\par }{\f4\fs20\insrsid14165216 available web browser, you can access PORTNET}{\f4\fs13\insrsid14165216 \'ae }{\f4\fs20\insrsid14165216 anywhere, anytime.}{\f37\fs22\insrsid14165216 
+\par }{\f38\fs20\insrsid14165216 \cell 
+\par 
+\par Windows XP, \~ Unix,}{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid14165216 JDK 1.5, }{\f38\fs20\insrsid14165216 Oracle 10g, Weblogic 8.1, JMS, Servlets, JSP, WebLogic Work Shop, NetUI framework.\cell 
+\par 
+\par My responsibilities included:
+\par As a developer, responsibilities included:
+\par }\pard \ql \fi-360\li720\ri0\nowidctlpar\intbl\tx720\faauto\rin0\lin720 {\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Development}{\f37\fs22\insrsid14165216  }{\f38\fs20\insrsid14165216 
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f37\fs22\insrsid14165216 Handling Change Requests}{\f38\fs20\insrsid14165216 
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Defect fixing
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Constant client interaction
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Configuration set up for new environments.
+\par }\pard \ql \li360\ri0\nowidctlpar\intbl\faauto\rin0\lin360 {\f38\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\f38\fs20\insrsid14165216 Team Size: 3\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\f38\fs20\insrsid14165216 \trowd \irow0\irowband0\lastrow 
+\ts11\trgaph10\trrh5197\trleft-118\trftsWidth1\trpaddl10\trpaddr10\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrs\brdrw20 \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth3510\clshdrawnil \cellx3392
+\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth1701\clshdrawnil \cellx5093\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 
+\cltxlrtb\clftsWidth3\clwWidth3357\clshdrawnil \cellx8450\row }\pard \ql \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\sa120\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\ul\insrsid14165216 PROJECT DETAILS3(Same account as Project Details 2 working simultaneously):}{\b\fs19\insrsid14165216  
+\par 
+\par Title                                  }{\fs19\insrsid14165216 :}{\b\fs19\insrsid14165216   }{\f0\fs16\insrsid14165216  }{\b\i\fs18\insrsid14165216 Marine Resource Expert System(Current project).}{\b\i\fs19\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Client}{\fs19\insrsid14165216 \tab \tab \tab        :    }{\insrsid14165216 Port Of Singapore Authority.}{\fs19\insrsid14165216 
+\par }{\b\fs19\insrsid14165216 Duration}{\fs19\insrsid14165216 \tab \tab        :    6+ months (15}{\fs19\super\insrsid14165216 th}{\fs19\insrsid14165216  Dec 2008 \endash  Till date)
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Technology Used}{\fs19\insrsid14165216             :    Windows XP,  JDK 1.5, Oracle 10g, Weblogic 8.1, Swing, EJB, JMS
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par }{\b\fs19\insrsid14165216 Description}{\fs19\insrsid14165216 : 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\f37\fs22\insrsid14165216 
+\par }\trowd \irow0\irowband0\lastrow \ts11\trgaph10\trrh5197\trleft-118\trftsWidth1\trpaddl10\trpaddr10\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrs\brdrw20 \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 
+\cltxlrtb\clftsWidth3\clwWidth2947\clshdrawnil \cellx2829\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth1438\clshdrawnil \cellx4267\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl
+\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth4183\clshdrawnil \cellx8450\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\b\f38\fs20\cf1\insrsid14165216 PSA-MRES, Singapore
+\par }\pard \qj \li360\ri0\sa60\sl220\slmult0\nowidctlpar\intbl\faauto\rin0\lin360 {\b\f38\fs20\insrsid14165216 MindTree}{\f38\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\f38\fs20\insrsid14165216 PSA Marine Resource Expert System (MRES) supports Pilotage and Towage operations.\~
+ The Expert System consists of three subsystems, namely Pilot Scheduling and Deployment System (PSDS), Tug Scheduling and Deployment System (TSDS) and Logistic Scheduling and Deployment System (LSDS).\~ 
+\par PSDS is used to handle deployment of pilot to vessel order, TSDS is used to handle deployment of tug to towage job, whereas LSDS handles deployment of transport logistic(launch/car/taxi/jeep) to transport pilot from one point to another.\cell 
+\par 
+\par Windows XP,\~ }{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid14165216 JDK 1.5, }{\f38\fs20\insrsid14165216 Oracle 10g, Weblogic 8.1, Swing, EJB, JMS\cell 
+\par 
+\par My responsibilities included:
+\par As a developer, responsibilities included:
+\par }\pard \ql \fi-360\li720\ri0\nowidctlpar\intbl\tx720\faauto\rin0\lin720 {\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Development}{\f37\fs22\insrsid14165216  }{\f38\fs20\insrsid14165216 
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f37\fs22\insrsid14165216 Creating UML  diagrams.}{\f38\fs20\insrsid14165216 
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f37\fs22\insrsid14165216 Handling Change Requests}{\f38\fs20\insrsid14165216 
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Defect fixing
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Constant client interaction
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Configuration set up for new environments.
+\par }\pard \ql \li360\ri0\nowidctlpar\intbl\faauto\rin0\lin360 {\f38\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\f38\fs20\insrsid14165216 Team Size: 7\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\f38\fs20\insrsid14165216 \trowd \irow0\irowband0\lastrow 
+\ts11\trgaph10\trrh5197\trleft-118\trftsWidth1\trpaddl10\trpaddr10\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrs\brdrw20 \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth2947\clshdrawnil \cellx2829
+\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth1438\clshdrawnil \cellx4267\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 
+\cltxlrtb\clftsWidth3\clwWidth4183\clshdrawnil \cellx8450\row }\pard \ql \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\fs20\insrsid14165216 
+\par 
+\par }\pard \ql \li0\ri0\sa120\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\ul\insrsid14165216 PROJECT DETAILS4:}{\b\fs19\insrsid14165216  
+\par 
+\par Title                                  }{\fs19\insrsid14165216 :}{\b\fs19\insrsid14165216   }{\f0\fs16\insrsid14165216   }{\f0\insrsid14165216 Data Structure Visualization as a Learning Tool.}{\b\fs22\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Client}{\fs19\insrsid14165216 \tab \tab \tab        :    }{\insrsid14165216 MindTree Internal Group.}{\fs19\insrsid14165216 
+\par }{\b\fs19\insrsid14165216 Duration}{\fs19\insrsid14165216 \tab \tab        :    3 months 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs19\insrsid14165216 Technology Used}{\fs19\insrsid14165216             :    Windows XP,  JDK 1.6, Swing
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par }{\b\fs19\insrsid14165216 Description}{\fs19\insrsid14165216 : 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\f37\fs22\insrsid14165216 
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\f38\fs20\insrsid14165216 
+This is a semi interwoven tool that will guide students to understand Data Structure concepts and operations meaningfully. We have developed this in order to distribute this software to Engineering institutions and students  can learn Data Structure fastl
+y and can realize by looking at the graphical user interface. Genearlly pictorial representation helps better to understand the things rather than imagination. I worked with campus minds to develop this software.\cell 
+\par 
+\par Windows XP,\~ }{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid14165216 JDK 1.6, Java Swings}{\f38\fs20\insrsid14165216 \cell 
+\par 
+\par My responsibilities included:
+\par As a Tech Lead, responsibilities included:
+\par }\pard \ql \fi-360\li720\ri0\nowidctlpar\intbl\tx720\faauto\rin0\lin720 {\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Guiding the campus minds to develop the software properly.
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f37\fs22\insrsid14165216 Creating UML  diagrams.}{\f38\fs20\insrsid14165216 
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Designing user interface.
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Explaining them each and every step in implementation(SDLC).
+\par }{\f3\fs20\insrsid14165216 \'b7\tab }{\f38\fs20\insrsid14165216 Reviewing design doc, test case doc etc.
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0 {\f38\fs20\insrsid14165216 Team Size: 3\cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\f38\fs20\insrsid14165216 \trowd \irow0\irowband0\lastrow 
+\ts11\trgaph10\trrh5197\trleft-118\trftsWidth1\trpaddl10\trpaddr10\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrs\brdrw20 \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth2947\clshdrawnil \cellx2829
+\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth1438\clshdrawnil \cellx4267\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 
+\cltxlrtb\clftsWidth3\clwWidth4183\clshdrawnil \cellx8450\row }\pard \ql \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\sa120\nowidctlpar\faauto\rin0\lin0\itap0\pararsid12544228 {\b\fs19\ul\insrsid12544228 PROJECT DETAILS5:}{\b\fs19\insrsid12544228  
+\par 
+\par Title                                  }{\fs19\insrsid12544228 :}{\b\fs19\insrsid12544228   }{\f0\fs16\insrsid12544228   }{\f0\insrsid12544228 Cyber Protection Portal Development}{\b\fs22\insrsid12544228 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid12544228 {\b\fs19\insrsid12544228 Client}{\fs19\insrsid12544228 \tab \tab \tab        :    }{\fs19\insrsid7671623 Narus Networks Pvt Ltd.(}{\insrsid7671623 Own product)}{\fs19\insrsid12544228 
+
+\par }{\b\fs19\insrsid12544228 Duration}{\fs19\insrsid12544228 \tab \tab        :    }{\fs19\insrsid1909595 4}{\fs19\insrsid12520930  months}{\fs19\insrsid12544228 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid12544228 {\b\fs19\insrsid12544228 Technology Used}{\fs19\insrsid12544228             :    Windows XP,  JDK 1.6, }{\fs19\insrsid14295856 Spring, JSP, Ext JS.}{\fs19\insrsid12544228 
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid12544228 {\fs20\insrsid12544228 
+\par }{\b\fs19\insrsid12544228 Description}{\fs19\insrsid12544228 : 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0\pararsid12544228 {\f37\fs22\insrsid12544228 
+\par }\pard \ql \li0\ri0\nowidctlpar\intbl\faauto\rin0\lin0\pararsid14642154 {\f38\fs20\insrsid3031436 This product is to guide different priviledged users to configure 
+the IP addresees according to their needs and also users will be guided to run icap files and other features. There will be storage servers and search and retrieve servers where the data will be stored and fetched from.}{\f38\fs20\insrsid12544228 \cell 
+
+\par 
+\par Windows XP,\~ }{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid12544228 JDK 1.6, Java }{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid15608003 Spring, JSP, Ext JS}{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid9928615 ,}{
+\f38\fs20\lang2057\langfe1033\langnp2057\insrsid15814588 Struts2,}{\f37\fs22\insrsid15814588  }{\f37\fs22\insrsid15814588\charrsid15814588 H}{\f38\fs20\lang2057\langfe1033\langnp2057\insrsid15814588 ibernate}{\f38\fs20\insrsid12544228 \cell 
+\par 
+\par My responsibilities included:
+\par }{\f38\fs20\insrsid5900838 --- Designing UI interface
+\par --- Coding UI using }{\f38\fs20\insrsid5791211 HTML}{\f38\fs20\insrsid5900838  and EXTJS.
+\par ---Writing backend code using Spring.}{\f38\fs20\insrsid1723672 
+\par 
+\par }{\f38\fs20\insrsid14165216 Team Size:}{\f38\fs20\insrsid1723672  3}{\f38\fs20\insrsid5900838  \cell }\pard \ql \li0\ri0\widctlpar\intbl\aspalpha\aspnum\faauto\adjustright\rin0\lin0 {\f38\fs20\insrsid12544228 \trowd \irow0\irowband0\lastrow 
+\ts11\trgaph10\trrh5197\trleft-118\trftsWidth1\trpaddl10\trpaddr10\trpaddfl3\trpaddfr3 \clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrs\brdrw20 \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth2947\clshdrawnil \cellx2829
+\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 \cltxlrtb\clftsWidth3\clwWidth1438\clshdrawnil \cellx4267\clvertalt\clbrdrt\brdrs\brdrw20 \clbrdrl\brdrnone \clbrdrb\brdrs\brdrw20 \clbrdrr\brdrs\brdrw20 
+\cltxlrtb\clftsWidth3\clwWidth4183\clshdrawnil \cellx8450\row }\pard \ql \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\fs20\insrsid12544228 
+\par }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\tx3500\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\fs20\insrsid14165216 Extracurricular Activities\tab }{\fs20\insrsid14165216 
+
+\par }\pard\plain \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\fs20\insrsid14165216 
+\par }\pard \ql \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 {\b\fs20\insrsid14165216 
+\par {\pntext\pard\plain\b\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 1\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls22\pnrnot0\pndec\pnstart1\pnindent360 }\faauto\ls22\rin0\lin720\itap0\pararsid12544228 {
+\b\fs20\insrsid14165216 Participating in Sports
+\par {\pntext\pard\plain\b\f36\fs20\insrsid14165216 \hich\af36\dbch\af0\loch\f36 2\tab}}\pard \ql \fi-360\li720\ri0\nowidctlpar\tx720{\*\pn \pnlvlbody\ilvl0\ls23\pnrnot0\pndec\pnstart2\pnindent360 }\faauto\ls23\rin0\lin720\itap0\pararsid12544228 {
+\b\fs20\insrsid14165216 Swimming, Climbing trees and mountains, Cycling etc.
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\b\fs20\insrsid14165216 
+\par }{\fs20\insrsid14165216 
+\par }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\tx3500\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\fs20\insrsid14165216 Awards WON:\tab }{\fs20\insrsid14165216 
+\par }\pard\plain \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs20\insrsid14165216 \tab 1.CET MERIT scholarship.
+\par \tab 2.Suddha Oriya Likhan.
+\par \tab 3.Some more Prizes from MindTree.
+\par \tab 4.Team Spot Award Winner from Mindtree.
+\par }\pard\plain \s4\ql \li0\ri0\sb240\sa60\keepn\nowidctlpar\faauto\outlinelevel3\rin0\lin0\itap0 \shading2500 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\b\fs20\insrsid14165216 Personal Profile:
+\par }\pard\plain \qj \li360\ri0\nowidctlpar\faauto\rin0\lin360\itap0 \f36\fs24\lang1033\langfe1033\cgrid\langnp1033\langfenp1033 {\fs20\insrsid14165216 
+\par }\pard \qj \li0\ri0\nowidctlpar\tx0\tx720\tx1440\faauto\rin0\lin0\itap0 {\b\fs20\insrsid14165216 Father\rquote s Name\tab \tab \tab : }{\fs20\insrsid14165216 Kalandi Charan Nath
+\par }{\b\fs20\insrsid14165216 Gender\tab \tab \tab \tab :}{\fs20\insrsid14165216  Male
+\par }{\b\fs20\insrsid14165216 DOB                                             : }{\fs20\insrsid14165216 6th MAY 1983}{\b\fs20\insrsid14165216 
+\par PAN }{\fs20\insrsid14165216                              }{\b\fs20\insrsid14165216                :}{\fs20\insrsid14165216  AIJPJ2647R}{\b\fs20\insrsid14165216 
+\par Languages Proficiency\tab           :}{\fs20\insrsid14165216  English, Hindi
+\par }{\b\fs20\insrsid14165216 Mother Tongue}{\fs20\insrsid14165216                            }{\b\fs20\insrsid14165216 : }{\fs20\insrsid14165216 Oriya
+\par }{\b\fs20\insrsid14165216 Marital Status\tab \tab           :}{\fs20\insrsid14165216  Single
+\par }{\b\fs20\insrsid14165216 Nationality\tab \tab \tab           :}{\fs20\insrsid14165216  Indian
+\par }\pard \qj \fi-2880\li2880\ri0\nowidctlpar\tx0\tx720\tx1440\faauto\rin0\lin2880\itap0 {\b\fs20\insrsid14165216 Address}{\fs22\insrsid14165216                 \tab \tab  :C/O- M RamPrakash,24/2,AstaLakshmi Layout, 32}{\fs22\super\insrsid14165216 nd}{
+\fs22\insrsid14165216  Main , 6}{\fs22\super\insrsid14165216 th}{\fs22\insrsid14165216  Phase , J P Nagar , Bangalore-78  
+\par }\pard \qj \li0\ri0\nowidctlpar\tx0\tx720\tx1440\faauto\rin0\lin0\itap0 {\fs20\insrsid14165216 
+\par }\pard \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs22\insrsid14165216 \tab                                    \tab }{\b\fs20\insrsid14165216 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par Date:    
+\par Place:   }{\fs20\insrsid14165216 Bangalore}{\b\fs20\insrsid14165216                                                                    Jeeban Kumar Nath                            }{\fs20\insrsid14165216 
+\par 
+\par }{\f0\insrsid14165216 
+\par }}

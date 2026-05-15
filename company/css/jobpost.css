@@ -1,0 +1,64 @@
+.sidebar .owl-dot 
+{
+display:none;
+}
+.chosen-container-single .chosen-single 
+{
+    padding: 8px;
+    height: 40px;
+}
+.chosen-container-single .chosen-single div 
+{
+	top:8px;
+}
+.mce-path 
+{
+    display: none !important;
+}
+.post-list .single-post h6
+{
+	margin-top: 10px;
+	color: #888;
+	font-size: 14px;
+	font-weight: 300;
+	margin-bottom: 15px;
+}
+.bootstrap-tagsinput .tag 
+{   
+    padding: 0.2em .6em .3em;
+    background-color: deepskyblue;
+    display: inline-block;   
+    color: white;
+    font-weight: bold;
+}
+.bootstrap-tagsinput 
+{
+    padding: 7px 8px!important;
+    width: 478px;
+}
+.nav-link::after 
+{					
+ display:none;
+}
+.active-one
+{
+  background-image: -moz-linear-gradient(0deg, #87ddda 0%, #00c0ef 100%);
+  background-image: -webkit-linear-gradient(0deg, #87ddda 0%, #00c0ef 100%);
+  background-image: -ms-linear-gradient(0deg, #87ddda 0%, #00c0ef 100%);
+}
+.sidebar .single-blog h3 
+{ 
+  text-align:center!important;
+}
+.sidebar .single-slidebar h3 {
+margin-bottom: 20px;
+background: black;
+color: #fff;			
+text-align: center;
+font-size:18px;
+padding:10px;
+}
+.single-blog ul li
+	{
+		padding:8px;
+	}	

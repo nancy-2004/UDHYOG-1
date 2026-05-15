@@ -1,0 +1,233 @@
+<!-- ═══════════════════════════════════════════════════════════
+     MAIN FORM INTERCEPT + OTP LOGIC  (register-candidates.php)
+     Replace the entire existing <script> block below
+     "MAIN FORM INTERCEPT + OTP LOGIC" with this.
+═══════════════════════════════════════════════════════════ -->
+<script>
+	(function () {
+		const digits       = [document.getElementById('d1'), document.getElementById('d2'), document.getElementById('d3'), document.getElementById('d4')];
+		const overlay      = document.getElementById('otpModalOverlay');
+		const statusEl     = document.getElementById('otpStatus');
+		const verifyBtn    = document.getElementById('otpVerifyBtn');
+		const resendBtn    = document.getElementById('otpResendBtn');
+		const timerEl      = document.getElementById('otpTimer');
+		const phoneDisplay = document.getElementById('otpPhoneDisplay');
+		const mainContent  = document.getElementById('otpMainContent');
+		const successInner = document.getElementById('otpSuccessInner');
+		let   timerInterval;
+
+		// ── helpers ──────────────────────────────────────────────────────────
+		function setStatus(msg, type) { statusEl.textContent = msg; statusEl.className = 'otp-status ' + type; }
+		function clearStatus()        { statusEl.textContent = ''; statusEl.className = 'otp-status'; }
+
+		function getPhone() {
+			return document.getElementById('contactno').value.trim().replace(/\D/g, '');
+		}
+
+		// ── open modal ───────────────────────────────────────────────────────
+		function openOtpModal() {
+			const phone  = getPhone();
+			const masked = phone.length >= 4 ? 'XXXXXX' + phone.slice(-4) : phone;
+			phoneDisplay.textContent = masked;
+			digits.forEach(d => { d.value = ''; d.className = 'otp-digit'; });
+			clearStatus();
+			verifyBtn.disabled = false;
+			mainContent.style.display = 'block';
+			successInner.classList.remove('show');
+			overlay.classList.add('active');
+			document.body.style.overflow = 'hidden';
+			setTimeout(() => digits[0].focus(), 120);
+			startTimer();
+
+			// ── Send OTP via MSG91 ──
+			sendOtp(phone);
+		}
+
+		function closeOtpModal() {
+			overlay.classList.remove('active');
+			document.body.style.overflow = '';
+			clearInterval(timerInterval);
+		}
+
+		// ── MSG91 API calls ──────────────────────────────────────────────────
+		function sendOtp(mobile) {
+			const data = new FormData();
+			data.append('mobile', mobile);
+
+			fetch('send_otp.php', { method: 'POST', body: data })
+				.then(r => r.json())
+				.then(res => {
+					if (res.type === 'success') {
+						setStatus('OTP sent to your mobile number.', 'ok');
+						setTimeout(clearStatus, 3000);
+					} else {
+						setStatus(res.message || 'Failed to send OTP.', 'err');
+					}
+				})
+				.catch(() => setStatus('Network error. Please try again.', 'err'));
+		}
+
+		function resendOtp(mobile) {
+			const data = new FormData();
+			data.append('mobile', mobile);
+
+			fetch('resend_otp.php', { method: 'POST', body: data })
+				.then(r => r.json())
+				.then(res => {
+					if (res.type === 'success') {
+						setStatus('OTP resent successfully.', 'ok');
+						setTimeout(clearStatus, 3000);
+					} else {
+						setStatus(res.message || 'Failed to resend OTP.', 'err');
+					}
+				})
+				.catch(() => setStatus('Network error. Please try again.', 'err'));
+		}
+
+		// ── form submit intercept ────────────────────────────────────────────
+		document.getElementById('registerCandidates').addEventListener('submit', function (e) {
+			// 1. skill count check
+			const skillVal = document.getElementById('testInput').value;
+			const skills   = skillVal.split(',').map(s => s.trim()).filter(Boolean);
+			if (skills.length < 5) {
+				e.preventDefault();
+				alert('Please enter at least 5 skills.');
+				document.getElementById('testInput').focus();
+				return;
+			}
+
+			// 2. file validation
+			const fileInput = document.querySelector("input[name='resume']");
+			if (fileInput && fileInput.value !== '') {
+				const file    = fileInput.files[0];
+				const allowed = ['application/pdf','application/msword','application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+				if (!allowed.includes(file.type)) { e.preventDefault(); showPopup("Only PDF and DOC files are allowed!"); return; }
+				if (file.size > 200000)            { e.preventDefault(); showPopup("Resume must be less than 200KB!");   return; }
+			}
+
+			// 3. block normal submit → show OTP modal + trigger SMS
+			e.preventDefault();
+			openOtpModal();
+		});
+
+		// ── close handlers ───────────────────────────────────────────────────
+		overlay.addEventListener('click', function (e) {
+			if (e.target === overlay) closeOtpModal();
+		});
+		document.getElementById('otpCloseBtn').addEventListener('click', closeOtpModal);
+
+		// ── digit box logic ──────────────────────────────────────────────────
+		digits.forEach(function (box, idx) {
+			box.addEventListener('input', function () {
+				box.value = box.value.replace(/\D/g, '');
+				if (box.value) {
+					box.classList.add('otp-filled');
+					box.classList.remove('otp-error');
+					if (idx < digits.length - 1) digits[idx + 1].focus();
+				} else {
+					box.classList.remove('otp-filled');
+				}
+				clearStatus();
+			});
+
+			box.addEventListener('keydown', function (e) {
+				if (e.key === 'Backspace' && !box.value && idx > 0) {
+					digits[idx - 1].focus();
+					digits[idx - 1].value = '';
+					digits[idx - 1].classList.remove('otp-filled');
+				}
+				if (e.key === 'Enter') doVerify();
+			});
+
+			box.addEventListener('paste', function (e) {
+				e.preventDefault();
+				const pasted = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, '');
+				[...pasted].forEach((ch, i) => {
+					if (i < digits.length) { digits[i].value = ch; digits[i].classList.add('otp-filled'); }
+				});
+				digits[Math.min(pasted.length, digits.length - 1)].focus();
+			});
+		});
+
+		// ── verify ───────────────────────────────────────────────────────────
+		verifyBtn.addEventListener('click', doVerify);
+
+		function doVerify() {
+			const entered = digits.map(d => d.value).join('');
+
+			if (entered.length < 4) {
+				digits.forEach(d => { if (!d.value) d.classList.add('otp-error'); });
+				setStatus('Please enter all 4 digits.', 'err');
+				setTimeout(() => digits.forEach(d => d.classList.remove('otp-error')), 500);
+				return;
+			}
+
+			verifyBtn.disabled = true;
+			setStatus('Verifying…', '');
+
+			const data = new FormData();
+			data.append('otp',    entered);
+			data.append('mobile', getPhone());
+
+			fetch('verify_otp.php', { method: 'POST', body: data })
+				.then(r => r.json())
+				.then(res => {
+					if (res.type === 'success') {
+						// ── OTP correct ──
+						digits.forEach(d => { d.classList.remove('otp-error','otp-filled'); d.classList.add('otp-success'); });
+						setStatus('OTP verified!', 'ok');
+						clearInterval(timerInterval);
+
+						setTimeout(() => {
+							mainContent.style.display = 'none';
+							successInner.classList.add('show');
+						}, 350);
+
+						// Submit the actual registration form after success animation
+						setTimeout(() => {
+							document.getElementById('registerCandidates').submit();
+						}, 2000);
+
+					} else {
+						// ── OTP wrong ──
+						digits.forEach(d => { d.classList.add('otp-error'); d.classList.remove('otp-filled'); });
+						setStatus(res.message || 'Incorrect OTP. Please try again.', 'err');
+						verifyBtn.disabled = false;
+						setTimeout(() => { digits.forEach(d => { d.value = ''; d.classList.remove('otp-error'); }); digits[0].focus(); }, 500);
+					}
+				})
+				.catch(() => {
+					setStatus('Network error. Please try again.', 'err');
+					verifyBtn.disabled = false;
+				});
+		}
+
+		// ── countdown timer ──────────────────────────────────────────────────
+		function startTimer() {
+			clearInterval(timerInterval);
+			let secs = 30;
+			timerEl.textContent = secs + 's';
+			timerEl.style.display = '';
+			resendBtn.disabled = true;
+
+			timerInterval = setInterval(function () {
+				secs--;
+				timerEl.textContent = secs + 's';
+				if (secs <= 0) {
+					clearInterval(timerInterval);
+					timerEl.textContent = '';
+					resendBtn.disabled = false;
+				}
+			}, 1000);
+		}
+
+		resendBtn.addEventListener('click', function () {
+			digits.forEach(d => { d.value = ''; d.className = 'otp-digit'; });
+			digits[0].focus();
+			clearStatus();
+			startTimer();
+			resendOtp(getPhone());
+		});
+
+	})();
+</script>

@@ -1,0 +1,175 @@
+/* ========================================
+   MODERN LOGIN & REGISTER PAGE STYLES
+   ======================================== */
+
+/* Login/Register Container */
+#services .box {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border: 2px solid #f0f0f0;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+#services .box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #00c0ef 0%, #667eea 100%);
+}
+
+#services .box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Headings */
+#services .box center b {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    display: block;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Form Inputs */
+#services .form input[type="email"],
+#services .form input[type="password"],
+#services .form input[type="text"],
+#services .form input[type="tel"],
+#services .form input[type="number"],
+#services .form select,
+#services .form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    background: #f9fafb;
+}
+
+#services .form input:focus,
+#services .form select:focus,
+#services .form textarea:focus {
+    outline: none;
+    border-color: #00c0ef;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(0, 192, 239, 0.1);
+    transform: translateY(-2px);
+}
+
+#services .form input::placeholder {
+    color: #9ca3af;
+}
+
+/* Form Labels */
+#services .form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #374151;
+    font-size: 14px;
+}
+
+/* Submit Buttons */
+#services .form button[type="submit"],
+#services .form input[type="submit"],
+#services .btn-primary {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(135deg, #00c0ef 0%, #0099cc 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 192, 239, 0.3);
+}
+
+#services .form button[type="submit"]:hover,
+#services .form input[type="submit"]:hover,
+#services .btn-primary:hover {
+    background: linear-gradient(135deg, #0099cc 0%, #00c0ef 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 192, 239, 0.4);
+}
+
+#services .form button[type="submit"]:active,
+#services .form input[type="submit"]:active {
+    transform: translateY(-1px);
+}
+
+/* Alert Messages */
+#services .alert {
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 2px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    animation: slideInDown 0.5s ease;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#services .alert-danger {
+    background: rgba(239, 68, 68, 0.1);
+    border-color: #ef4444;
+    color: #991b1b;
+}
+
+#services .alert-success {
+    background: rgba(16, 185, 129, 0.1);
+    border-color: #10b981;
+    color: #065f46;
+}
+
+#services .alert .close {
+    margin-left: auto;
+    cursor: pointer;
+    font-size: 20px;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+#services .alert .close:hover {
+    opacity: 1;
+}
+
+/* Links */
+#services a {
+    color: #00c0ef;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#services a:hover {
+    color: #0099cc;
+    text-decoration: underline;
+}
+

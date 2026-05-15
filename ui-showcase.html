@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern UI Showcase - Udhyog Job Portal</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- Main Styles -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/theme.css" rel="stylesheet">
+    
+    <!-- Modern UI Enhancements -->
+    <link rel="stylesheet" href="css/modern-ui-enhancements.css">
+    
+    <style>
+        body {
+            padding: 40px 0;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        
+        .showcase-section {
+            background: white;
+            padding: 60px 0;
+            margin-bottom: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .showcase-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .showcase-title h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #1f2937;
+            margin-bottom: 10px;
+        }
+        
+        .showcase-title p {
+            color: #6b7280;
+            font-size: 16px;
+        }
+        
+        .component-demo {
+            margin-bottom: 40px;
+        }
+        
+        .component-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #374151;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text-center mb-5">
+            <h1 class="text-gradient" style="font-size: 48px; font-weight: 800;">Modern UI Showcase</h1>
+            <p style="font-size: 18px; color: #6b7280;">Udhyog Job Portal - New Design System</p>
+        </div>
+        
+        <!-- Buttons Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Modern Buttons</h2>
+                    <p>Enhanced button styles with gradients and animations</p>
+                </div>
+                
+                <div class="component-demo">
+                    <h3 class="component-title">Primary Buttons</h3>
+                    <button class="btn btn-primary">Primary Button</button>
+                    <button class="btn seeub-btn">Job Search Button</button>
+                    <button class="btn brows-btn">Browse Jobs</button>
+                </div>
+                
+                <div class="component-demo">
+                    <h3 class="component-title">Button Sizes</h3>
+                    <button class="btn btn-primary btn-sm">Small Button</button>
+                    <button class="btn btn-primary">Default Button</button>
+                    <button class="btn btn-primary btn-lg">Large Button</button>
+                </div>
+                
+                <div class="component-demo">
+                    <h3 class="component-title">Loading State</h3>
+                    <button class="btn btn-primary loading">Loading...</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Form Elements Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Form Elements</h2>
+                    <p>Modern form inputs with enhanced focus states</p>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="component-demo">
+                            <h3 class="component-title">Text Inputs</h3>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" class="form-control" placeholder="Enter password">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="component-demo">
+                            <h3 class="component-title">Select & Textarea</h3>
+                            <div class="form-group">
+                                <label>Select Option</label>
+                                <select class="form-control">
+                                    <option>Choose an option</option>
+                                    <option>Option 1</option>
+                                    <option>Option 2</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea class="form-control" rows="3" placeholder="Enter your message"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Cards Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Cards & Job Listings</h2>
+                    <p>Modern card designs with hover effects</p>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card hover-lift">
+                            <div class="card-body">
+                                <h4>Software Engineer</h4>
+                                <p class="text-secondary">Tech Company Inc.</p>
+                                <div class="job-meta">
+                                    <span class="job-meta-item"><i class="fa fa-map-marker"></i> Bangalore</span>
+                                    <span class="job-meta-item"><i class="fa fa-briefcase"></i> 2-5 Years</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm mt-3">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card hover-lift">
+                            <div class="card-body">
+                                <h4>Marketing Manager</h4>
+                                <p class="text-secondary">Digital Solutions Ltd.</p>
+                                <div class="job-meta">
+                                    <span class="job-meta-item"><i class="fa fa-map-marker"></i> Mumbai</span>
+                                    <span class="job-meta-item"><i class="fa fa-briefcase"></i> 3-7 Years</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm mt-3">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card hover-lift">
+                            <div class="card-body">
+                                <h4>Data Analyst</h4>
+                                <p class="text-secondary">Analytics Pro</p>
+                                <div class="job-meta">
+                                    <span class="job-meta-item"><i class="fa fa-map-marker"></i> Delhi</span>
+                                    <span class="job-meta-item"><i class="fa fa-briefcase"></i> 1-3 Years</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm mt-3">Apply Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Alerts Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Alerts & Notifications</h2>
+                    <p>Modern alert styles for different message types</p>
+                </div>
+
+                <div class="component-demo">
+                    <div class="alert alert-info">
+                        <i class="fa fa-info-circle"></i>
+                        <span>This is an informational message with modern styling.</span>
+                    </div>
+
+                    <div class="alert alert-success">
+                        <i class="fa fa-check-circle"></i>
+                        <span>Success! Your action was completed successfully.</span>
+                    </div>
+
+                    <div class="alert alert-warning">
+                        <i class="fa fa-exclamation-triangle"></i>
+                        <span>Warning: Please review this information carefully.</span>
+                    </div>
+
+                    <div class="alert alert-danger">
+                        <i class="fa fa-times-circle"></i>
+                        <span>Error: Something went wrong. Please try again.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Badges Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Badges & Tags</h2>
+                    <p>Modern badge styles for status indicators</p>
+                </div>
+
+                <div class="component-demo">
+                    <h3 class="component-title">Status Badges</h3>
+                    <span class="badge badge-primary">New</span>
+                    <span class="badge badge-success">Active</span>
+                    <span class="badge badge-warning">Pending</span>
+                    <span class="badge badge-danger">Closed</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Utility Classes Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Utility Classes</h2>
+                    <p>Helpful utility classes for common effects</p>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="component-demo">
+                            <h3 class="component-title">Shadows</h3>
+                            <div class="p-3 mb-3 shadow-sm bg-white rounded">Shadow Small</div>
+                            <div class="p-3 mb-3 shadow-md bg-white rounded">Shadow Medium</div>
+                            <div class="p-3 mb-3 shadow-lg bg-white rounded">Shadow Large</div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="component-demo">
+                            <h3 class="component-title">Rounded Corners</h3>
+                            <div class="p-3 mb-3 bg-gradient-primary text-white rounded">Rounded</div>
+                            <div class="p-3 mb-3 bg-gradient-secondary text-white rounded-lg">Rounded Large</div>
+                            <div class="p-3 mb-3 bg-gradient-success text-white rounded-xl">Rounded XL</div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="component-demo">
+                            <h3 class="component-title">Hover Effects</h3>
+                            <div class="p-3 mb-3 bg-white shadow-sm rounded hover-lift">Hover Lift</div>
+                            <div class="p-3 mb-3 bg-white shadow-sm rounded hover-scale">Hover Scale</div>
+                            <div class="p-3 mb-3 bg-white shadow-sm rounded hover-glow">Hover Glow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Color Palette Section -->
+        <div class="showcase-section">
+            <div class="container">
+                <div class="showcase-title">
+                    <h2>Color Palette</h2>
+                    <p>Modern color scheme used throughout the portal</p>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="p-4 bg-gradient-primary text-white rounded-lg text-center mb-3">
+                            <h5>Primary</h5>
+                            <p class="mb-0">#00c0ef</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="p-4 bg-gradient-secondary text-white rounded-lg text-center mb-3">
+                            <h5>Secondary</h5>
+                            <p class="mb-0">#667eea</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="p-4 bg-gradient-success text-white rounded-lg text-center mb-3">
+                            <h5>Success</h5>
+                            <p class="mb-0">#10b981</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="p-4" style="background: #f59e0b; color: white; border-radius: 12px; text-align: center;">
+                            <h5>Accent</h5>
+                            <p class="mb-0">#f59e0b</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <a href="#" class="back-to-top">
+            <i class="fa fa-chevron-up"></i>
+        </a>
+    </div>
+
+    <!-- Modern UI Interactions -->
+    <script src="js/modern-ui-interactions.js"></script>
+</body>
+</html>
+

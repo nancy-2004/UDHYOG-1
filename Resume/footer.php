@@ -1,0 +1,114 @@
+<footer  id="footer">
+				<div class="container">
+					<div class="row">
+					    	<div class="footer-ribbon">
+							<span>Get in Touch</span>
+						</div>
+						
+						<div class="col-md-9">
+							<h4>About Udhyog</h4>
+							<p></p>
+							<hr class="light">
+							<div class="row">
+								<div class="col-md-4">
+									<h5 style="font-size: 12px;margin-bottom:5px;">INFORMATION</h5>
+									<ul class="list list-icons list-icons-sm">
+										<li style="line-height: 18px;"><a href="../about.php" title="dawninfosystem" ><i class="fa fa-caret-right"></i> About Us</a></li>
+										<li style="line-height: 18px;"><a href="https://www.udhyog.com/termservice.php" title=""  ><i class="fa fa-caret-right"></i> Terms &amp; Conditions</a></li>
+										<li style="line-height: 18px;"><a href="https://www.udhyog.com/privacypolicy.php" title="" ><i class="fa fa-caret-right"></i> Privacy Policy</a></li>
+										<li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" title="" ><i class="fa fa-caret-right"></i> Contact Us</a></li>
+										<li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" title="" ><i class="fa fa-caret-right"></i> FAQs</a></li>
+										<h5 style="font-size: 12px;margin:10px;">TRAINING</h5>
+									    <li style="line-height: 18px;"><a href="http://trainer.udhyog.com/" ><i class="fa fa-caret-right"></i> Interview Skill Up</a></li>
+										<li style="line-height: 18px;"><a href="http://trainer.udhyog.com/" ><i class="fa fa-caret-right"></i> Industrial Awareness </a></li>
+										<li style="line-height: 18px;"><a href="http://trainer.udhyog.com/" ><i class="fa fa-caret-right"></i> Presentation Skill Up</a></li>
+										<li style="line-height: 18px;"><a href="http://trainer.udhyog.com/" ><i class="fa fa-caret-right"></i> Technical Skill Up</a></li>
+										<li style="line-height: 18px;"><a href="http://trainer.udhyog.com/" ><i class="fa fa-caret-right"></i> Soft Skill Up</a></li>
+										
+									</ul>
+								</div>
+								<div class="col-md-4">
+									<h5 style="font-size: 12px;margin-bottom:5px;">JOB SEEKERS</h5>
+									<ul class="list list-icons list-icons-sm">
+										<li style="line-height: 18px;"><a href="https://www.udhyog.com/Resume/index.php" ><i class="fa fa-caret-right"></i>	Resume Writing</a></li>
+                                        <li style="line-height: 18px;"><a href="https://www.udhyog.com/Resume/job-reference/index.php" ><i class="fa fa-caret-right"></i> Job Reference</a></li>
+                                        <li style="line-height: 18px;"><a href="https://www.udhyog.com/job_certificationcourse.php" ><i class="fa fa-caret-right"></i> Certification Courses</a></li>
+                						<li style="line-height: 18px;"><a href="https://www.udhyog.com/register-candidates.php" ><i class="fa fa-caret-right"></i> Register Now</a></li>
+                                		<li style="line-height: 18px;"><a href="https://www.udhyog.com/index.php" ><i class="fa fa-caret-right"></i> Search Jobs</a></li>
+                						<h5 style="font-size: 12px;margin:10px;">BLOG</h5>
+									                      <li style="line-height: 18px;"><a href="https://www.udhyog.com/blog_interview.php" ><i class="fa fa-caret-right"></i> Interview Tips</a></li>
+                                        <li style="line-height: 18px;"><a href="https://www.udhyog.com/blog_hrarticles.php" ><i class="fa fa-caret-right"></i> HR Articles</a></li>
+                                        <li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" ><i class="fa fa-caret-right"></i> Govt. Notifications Skill Up</a></li>
+                                        <li style="line-height: 18px;"><a href="https://www.udhyog.com/register-candidates.php" ><i class="fa fa-caret-right"></i> Registration Form</a></li>	
+                                        <li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" ><i class="fa fa-caret-right"></i> Testimonials</a></li>							
+									</ul>
+								</div>
+								<div class="col-md-4">
+									<h5 style="font-size: 12px;margin-bottom:5px;">RECRUITERS</h5>
+									<ul class="list list-icons list-icons-sm">
+    									<li style="line-height: 18px;"><a href="https://www.udhyog.com/Resume%20database/index.php" ><i class="fa fa-caret-right"></i> Resume Database </a></li>
+                    					<li style="line-height: 18px;"><a href="https://www.udhyog.com/Resume%20database/job-flash/index.php" ><i class="fa fa-caret-right"></i> Jobs Flash</a></li>
+                    					<li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" ><i class="fa fa-caret-right"></i> Head Hunting</a></li> 
+                                		<li style="line-height: 18px;"><a href="https://www.udhyog.com/rec_hiresupport.php" ><i class="fa fa-caret-right"></i> Hiring Support</a></li>
+                                		<li style="line-height: 18px;"><a href="https://www.udhyog.com/rec_staff.php" ><i class="fa fa-caret-right"></i> Staffing Solution</a></li>	
+										<h5 style="font-size: 12px;margin:10px;">VAS</h5>
+									    <li style="line-height: 18px;"><a href="https://www.udhyog.com/brand.php" ><i class="fa fa-caret-right"></i> Branding/Advertisment</a></li>
+                    					<li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" ><i class="fa fa-caret-right"></i> Educational Trust </a></li>
+                    					<li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" ><i class="fa fa-caret-right"></i> CSR Activites</a></li>
+                    					<li style="line-height: 18px;"><a href="https://www.udhyog.com/contactus.php" ><i class="fa fa-caret-right"></i> Campus Interview</a></li>								
+									</ul>
+								</div>	
+							</div>
+						</div>
+						<div class="col-md-3" style=" box-shadow: 0 0 10px 10px  #949090;">
+							<h5 class="mb-sm" style="padding:10px;">Contact Us</h5>								
+							<form action="" method="post" role="form" class="contactForm">
+								<div class="form-row">
+									<div class="form-group col-md-12">
+										<input type="text" name="name" class="form-control" id="name" placeholder="Enter Your Name"/>
+										<span id="error_name" class="text-danger"></span>
+									</div>
+									<div class="form-group col-md-12">
+										<input type="email" class="form-control" name="email" id="email" placeholder="Enter Your Email"/>
+										<span id="error_email" class="text-danger"></span>
+									</div>
+							   
+									<div class="form-group col-md-12">
+									  <input type="number" class="form-control" name="contactno" maxlength="10" id="contactno" placeholder="Enter Your Contact Number"/>
+									  <span id="error_phone" class="text-danger"></span>
+									</div>
+									<div class="form-group col-md-12">
+										<input type="text" class="form-control" name="title" placeholder="Enter Your Subject here">
+									  <span id="error_subject" class="text-danger"></span>
+									</div>
+								
+								<div class="form-group col-md-12">
+								  <textarea class="form-control" name="message" id="message" placeholder="Enter Your Comments here"></textarea>
+								 <span id="error_message" class="text-danger"></span>
+								</div> 
+								</div>
+									<div class="text-center"><button type="submit" name="save" id="submit" class="btn btn-warning">Send Message</button></div><br>
+							</form>
+						</div>
+					</div>
+				</div>
+				<div class="footer-copyright">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-1">								
+							</div>
+							<div class="col-md-7">
+								<center><p>© Copyright 2018. All Rights Reserved.<a href="index.php">UDHYOG.COM</a></p></center>
+							</div>
+							<div class="col-md-4">
+								<nav id="sub-menu">
+									<ul>										
+										<li><a href="https://www.udhyog.com/Resume/contactus.php">Sitemap</a></li>
+										<li><a href="https://www.udhyog.com/Resume/contactus.php">Contact</a></li>
+									</ul>
+								</nav>
+							</div>
+						</div>
+					</div>
+				</div>
+			</footer>

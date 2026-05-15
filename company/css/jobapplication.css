@@ -1,0 +1,45 @@
+.post-list .single-post h6 {
+			margin-top: 10px;
+			color: #888;
+			font-size: 14px;
+			font-weight: 300;
+			margin-bottom: 15px;
+		}
+		
+		select {
+		padding:5px;
+		margin: 0;
+		background: -moz-linear-gradient(0deg, #66e0ff 50%, #00c0ef 100%);
+		background: -webkit-linear-gradient(0deg, #66e0ff 50%, #00c0ef 100%);
+		background: -ms-linear-gradient(0deg, #66e0ff 50%, #00c0ef 100%);
+		color:#000;
+		border:none;
+		outline:none;
+		display: inline-block;
+		-webkit-appearance:display;
+		-moz-appearance:display;   
+}
+				.active-one
+				{
+					 background-image: -moz-linear-gradient(0deg, #87ddda 0%, #00c0ef 100%);
+  background-image: -webkit-linear-gradient(0deg, #87ddda 0%, #00c0ef 100%);
+  background-image: -ms-linear-gradient(0deg, #87ddda 0%, #00c0ef 100%);
+				}
+				.nav-link::after 
+				{					
+					display:none;
+				}
+				.sidebar .single-blog h3 { 
+				  text-align:center!important;
+				}
+				.sidebar .single-slidebar h3 {
+				margin-bottom: 20px;
+				background: black;
+				color: #fff;			
+				text-align: center;
+				font-size:18px;
+				padding:10px;
+				}
+				.sidebar .owl-dot {
+					display:none;
+				}

@@ -1,0 +1,4 @@
+[11-Dec-2019 10:23:56 UTC] PHP Warning:  require_once(db.php): failed to open stream: No such file or directory in /home/p425fjctjeyg/public_html/blog.udhyog.com/blog_interview.php on line 8
+[11-Dec-2019 10:23:56 UTC] PHP Fatal error:  require_once(): Failed opening required 'db.php' (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/p425fjctjeyg/public_html/blog.udhyog.com/blog_interview.php on line 8
+[11-Dec-2019 10:24:31 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/p425fjctjeyg/public_html/blog.udhyog.com/blog_interview.php on line 549
+[11-Dec-2019 10:24:31 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/p425fjctjeyg/public_html/blog.udhyog.com/blog_interview.php on line 549

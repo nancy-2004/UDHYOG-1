@@ -1,0 +1,331 @@
+[06-Mar-2020 02:41:21 UTC] PHP Notice:  Undefined index: name in /home/p425fjctjeyg/public_html/Resume/job-reference/profile.php on line 340
+[23-May-2020 01:26:40 UTC] PHP Notice:  Undefined index: name in /home/p425fjctjeyg/public_html/Resume/job-reference/profile.php on line 340
+[22-Jan-2026 11:04:24 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[22-Jan-2026 11:04:24 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[22-Jan-2026 11:04:24 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[22-Jan-2026 11:04:24 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[22-Jan-2026 11:04:24 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[22-Jan-2026 11:04:24 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[22-Jan-2026 11:04:24 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[24-Jan-2026 07:11:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[24-Jan-2026 07:11:55 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[24-Jan-2026 07:11:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[24-Jan-2026 07:11:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[24-Jan-2026 07:11:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[24-Jan-2026 07:11:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 07:11:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[24-Jan-2026 07:12:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[24-Jan-2026 07:12:29 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[24-Jan-2026 07:12:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[24-Jan-2026 07:12:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[24-Jan-2026 07:12:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[24-Jan-2026 07:12:29 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 07:12:29 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[24-Jan-2026 07:13:03 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[24-Jan-2026 07:13:03 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[24-Jan-2026 07:13:03 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[24-Jan-2026 07:13:03 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[24-Jan-2026 07:13:03 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[24-Jan-2026 07:13:03 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 07:13:03 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[24-Jan-2026 12:10:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[24-Jan-2026 12:10:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[24-Jan-2026 12:10:40 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[24-Jan-2026 12:10:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[24-Jan-2026 12:10:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[24-Jan-2026 12:10:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[24-Jan-2026 12:10:40 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[26-Jan-2026 06:24:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[26-Jan-2026 06:24:35 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[26-Jan-2026 06:24:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[26-Jan-2026 06:24:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[26-Jan-2026 06:24:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[26-Jan-2026 06:24:35 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[26-Jan-2026 06:24:35 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[27-Jan-2026 11:22:17 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[27-Jan-2026 11:22:17 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[27-Jan-2026 11:22:17 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[27-Jan-2026 11:22:17 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[27-Jan-2026 11:22:17 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[27-Jan-2026 11:22:17 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[27-Jan-2026 11:22:17 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[02-Feb-2026 09:36:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[02-Feb-2026 09:36:56 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[02-Feb-2026 09:36:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[02-Feb-2026 09:36:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[02-Feb-2026 09:36:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[02-Feb-2026 09:36:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[02-Feb-2026 09:36:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[02-Feb-2026 10:10:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[02-Feb-2026 10:10:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[02-Feb-2026 10:10:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[02-Feb-2026 10:10:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[02-Feb-2026 10:10:12 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[02-Feb-2026 10:10:12 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[02-Feb-2026 10:10:12 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[07-Feb-2026 18:27:49 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[07-Feb-2026 18:27:49 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[07-Feb-2026 18:27:49 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[07-Feb-2026 18:27:52 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[07-Feb-2026 18:27:52 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[07-Feb-2026 18:27:52 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[07-Feb-2026 18:27:52 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[07-Feb-2026 18:27:55 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[07-Feb-2026 18:27:55 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[07-Feb-2026 18:27:55 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[07-Feb-2026 18:27:57 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[07-Feb-2026 18:27:57 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[07-Feb-2026 18:27:57 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[07-Feb-2026 18:27:58 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[07-Feb-2026 18:27:58 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[07-Feb-2026 18:27:58 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[11-Feb-2026 07:11:41 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[11-Feb-2026 07:11:41 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[11-Feb-2026 07:11:41 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[11-Feb-2026 07:11:41 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[11-Feb-2026 07:11:41 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[11-Feb-2026 07:11:41 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[11-Feb-2026 07:11:41 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[13-Feb-2026 03:39:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[13-Feb-2026 03:39:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[13-Feb-2026 03:39:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[13-Feb-2026 03:39:56 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[13-Feb-2026 03:39:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[13-Feb-2026 03:39:56 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[13-Feb-2026 03:39:56 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[13-Feb-2026 03:41:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[13-Feb-2026 03:41:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[13-Feb-2026 03:41:16 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[13-Feb-2026 03:41:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[13-Feb-2026 03:41:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[13-Feb-2026 03:41:16 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[13-Feb-2026 03:41:16 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[01-Mar-2026 00:35:40 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[01-Mar-2026 00:35:40 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 171
+[01-Mar-2026 00:35:40 UTC] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 172
+[01-Mar-2026 00:35:40 UTC] PHP Notice:  Trying to access array offset on value of type null in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 173
+[01-Mar-2026 00:35:44 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[01-Mar-2026 00:35:44 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 27
+[01-Mar-2026 00:35:44 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 28
+[01-Mar-2026 00:35:45 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[01-Mar-2026 00:35:45 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[01-Mar-2026 00:35:45 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 191
+[01-Mar-2026 00:35:47 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[01-Mar-2026 00:35:47 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 188
+[01-Mar-2026 00:35:47 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 217
+[01-Mar-2026 00:35:48 UTC] PHP Notice:  Undefined variable: con in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[01-Mar-2026 00:35:48 UTC] PHP Warning:  mysqli_query() expects parameter 1 to be mysqli, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 9
+[01-Mar-2026 00:35:48 UTC] PHP Warning:  mysqli_num_rows() expects parameter 1 to be mysqli_result, null given in /home/p425fjctjeyg/public_html/Resume/job-reference/action.php on line 10
+[11-Mar-2026 07:30:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[11-Mar-2026 07:30:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[11-Mar-2026 07:30:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[11-Mar-2026 07:30:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[11-Mar-2026 07:31:05 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[11-Mar-2026 07:31:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[11-Mar-2026 07:31:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:52:25 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:52:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:52:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:52:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:52:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:52:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 06:53:02 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 12:23:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[12-Mar-2026 12:23:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[12-Mar-2026 12:23:22 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[12-Mar-2026 12:23:27 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[12-Mar-2026 12:23:33 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[12-Mar-2026 12:23:38 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[12-Mar-2026 12:23:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[13-Mar-2026 11:14:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[13-Mar-2026 11:14:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[13-Mar-2026 11:14:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[13-Mar-2026 11:15:00 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[13-Mar-2026 11:15:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[13-Mar-2026 11:15:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[13-Mar-2026 11:15:21 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:17 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:23 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:35 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[14-Mar-2026 08:45:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[16-Mar-2026 12:23:40 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[16-Mar-2026 12:23:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[16-Mar-2026 12:23:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[16-Mar-2026 12:23:59 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[16-Mar-2026 12:24:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[16-Mar-2026 12:24:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[16-Mar-2026 12:24:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:28:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Mar-2026 06:28:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:28:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:28:29 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:28:34 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:28:39 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:28:44 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:37:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Mar-2026 06:37:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:37:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:38:02 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:38:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:38:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:38:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:44:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Mar-2026 06:44:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:44:52 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:44:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:03 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:11 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:37 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:43 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Mar-2026 06:45:48 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:45:54 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:00 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:06 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Mar-2026 06:46:12 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:18 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:30 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:46:42 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:47:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:47:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:47:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:48:02 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:48:08 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Mar-2026 06:48:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[26-Mar-2026 06:48:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[28-Mar-2026 06:53:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[28-Mar-2026 06:53:56 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[28-Mar-2026 06:54:01 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[28-Mar-2026 06:54:07 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[28-Mar-2026 06:54:13 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[28-Mar-2026 06:54:19 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[28-Mar-2026 06:54:24 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 32
+[01-Apr-2026 04:59:26 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[01-Apr-2026 04:59:31 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[01-Apr-2026 04:59:36 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[01-Apr-2026 04:59:41 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[01-Apr-2026 04:59:46 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[01-Apr-2026 04:59:51 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[01-Apr-2026 04:59:57 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:29:49 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:29:53 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:29:58 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:30:04 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:30:10 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:30:15 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
+[26-Apr-2026 13:30:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 262144 bytes) in /home/p425fjctjeyg/public_html/Resume/job-reference/db.php on line 24
