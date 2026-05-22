@@ -536,22 +536,27 @@ $company = $result->fetch_assoc();
 									
 <?php
 $total_credits = $company['plan_credits'];
-$used_credits  = $total_credits - $company['resume_credits'];
-$avail_credits = $company['resume_credits'];
+
+if ($company['is_unlimited'] == 1) {
+    $total_credits  = 'Unlimited';
+    $used_credits   = 'N/A';
+    $avail_credits  = 'Unlimited';
+} else {
+    $used_credits  = $total_credits - $company['resume_credits'];
+    $avail_credits = $company['resume_credits'];
+}
 ?>
 
 <div style="font-size:14px; line-height:28px;">
 
-    <?php if(strtolower($total_credits) == 'unlimited') { ?>
-        
+    <?php if ($company['is_unlimited'] == 1) { ?>
+
         <div><strong>Available Credits:</strong> Unlimited!</div>
 
     <?php } else { ?>
 
         <div><strong>Total Credits:</strong> <?php echo $total_credits; ?></div>
-        
         <div><strong>Used Credits:</strong> <?php echo $used_credits; ?></div>
-        
         <div><strong>Available Credits:</strong> <?php echo $avail_credits; ?></div>
 
     <?php } ?>
@@ -596,22 +601,27 @@ $avail_credits = $company['resume_credits'];
 								<div class="alert alert-info">
 <?php
 $total_credits = $company['plan_credits'];
-$used_credits  = $total_credits - $company['resume_credits'];
-$avail_credits = $company['resume_credits'];
+
+if ($company['is_unlimited'] == 1) {
+    $total_credits  = 'Unlimited';
+    $used_credits   = 'N/A';
+    $avail_credits  = 'Unlimited';
+} else {
+    $used_credits  = $total_credits - $company['resume_credits'];
+    $avail_credits = $company['resume_credits'];
+}
 ?>
 
 <div style="font-size:14px; line-height:28px;">
 
-    <?php if(strtolower($total_credits) == 'unlimited') { ?>
-        
+    <?php if ($company['is_unlimited'] == 1) { ?>
+
         <div><strong>Available Credits:</strong> Unlimited!</div>
 
     <?php } else { ?>
 
         <div><strong>Total Credits:</strong> <?php echo $total_credits; ?></div>
-        
         <div><strong>Used Credits:</strong> <?php echo $used_credits; ?></div>
-        
         <div><strong>Available Credits:</strong> <?php echo $avail_credits; ?></div>
 
     <?php } ?>
@@ -654,6 +664,7 @@ $avail_credits = $company['resume_credits'];
 								<h2>Create Job Post </h2>
 							</div>
 							<form action="addpost.php" method="post" role="form" autocomplete="on">
+								<input type="hidden" id="mcqRawData" name="mcq_raw">
 								<?php
 								$sql = "SELECT * FROM company WHERE id_company='$_SESSION[id_company]'";
 								$result = $conn->query($sql);
@@ -1950,10 +1961,11 @@ $avail_credits = $company['resume_credits'];
         $('#skill-suggestions').hide();
         $('#jobtitle_list').hide();
     }
-});		$(document).on('click', '.title-item', function() {
-				$('#jobtitle').val($(this).text());
-				$('#jobtitle_list').fadeOut();
-			});
+});
+//  });		$(document).on('click', '.title-item', function() {
+// // 				$('#jobtitle').val($(this).text());
+// // 				$('#jobtitle_list').fadeOut();
+// // 			});
 
 
 	var skillsArray = [];
@@ -2367,149 +2379,295 @@ $('#jobskill').on('keydown', function(e) {
 			});
 
 			$("#submit").click(function(e) {
+    e.preventDefault();
+
+    let hasError = false;
+
+    function showError(fieldId, errorId, message) {
+        $("#" + fieldId).css("border-color", "#FF0000");
+        $("#" + errorId).text(message);
+        if (!hasError) {
+            $("html, body").animate({ scrollTop: $("#" + fieldId).offset().top - 100 }, 400);
+            $("#" + fieldId).focus();
+        }
+        hasError = true;
+    }
+
+    function clearError(fieldId, errorId) {
+        $("#" + fieldId).css("border-color", "");
+        $("#" + errorId).text("");
+    }
+
+    if ($("#jobtitle").val() == '') { showError("jobtitle", "error_jobtitle", "* Please enter a Job Title!"); } else { clearError("jobtitle", "error_jobtitle"); }
+    if ($("#website").val() == '') { showError("website", "error_website", "* Please enter a website!"); } else { clearError("website", "error_website"); }
+    if ($("#skillsHidden").val() == '') { $("#jobskill").css("border-color", "#FF0000"); $("#error_jobskill_submit").show(); hasError = true; } else { $("#jobskill").css("border-color", ""); $("#error_jobskill_submit").hide(); }
+    if ($("#hire").val() == '') { showError("hire", "error_hire", "* Please enter No of Vacancy!"); } else { clearError("hire", "error_hire"); }
+    if ($("#jobtype").val() == '') { showError("jobtype", "error_jobtype", "* Please select a Job Type!"); } else { clearError("jobtype", "error_jobtype"); }
+    if ($("#location").val() == '') { showError("location", "error_location", "* Please select Location!"); } else { clearError("location", "error_location"); }
+    if ($("#industry").val() == '') { showError("industry", "error_industry", "* Please select Industry!"); } else { clearError("industry", "error_industry"); }
+    if ($("#functional").val() == '') { showError("functional", "error_functional", "* Please select Functional Area!"); } else { clearError("functional", "error_functional"); }
+    if ($("#lang").val() == '') { showError("lang", "error_lang", "* Please select Languages!"); } else { clearError("lang", "error_lang"); }
+    if ($("#exp_from").val() == '') { showError("exp_from", "error_exp", "* Please enter min experience!"); } else { clearError("exp_from", "error_exp"); }
+    if ($("#exp_to").val() == '') { showError("exp_to", "error_exp1", "* Please enter max experience!"); } else { clearError("exp_to", "error_exp1"); }
+    if ($("#currency").val() == '') { showError("currency", "error_currency", "* Please select Currency!"); } else { clearError("currency", "error_currency"); }
+    if ($("#minsalary").val().replace(/,/g,'') === '') { showError("minsalary", "error_minsalary", "* Min salary required!"); } else { clearError("minsalary", "error_minsalary"); }
+    if ($("#maxsalary").val().replace(/,/g,'') === '') { showError("maxsalary", "error_maxsalary", "* Max salary required!"); } else { clearError("maxsalary", "error_maxsalary"); }
+    if ($("#exp_annum").val() == '') { showError("exp_annum", "error_annum", "* Please select salary period!"); } else { clearError("exp_annum", "error_annum"); }
+
+    if (hasError) return;
+
+    // ✅ All valid — call Gemini AI
+    var description = '';
+    if (typeof tinymce !== 'undefined' && tinymce.get('description') !== null) {
+        description = tinymce.get('description').getContent({format: 'text'});
+    }
+
+    $("#aiLoadingOverlay").fadeIn(300);
+
+    $.ajax({
+        url: 'generate_mcq.php',
+        method: 'POST',
+		 dataType: 'json', 
+        data: {
+            jobtitle:    $("#jobtitle").val(),
+            description: description,
+            skills:      $("#skillsHidden").val(),
+            qualification: $("#langOpt2").val() ? $("#langOpt2").val().join(', ') : '',
+            industrytype: $("#industry").val(),
+            fun_area:    $("#functional").val(),
+            exp_from:    $("#exp_from").val(),
+            exp_to:      $("#exp_to").val()
+        },
+success: function(data) {
+    $("#aiLoadingOverlay").fadeOut(300);
+    try {
+        if (data.error) { alert('AI Error: ' + data.error); return; }
+
+                var html = '';
+                data.questions.forEach(function(q, i) {
+                    html += '<div class="mcq-card">';
+                    html += '<div class="q-num">Question ' + (i+1) + ' of 10</div>';
+                    html += '<div class="q-text">' + q.question + '</div>';
+                    ['A','B','C','D'].forEach(function(opt) {
+                        html += '<div class="mcq-option"><strong>' + opt + '.</strong> ' + q.options[opt] + '</div>';
+                    });
+                    html += '<div class="mcq-answer">✔ Correct Answer: ' + q.answer + ' — ' + q.options[q.answer] + '</div>';
+                    html += '</div>';
+                });
+
+                $('#mcqContent').html(html);
+                $('#mcqRawData').val(JSON.stringify(data.questions));
+                $("#mcqOverlay").fadeIn(400);
+                $("html,body").animate({scrollTop:0}, 300);
+
+            } catch(err) {
+                alert('Failed to parse AI response. Please try again.');
+                console.error(err, response);
+            }
+        },
+        error: function() {
+            $("#aiLoadingOverlay").fadeOut(300);
+            alert('Failed to connect to AI. Please check your API key and try again.');
+        }
+    });
+});
+
+// Approve — submit form with MCQ data
+// Approve — submit form with MCQ data
+$("#approveBtn").click(function() {
+    // Remove any previously appended hidden inputs to avoid duplicates
+    $("input[name='mcq_data']").remove();
+    $("input[name='ai_approved']").remove();
+
+    // ✅ Properly sync TinyMCE content to the textarea
+    if (typeof tinymce !== 'undefined') {
+        tinymce.editors.forEach(function(editor) {
+            editor.save(); // saves content back to the underlying textarea
+        });
+    }
+
+    var mcqRaw = $("#mcqRawData").val();
+    if (!mcqRaw) {
+        alert('MCQ data is missing. Please try submitting again.');
+        return;
+    }
+
+    var form = $("form[action='addpost.php']");
+
+    $('<input>').attr({
+        type: 'hidden',
+        name: 'mcq_data',
+        value: mcqRaw
+    }).appendTo(form);
+
+    $('<input>').attr({
+        type: 'hidden',
+        name: 'ai_approved',
+        value: '1'
+    }).appendTo(form);
+
+    // ✅ Clean salary values before submit (strip commas)
+    var minVal = $("#minsalary").val().replace(/,/g, '');
+    var maxVal = $("#maxsalary").val().replace(/,/g, '');
+    $("#minsalary").val(minVal);
+    $("#maxsalary").val(maxVal);
+
+    // Submit the form without being blocked by the button named/id "submit".
+    HTMLFormElement.prototype.submit.call(form[0]);
+});
+
+// Reject — close modal and go back to form
+$("#rejectBtn").click(function() {
+    if (confirm('Reject these questions and go back to the form?')) {
+        $("#mcqOverlay").fadeOut(300);
+    }
+});
+
+        }); // ← closes $(document).ready
+    // 
 
 
-				let hasError = false;
+			// 	let hasError = false;
 
-				// Helper function - marks error + focuses first error field
-				function showError(fieldId, errorId, message) {
-					$("#" + fieldId).css("border-color", "#FF0000");
-					$("#" + errorId).text(message);
-					if (!hasError) {
-						// ✅ Scroll and focus to FIRST error field only
-						$("html, body").animate({
-							scrollTop: $("#" + fieldId).offset().top - 100
-						}, 400);
-						$("#" + fieldId).focus();
-					}
-					hasError = true;
-				}
+			// 	// Helper function - marks error + focuses first error field
+			// 	function showError(fieldId, errorId, message) {
+			// 		$("#" + fieldId).css("border-color", "#FF0000");
+			// 		$("#" + errorId).text(message);
+			// 		if (!hasError) {
+			// 			// ✅ Scroll and focus to FIRST error field only
+			// 			$("html, body").animate({
+			// 				scrollTop: $("#" + fieldId).offset().top - 100
+			// 			}, 400);
+			// 			$("#" + fieldId).focus();
+			// 		}
+			// 		hasError = true;
+			// 	}
 
-				function clearError(fieldId, errorId) {
-					$("#" + fieldId).css("border-color", "");
-					$("#" + errorId).text("");
-				}
+			// 	function clearError(fieldId, errorId) {
+			// 		$("#" + fieldId).css("border-color", "");
+			// 		$("#" + errorId).text("");
+			// 	}
 
-				// Validate each field
-				if ($("#jobtitle").val() == '') {
-					showError("jobtitle", "error_jobtitle", "* Please enter a Job Title!");
-				} else {
-					clearError("jobtitle", "error_jobtitle");
-				}
+			// 	// Validate each field
+			// 	if ($("#jobtitle").val() == '') {
+			// 		showError("jobtitle", "error_jobtitle", "* Please enter a Job Title!");
+			// 	} else {
+			// 		clearError("jobtitle", "error_jobtitle");
+			// 	}
 
-				if ($("#website").val() == '') {
-					showError("website", "error_website", "* Please enter a website!");
-				} else {
-					clearError("website", "error_website");
-				}
+			// 	if ($("#website").val() == '') {
+			// 		showError("website", "error_website", "* Please enter a website!");
+			// 	} else {
+			// 		clearError("website", "error_website");
+			// 	}
 
-				if ($("#qualification").val() == '') {
-					showError("qualification", "error_qualification", "* Please enter a qualification!");
-				} else {
-					clearError("qualification", "error_qualification");
-				}
+			// 	if ($("#qualification").val() == '') {
+			// 		showError("qualification", "error_qualification", "* Please enter a qualification!");
+			// 	} else {
+			// 		clearError("qualification", "error_qualification");
+			// 	}
 
-				if ($("#skillsHidden").val() == '') {
-					$("#jobskill").css("border-color", "#FF0000");
-					$("#error_jobskill_submit").show(); // ✅ Show near submit
-					hasError = true;
-				} else {
-					$("#jobskill").css("border-color", "");
-					$("#error_jobskill_submit").hide(); // ✅ Hide when skill is selected
-				}
+			// 	if ($("#skillsHidden").val() == '') {
+			// 		$("#jobskill").css("border-color", "#FF0000");
+			// 		$("#error_jobskill_submit").show(); // ✅ Show near submit
+			// 		hasError = true;
+			// 	} else {
+			// 		$("#jobskill").css("border-color", "");
+			// 		$("#error_jobskill_submit").hide(); // ✅ Hide when skill is selected
+			// 	}
 
-				if ($("#address").val() == '') {
-					showError("address", "error_address", "* Please enter an address!");
-				} else {
-					clearError("address", "error_address");
-				}
+			// 	if ($("#address").val() == '') {
+			// 		showError("address", "error_address", "* Please enter an address!");
+			// 	} else {
+			// 		clearError("address", "error_address");
+			// 	}
 
-				if ($("#hire").val() == '') {
-					showError("hire", "error_hire", "* Please enter No of Vacancy!");
-				} else {
-					clearError("hire", "error_hire");
-				}
+			// 	if ($("#hire").val() == '') {
+			// 		showError("hire", "error_hire", "* Please enter No of Vacancy!");
+			// 	} else {
+			// 		clearError("hire", "error_hire");
+			// 	}
 
-				if ($("#jobtype").val() == '') {
-					showError("jobtype", "error_jobtype", "* Please select a Job Type!");
-				} else {
-					clearError("jobtype", "error_jobtype");
-				}
+			// 	if ($("#jobtype").val() == '') {
+			// 		showError("jobtype", "error_jobtype", "* Please select a Job Type!");
+			// 	} else {
+			// 		clearError("jobtype", "error_jobtype");
+			// 	}
 
-				if ($("#location").val() == '') {
-					showError("location", "error_location", "* Please select Location from the list!");
-				} else {
-					clearError("location", "error_location");
-				}
+			// 	if ($("#location").val() == '') {
+			// 		showError("location", "error_location", "* Please select Location from the list!");
+			// 	} else {
+			// 		clearError("location", "error_location");
+			// 	}
 
-				if ($("#industry").val() == '') {
-					showError("industry", "error_industry", "* Please select your industry from the list!");
-				} else {
-					clearError("industry", "error_industry");
-				}
+			// 	if ($("#industry").val() == '') {
+			// 		showError("industry", "error_industry", "* Please select your industry from the list!");
+			// 	} else {
+			// 		clearError("industry", "error_industry");
+			// 	}
 
-				if ($("#functional").val() == '') {
-					showError("functional", "error_functional", "* Please select your functional area from the list!");
-				} else {
-					clearError("functional", "error_functional");
-				}
+			// 	if ($("#functional").val() == '') {
+			// 		showError("functional", "error_functional", "* Please select your functional area from the list!");
+			// 	} else {
+			// 		clearError("functional", "error_functional");
+			// 	}
 
-				if ($("#lang").val() == '') {
-					showError("lang", "error_lang", "* Please select your languages from the list!");
-				} else {
-					clearError("lang", "error_lang");
-				}
+			// 	if ($("#lang").val() == '') {
+			// 		showError("lang", "error_lang", "* Please select your languages from the list!");
+			// 	} else {
+			// 		clearError("lang", "error_lang");
+			// 	}
 
-				if ($("#exp_from").val() == '') {
-					showError("exp_from", "error_exp", "* Please enter experience from!");
-				} else {
-					clearError("exp_from", "error_exp");
-				}
+			// 	if ($("#exp_from").val() == '') {
+			// 		showError("exp_from", "error_exp", "* Please enter experience from!");
+			// 	} else {
+			// 		clearError("exp_from", "error_exp");
+			// 	}
 
-				if ($("#exp_to").val() == '') {
-					showError("exp_to", "error_exp1", "* Please specify the experience range!");
-				} else {
-					clearError("exp_to", "error_exp1");
-				}
+			// 	if ($("#exp_to").val() == '') {
+			// 		showError("exp_to", "error_exp1", "* Please specify the experience range!");
+			// 	} else {
+			// 		clearError("exp_to", "error_exp1");
+			// 	}
 
-				if ($("#currency").val() == '') {
-					showError("currency", "error_currency", "* Please select a currency!");
-				} else {
-					clearError("currency", "error_currency");
-				}
+			// 	if ($("#currency").val() == '') {
+			// 		showError("currency", "error_currency", "* Please select a currency!");
+			// 	} else {
+			// 		clearError("currency", "error_currency");
+			// 	}
 
-				var minSalary = $("#minsalary").val().replace(/,/g, '');
-				var maxSalary = $("#maxsalary").val().replace(/,/g, '');
+			// 	var minSalary = $("#minsalary").val().replace(/,/g, '');
+			// 	var maxSalary = $("#maxsalary").val().replace(/,/g, '');
 
-				if (minSalary === '') {
-					showError("minsalary", "error_minsalary", "* Minimum salary is required!");
-				} else {
-					clearError("minsalary", "error_minsalary");
-				}
+			// 	if (minSalary === '') {
+			// 		showError("minsalary", "error_minsalary", "* Minimum salary is required!");
+			// 	} else {
+			// 		clearError("minsalary", "error_minsalary");
+			// 	}
 
-				if (maxSalary === '') {
-					showError("maxsalary", "error_maxsalary", "* Maximum salary is required!");
-				} else {
-					clearError("maxsalary", "error_maxsalary");
-				}
+			// 	if (maxSalary === '') {
+			// 		showError("maxsalary", "error_maxsalary", "* Maximum salary is required!");
+			// 	} else {
+			// 		clearError("maxsalary", "error_maxsalary");
+			// 	}
 
-				if ($("#exp_annum").val() == '') {
-					showError("exp_annum", "error_annum", "* Please enter minimum salary for this job!");
-				} else {
-					clearError("exp_annum", "error_annum");
-				}
-				console.log("hasError value:", hasError);
-				console.log($("#skillsHidden").val());
-				// ✅ Only submit if no errors
-				if (hasError) {
-					e.preventDefault();
-				} else {
-					$("#submit").closest("form").submit();
-				}
+			// 	if ($("#exp_annum").val() == '') {
+			// 		showError("exp_annum", "error_annum", "* Please enter minimum salary for this job!");
+			// 	} else {
+			// 		clearError("exp_annum", "error_annum");
+			// 	}
+			// 	console.log("hasError value:", hasError);
+			// 	console.log($("#skillsHidden").val());
+			// 	// ✅ Only submit if no errors
+			// 	if (hasError) {
+			// 		e.preventDefault();
+			// 	} else {
+			// 		$("#submit").closest("form").submit();
+			// 	}
 
-			});
-		});
-	</script>
+			// 
+		
+	<!-- </script> -->
 	<script>
 		$("#skills").tagsinput({
 			maxTags: 15
@@ -2633,6 +2791,38 @@ $('#jobskill').on('keydown', function(e) {
 			}
 		});
 	</script>
+	<!-- ========== AI MCQ MODAL ========== -->
+<div id="mcqOverlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:9999; overflow-y:auto;">
+  <div style="background:#fff; max-width:800px; margin:40px auto; border-radius:12px; padding:30px; position:relative;">
+    <div style="background:linear-gradient(135deg,#00c0ef,#0074d9); color:#fff; padding:20px 25px; border-radius:8px; margin-bottom:25px;">
+      <h3 style="margin:0; font-size:20px;"> Interview Questions</h3>
+      <p style="margin:5px 0 0; opacity:0.85; font-size:13px;">Review the questions generated for this job post. Approve to save or Reject to go back.</p>
+    </div>
+    <div id="mcqContent"></div>
+    <div style="display:flex; gap:15px; justify-content:center; margin-top:30px;">
+      <button type="button" id="approveBtn" style="background:#28a745; color:#fff; border:none; padding:12px 40px; border-radius:6px; font-size:16px; font-weight:600; cursor:pointer;">✔ Approve & Post Job</button>
+      <button type="button" id="rejectBtn" style="background:#dc3545; color:#fff; border:none; padding:12px 40px; border-radius:6px; font-size:16px; font-weight:600; cursor:pointer;">✘ Reject & Go Back</button>
+    </div>
+  </div>
+</div>
+
+<!-- Loading Overlay -->
+<div id="aiLoadingOverlay" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:9998; text-align:center;">
+  <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); color:#fff;">
+    <!-- <div style="font-size:50px; animation:spin 1s linear infinite;">⚙️</div> -->
+    <p style="font-size:18px; margin-top:15px; font-weight:600;">Generating Questions...</p>
+    <p style="font-size:13px; opacity:0.8;">Please wait while we generate the questions for you..</p>
+  </div>
+</div>
+
+<style>
+@keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+.mcq-card { background:#f8f9ff; border:1.5px solid #dce4f5; border-radius:10px; padding:18px; margin-bottom:18px; }
+.mcq-card .q-num { color:#0074d9; font-weight:700; font-size:13px; margin-bottom:6px; }
+.mcq-card .q-text { font-size:15px; font-weight:600; color:#222; margin-bottom:12px; }
+.mcq-option { padding:8px 14px; border-radius:6px; margin:4px 0; font-size:14px; background:#fff; border:1px solid #ddd; }
+.mcq-answer { margin-top:10px; padding:8px 14px; background:#e8f5e9; border-left:4px solid #28a745; border-radius:4px; font-size:13px; color:#1b5e20; font-weight:600; }
+</style>
 
 </body>
 

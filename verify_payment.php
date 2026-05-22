@@ -22,7 +22,7 @@ function sendPaymentMail($to, $subject, $body, $embeddedImages = []) {
 
     try {
         $mail->isSMTP();
-        $mail->Host       = 'smtp.gmail.com';
+        $mail->Host       = 'udhyog.com';
         $mail->SMTPAuth   = true;
         $mail->Username   = 'services@udhyog.com';
         $mail->Password   = 'Udhyog@2026';
@@ -341,7 +341,7 @@ $invoice_due_date = $plan_expiry ? date('d-M-Y', strtotime($plan_expiry)) : $inv
               <td style='font-size:11px;'><strong>Invoice No.</strong><br>{$invoice_no}</td>
               <td style='font-size:11px;'><strong>Invoice Date</strong><br>{$invoice_date}</td>
               <td style='font-size:11px;'><strong>Place of Supply</strong><br>Tamil Nadu (33)</td>
-              <td style='font-size:11px;'><strong>Due Date</strong><br>{$invoice_date}</td>
+              <td style='font-size:11px;'><strong>Due Date</strong><br>{$plan_expiry_date}</td>
             </tr>
           </table>
 

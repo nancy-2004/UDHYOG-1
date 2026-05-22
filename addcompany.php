@@ -15,24 +15,24 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 }
 
 // ========== 1. reCAPTCHA CHECK ==========
-// $recaptcha_response = isset($_POST['recaptcha_response']) ? $_POST['recaptcha_response'] : '';
+$recaptcha_response = isset($_POST['recaptcha_response']) ? $_POST['recaptcha_response'] : '';
 
-// if (empty($recaptcha_response)) {
-//     $_SESSION['registerError'] = "Please verify that you are not a robot.";
-//     header("Location: register-company.php");
-//     exit();
-// }
+if (empty($recaptcha_response)) {
+    $_SESSION['registerError'] = "Please verify that you are not a robot.";
+    header("Location: register-company.php");
+    exit();
+}
 
-// $secret_key    = '6Lc99uUsAAAAAOi8OsYTXDyPr8LQqirO9mhXnnWF';
-// $verify_url    = 'https://www.google.com/recaptcha/api/siteverify';
-// $response      = file_get_contents($verify_url . '?secret=' . $secret_key . '&response=' . $recaptcha_response);
-// $response_data = json_decode($response);
+$secret_key    = '6Lc99uUsAAAAAOi8OsYTXDyPr8LQqirO9mhXnnWF';
+$verify_url    = 'https://www.google.com/recaptcha/api/siteverify';
+$response      = file_get_contents($verify_url . '?secret=' . $secret_key . '&response=' . $recaptcha_response);
+$response_data = json_decode($response);
 
-// if (!$response_data->success) {
-//     $_SESSION['registerError'] = "reCAPTCHA verification failed. Please try again.";
-//     header("Location: register-company.php");
-//     exit();
-// }
+if (!$response_data->success) {
+    $_SESSION['registerError'] = "reCAPTCHA verification failed. Please try again.";
+    header("Location: register-company.php");
+    exit();
+}
 
 // ========== 2. ESCAPE ALL INPUTS ==========
 $companyname = mysqli_real_escape_string($conn, $_POST['companyname']);
@@ -88,10 +88,10 @@ if ($conn->query($sql)) {
         $mail = new PHPMailer(true);
 
         $mail->isSMTP();
-        $mail->Host       = 'smtp.gmail.com';
+        $mail->Host       = 'udhyog.com';
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'celshiyanancy@gmail.com'; // Gmail used to send
-        $mail->Password   = 'ifmjgadthcpwmlns';        // Gmail App Password
+        $mail->Username   = 'services@udhyog.com'; // Gmail used to send
+        $mail->Password   = 'Udhyog@2026';        // Gmail App Password
         $mail->SMTPSecure = 'tls';
         $mail->Port       = 587;
         $mail->CharSet    = 'UTF-8';

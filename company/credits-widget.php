@@ -68,7 +68,12 @@ if ($hasResumeDatabaseService) {
     <div class="credits-usage">
         <span><?php echo htmlspecialchars($usedCreditsLabel); ?> <?php echo $usedCredits === 1 ? 'credit used' : 'credits used'; ?></span>
     </div>
-    <small>Remaining <?php echo htmlspecialchars($availableCredits); ?> <?php echo $availableCredits === 1 ? 'credit' : 'credits'; ?><br><?php echo $expiresOn ? ' will expire on ' . htmlspecialchars($expiresOn) : ' expiry date not set'; ?></small>
+    <small>
+ <small>
+    Remaining <?php echo htmlspecialchars($availableCredits); ?> 
+    <?php echo $availableCredits === 1 ? 'credit' : 'credits'; ?>
+    <?php echo $expiresOn ? ' will expire on <br>' . htmlspecialchars($expiresOn) : ' expiry date not set'; ?>
+</small>
 <?php } ?>
             </div>
         </div>

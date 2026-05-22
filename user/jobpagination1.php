@@ -89,7 +89,7 @@ if ($result->num_rows > 0) {
 ?>
         <div class="card p-3 shadow-sm" style="padding: 8px;">
           <h4 class="card-title text-primary text-uppercase mb-3">
-            <a href="../view-job-post.php?id=<?php echo $row['id_jobpost']; ?>" class="text-decoration-none">
+            <a href="view-job-post.php?id=<?php echo $row['id_jobpost']; ?>" class="text-decoration-none">
               <?php echo strtoupper($row['jobtitle']); ?>
             </a>
           </h4>
@@ -119,7 +119,7 @@ if ($result->num_rows > 0) {
           </div>
 
           <div class="mt-3">
-            <a href="../view-job-post.php?id=<?php echo $row['id_jobpost']; ?>"
+            <a href="view-job-post.php?id=<?php echo $row['id_jobpost']; ?>"
               class="btn btn-primary text-uppercase w-100">
               Apply Now
             </a>

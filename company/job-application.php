@@ -27,12 +27,35 @@ if ($current_page < 1) $current_page = 1;
 $offset = ($current_page - 1) * $per_page;
 $job_id = isset($_GET['id']) ? (int)$_GET['id'] : 0;
 
-// Get total applicant count
-$count_sql = "SELECT COUNT(*) as total FROM apply_job_post 
-              WHERE id_company='" . $_SESSION['id_company'] . "' AND id_jobpost='$job_id'";
+// MCQ score filter
+$score_filter = isset($_GET['score']) && $_GET['score'] !== '' ? (int)$_GET['score'] : '';
+
+// Always LEFT JOIN so pre-MCQ applicants (no row in job_mcq_attempts) are never lost
+$score_join = "LEFT JOIN job_mcq_attempts jma 
+               ON jma.id_user = apply_job_post.id_user 
+               AND jma.id_jobpost = apply_job_post.id_jobpost";
+
+if ($score_filter !== '') {
+    // Exact score selected: show that score only + pre-MCQ applicants always
+    $score_condition = "AND (
+        (jma.status = 'passed' AND jma.score = $score_filter)
+        OR jma.id IS NULL
+    )";
+} else {
+    // Default: show passed applicants + pre-MCQ applicants (failed always hidden)
+    $score_condition = "AND (jma.status = 'passed' OR jma.id IS NULL)";
+}
+
+// Count with filter applied
+$count_sql = "SELECT COUNT(*) as total 
+              FROM apply_job_post 
+              $score_join
+              WHERE apply_job_post.id_company='" . (int)$_SESSION['id_company'] . "' 
+              AND apply_job_post.id_jobpost='$job_id'
+              $score_condition";
 $count_result = $conn->query($count_sql);
-$total_rows = $count_result->fetch_assoc()['total'];
-$total_pages = ceil($total_rows / $per_page);
+$total_rows   = $count_result->fetch_assoc()['total'];
+$total_pages  = ceil($total_rows / $per_page);
 ?>
 
 <!DOCTYPE html>
@@ -67,7 +90,6 @@ $total_pages = ceil($total_rows / $per_page);
     <link href="https://cdn.datatables.net/buttons/1.2.2/css/buttons.dataTables.css" rel="stylesheet" />
     <link href="../css/modern-ui-enhancements.css" rel="stylesheet">
     <link href="../css/loading-screen.css" rel="stylesheet">
-    <link href="css/credits-widget.css" rel="stylesheet">
 </head>
 <style>
 <style>
@@ -430,6 +452,41 @@ $total_pages = ceil($total_rows / $per_page);
     right: 0 !important;
     left: auto !important;
 }
+/* Hide the fake nice-select arrow on score filter */
+select[name="score"] + .nice-select {
+    display: none !important;
+}
+#score-filter + .nice-select { display: none !important; }
+#score-filter { 
+    color: #333 !important; 
+    font-family: 'Poppins', sans-serif !important;
+    -webkit-appearance: menulist !important; 
+    appearance: auto !important;
+}
+/* Nuclear option - hide ALL nice-select fake elements near score filter */
+#score-filter ~ .nice-select,
+#score-filter + .nice-select,
+form .nice-select {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    position: absolute !important;
+}
+
+/* Make the real select fully visible */
+#score-filter {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #333 !important;
+    font-family: 'Poppins', sans-serif !important;
+    -webkit-appearance: menulist !important;
+    appearance: auto !important;
+    width: auto !important;
+    height: 36px !important;
+}
 </style>
 
 
@@ -456,7 +513,7 @@ $total_pages = ceil($total_rows / $per_page);
                         </li>
                         <li class="menu-has-children"><a href="#">SERVICES</a>
                             <ul>
-                                <li><a href="../resumedatabase.php">Resume Database</a></li>
+                                <li><a href="https://www.udhyog.com/Resume%20database/index.php">Resume Database</a></li>
                                 <li><a href="https://www.udhyog.com/Resume%20database/job-flash/index.php">Jobs Flash</a></li>
                                 <li><a href="../contactus.php">Head Hunting</a></li>
                                 <li><a href="../rec_hiresupport.php">Hiring Support</a></li>
@@ -487,7 +544,6 @@ $total_pages = ceil($total_rows / $per_page);
                                 <li><a href="../contactus.php">CSR Activities</a></li>
                             </ul>
                         </li>					                 				          
-                        <?php include("credits-widget.php"); ?>
                         <li class="menu-has-children">
                             <a class="nav-link p-0" href="#">
                                 <?php
@@ -578,13 +634,21 @@ $total_pages = ceil($total_rows / $per_page);
                         <tbody>
                             <?php
                             // Full list for export (no pagination limit)
-                            $sql_export = "SELECT * FROM job_post INNER JOIN apply_job_post 
-                                ON job_post.id_jobpost=apply_job_post.id_jobpost  
-                                INNER JOIN users ON users.id_user=apply_job_post.id_user 
-                                WHERE apply_job_post.id_company='$_SESSION[id_company]' AND apply_job_post.id_jobpost='$job_id'";
-                            $result_export = $conn->query($sql_export);
-                            if($result_export->num_rows > 0) {
-                                while($row = $result_export->fetch_assoc()) {
+                  $sql_export = "SELECT apply_job_post.*, job_post.*, users.*,
+                      jma.score AS mcq_score, jma.status AS mcq_status
+               FROM job_post 
+               INNER JOIN apply_job_post ON job_post.id_jobpost = apply_job_post.id_jobpost  
+               INNER JOIN users ON users.id_user = apply_job_post.id_user
+               LEFT JOIN job_mcq_attempts jma 
+                   ON jma.id_user = apply_job_post.id_user 
+                   AND jma.id_jobpost = apply_job_post.id_jobpost
+               WHERE apply_job_post.id_company='" . (int)$_SESSION['id_company'] . "' 
+               AND apply_job_post.id_jobpost='$job_id'
+               $score_condition
+               ORDER BY jma.score DESC";
+$result_export = $conn->query($sql_export);
+if($result_export->num_rows > 0) {
+    while($row = $result_export->fetch_assoc()) {
                             ?>
                             <tr>                            
                                 <td><h6><a href="user-application.php?id=<?php echo $row['id_user']; ?>&id_jobpost=<?php echo $row['id_jobpost']; ?>"><?php echo $row['firstname']; ?> - Download Resume</a></h6></td>	
@@ -605,19 +669,78 @@ $total_pages = ceil($total_rows / $per_page);
                     </table>
 
                     <?php
-                    // Paginated query for card display
-                    $sql = "SELECT * FROM job_post INNER JOIN apply_job_post 
-                        ON job_post.id_jobpost=apply_job_post.id_jobpost  
-                        INNER JOIN users ON users.id_user=apply_job_post.id_user 
-                        WHERE apply_job_post.id_company='$_SESSION[id_company]' AND apply_job_post.id_jobpost='$job_id'
-                        LIMIT $per_page OFFSET $offset";
-                    $result = $conn->query($sql);
+                    ?>
+                    <!-- // Paginated query for card display -->
+ <!-- MCQ Score Filter UI -->
+<div style="background:#fff; border:1px solid #e4e9f2; border-radius:8px; padding:14px 18px; margin-bottom:16px;">
+    <form method="GET" action="" style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+        <input type="hidden" name="id" value="<?php echo $job_id; ?>">
+        <label style="font-weight:600; margin:0; color:#263238;">Filter by Test Scores:</label>
+<select name="score" id="score-filter" class="form-control"
+        style="width:auto; display:inline-block; height:36px; border-radius:4px; 
+               color:#333 !important; background-color:#fff !important;
+               font-family:'Poppins',sans-serif !important;
+               -webkit-appearance:menulist !important; appearance:auto !important;">
+            <option value="">All Applicants</option>
+            <?php for ($s = 10; $s >= 1; $s--): ?>
+                <option value="<?php echo $s; ?>" <?php if($score_filter === $s) echo 'selected'; ?>>
+                    Score: <?php echo $s; ?>/10
+                </option>
+            <?php endfor; ?>
+        </select>
+        <button type="submit" 
+                style="background:#21c388; color:#fff; font-weight:600; border:0; 
+                       padding:7px 18px; border-radius:4px; cursor:pointer; height:36px;">
+            Apply
+        </button>
+        <?php if($score_filter !== ''): ?>
+            <a href="?id=<?php echo $job_id; ?>" 
+               style="color:#dc3545; font-size:13px; text-decoration:none;">✕ Clear</a>
+        <?php endif; ?>
+    </form>
+</div>
 
-                    if($result->num_rows > 0) {
-                        while($row = $result->fetch_assoc()) {
+<?php
+// Paginated query for card display
+$sql = "SELECT apply_job_post.*, job_post.*, users.*,
+               jma.score AS mcq_score, jma.status AS mcq_status
+        FROM job_post 
+        INNER JOIN apply_job_post ON job_post.id_jobpost = apply_job_post.id_jobpost  
+        INNER JOIN users ON users.id_user = apply_job_post.id_user
+        LEFT JOIN job_mcq_attempts jma 
+            ON jma.id_user = apply_job_post.id_user 
+            AND jma.id_jobpost = apply_job_post.id_jobpost
+        WHERE apply_job_post.id_company='" . (int)$_SESSION['id_company'] . "' 
+        AND apply_job_post.id_jobpost='$job_id'
+        $score_condition
+        ORDER BY jma.score DESC
+        LIMIT $per_page OFFSET $offset";
+$result = $conn->query($sql);
+
+if($result->num_rows > 0) {
+    while($row = $result->fetch_assoc()) {
                     ?>
                     <div class="single-post" id="example">								
-                        <h6><a href="user-application.php?id=<?php echo $row['id_user']; ?>&id_jobpost=<?php echo $row['id_jobpost']; ?>"><?php echo $row['firstname']; ?> - Download Resume</a></h6>
+                       <h6>
+    <a href="user-application.php?id=<?php echo $row['id_user']; ?>&id_jobpost=<?php echo $row['id_jobpost']; ?>">
+        <?php echo $row['firstname']; ?> - Download Resume
+    </a>
+    <?php if (!is_null($row['mcq_score'])): ?>
+        <span style="display:inline-block;
+            background:<?php echo $row['mcq_score'] >= 9 ? '#28a745' : ($row['mcq_score'] >= 7 ? '#21c388' : '#17a2b8'); ?>;
+            color:#fff; font-size:11px; font-weight:700;
+            padding:2px 9px; border-radius:12px; margin-left:8px; vertical-align:middle;">
+            SCORE: <?php echo $row['mcq_score']; ?>/10
+        </span>
+    <?php else: ?>
+        <span style="display:inline-block; background:#adb5bd;
+            color:#fff; font-size:11px; font-weight:700;
+            padding:2px 9px; border-radius:12px; margin-left:8px; vertical-align:middle;"
+            title="Previous Applicants">
+            Pre-MCQ
+        </span>
+    <?php endif; ?>
+</h6>
                         <p><?php echo $row['loc']; ?></p>
                         <div class="bottom-meta">
                             <div class="user-details row align-items-center">
@@ -669,29 +792,29 @@ $total_pages = ceil($total_rows / $per_page);
                     ?>
 
                     <!-- Pagination -->
-                    <?php if ($total_pages >= 1): ?>
-                    <div class="pagination-wrap">
-                        <?php if ($current_page > 1): ?>
-                            <a href="?id=<?php echo $job_id; ?>&pg=<?php echo $current_page - 1; ?>">&laquo; Prev</a>
-                        <?php endif; ?>
+<?php if ($total_pages >= 1): ?>
+<div class="pagination-wrap">
+    <?php if ($current_page > 1): ?>
+        <a href="?id=<?php echo $job_id; ?>&score=<?php echo $score_filter; ?>&pg=<?php echo $current_page - 1; ?>">&laquo; Prev</a>
+    <?php endif; ?>
 
-                        <?php for ($i = 1; $i <= $total_pages; $i++): ?>
-                            <a href="?id=<?php echo $job_id; ?>&pg=<?php echo $i; ?>" 
-                               class="<?php echo $i == $current_page ? 'active-page' : ''; ?>">
-                                <?php echo $i; ?>
-                            </a>
-                        <?php endfor; ?>
+    <?php for ($i = 1; $i <= $total_pages; $i++): ?>
+        <a href="?id=<?php echo $job_id; ?>&score=<?php echo $score_filter; ?>&pg=<?php echo $i; ?>"
+           class="<?php echo $i == $current_page ? 'active-page' : ''; ?>">
+            <?php echo $i; ?>
+        </a>
+    <?php endfor; ?>
 
-                        <?php if ($current_page < $total_pages): ?>
-                            <a href="?id=<?php echo $job_id; ?>&pg=<?php echo $current_page + 1; ?>">Next &raquo;</a>
-                        <?php endif; ?>
+    <?php if ($current_page < $total_pages): ?>
+        <a href="?id=<?php echo $job_id; ?>&score=<?php echo $score_filter; ?>&pg=<?php echo $current_page + 1; ?>">Next &raquo;</a>
+    <?php endif; ?>
 
-                        <div class="page-info">
-                            Page <?php echo $current_page; ?> of <?php echo $total_pages; ?>
-                            (<?php echo $total_rows; ?> total applicants)
-                        </div>
-                    </div>
-                    <?php endif; ?>
+    <div class="page-info">
+        Page <?php echo $current_page; ?> of <?php echo $total_pages; ?>
+        (<?php echo $total_rows; ?> total applicants)
+    </div>
+</div>
+<?php endif; ?>
 
                 </div>
 
@@ -822,7 +945,6 @@ $total_pages = ceil($total_rows / $per_page);
     <script src="js/jquery.nice-select.min.js"></script>			
     <script src="js/parallax.min.js"></script>		
     <script src="js/mail-script.js"></script>	
-    <script src="js/credits-widget.js"></script>
     <script src="js/main.js"></script>	
     <script src="https://cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.1.3/jszip.min.js"></script>
@@ -892,28 +1014,30 @@ $total_pages = ceil($total_rows / $per_page);
     <script>
     $(document).ready(function() {
         // Destroy nice-select on status dropdowns
-        function destroyNiceSelect() {
-            $('.status-wrap select').each(function() {
-                $(this).next('.nice-select').remove();
-                $(this).css({
-                    'display': 'block',
-                    'visibility': 'visible',
-                    'opacity': '1',
-                    'position': 'relative',
-                    'z-index': '9999',
-                    '-webkit-appearance': 'menulist',
-                    'appearance': 'auto',
-                    'height': '38px',
-                    'color': '#333',
-                    'background-color': '#fff',
-                    'padding': '6px 12px',
-                    'border': '1px solid #ccc',
-                    'border-radius': '4px',
-                    'width': '100%'
-                });
-            });
-        }
-
+function destroyNiceSelect() {
+    // Target BOTH status selects AND the score filter select
+    $('.status-wrap select, select[name="score"]').each(function() {
+        $(this).next('.nice-select').remove();
+        $(this).css({
+            'display': 'block',
+            'visibility': 'visible',
+            'opacity': '1',
+            'position': 'relative',
+            'z-index': '9999',
+            '-webkit-appearance': 'menulist',
+            'appearance': 'auto',
+            'height': '38px',
+            'color': '#333',
+            'background-color': '#fff',
+            'padding': '6px 12px',
+            'border': '1px solid #ccc',
+            'border-radius': '4px',
+            'width': '100%',
+            'font-family': 'Poppins, sans-serif',
+            'font-size': '14px'
+        });
+    });
+}
         destroyNiceSelect();
         setTimeout(destroyNiceSelect, 100);
         setTimeout(destroyNiceSelect, 300);

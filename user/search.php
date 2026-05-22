@@ -73,7 +73,7 @@ if ($result && $result->num_rows > 0) {
                     <div class="single-job-post">
                         <div class="address">
                             <h6>
-                                <a href="../view-job-post.php?id=<?php echo $row['id_jobpost']; ?>">
+                                <a href="view-job-post.php?id=<?php echo $row['id_jobpost']; ?>">
                                     <?php echo strtoupper($row['jobtitle']); ?>
                                 </a>
                             </h6>
@@ -91,7 +91,7 @@ if ($result && $result->num_rows > 0) {
                             <p>Location : <?php echo $row1['city']; ?></p>
 
                             <p>
-                                <a href=view-job-post.php?id=<?php echo $row['id_jobpost']; ?>"
+                                <a href="view-job-post.php?id=<?php echo $row['id_jobpost']; ?>"
                                    class="button button-box button-black">
                                    APPLY NOW
                                 </a>
@@ -123,7 +123,7 @@ if ($result && $result->num_rows > 0) {
                         <div class="address">
 
                             <h6>
-                                <a href="../view-job-post.php?id=<?php echo $row['id_jobpost']; ?>">
+                                <a href="view-job-post.php?id=<?php echo $row['id_jobpost']; ?>">
                                     <?php echo strtoupper($row['jobtitle']); ?>
                                 </a>
                             </h6>
@@ -141,7 +141,7 @@ if ($result && $result->num_rows > 0) {
                             <p>Location : <?php echo $row1['city']; ?></p>
 
                             <p>
-                                <a href="../view-job-post.php?id=<?php echo $row['id_jobpost']; ?>"
+                                <a href="view-job-post.php?id=<?php echo $row['id_jobpost']; ?>"
                                    class="button button-box button-black">
                                    APPLY NOW
                                 </a>

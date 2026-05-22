@@ -62,13 +62,15 @@ if (isset($_POST['email']) && isset($_POST['password'])) {
     $_SESSION['id_user'] = $row['id_user'];
     $_SESSION['email']   = $row['email'];
 
-    if (isset($_SESSION['callFrom'])) {
-        $location = $_SESSION['callFrom'];
-        unset($_SESSION['callFrom']);
-        header("Location: " . $location);
-    } else {
-        header("Location: user/index.php");
-    }
+ if (!empty($_GET['redirect'])) {
+    header("Location: " . $_GET['redirect']);
+} elseif (isset($_SESSION['callFrom'])) {
+    $location = $_SESSION['callFrom'];
+    unset($_SESSION['callFrom']);
+    header("Location: " . $location);
+} else {
+    header("Location: user/index.php");
+}
     exit();
 
 } else {

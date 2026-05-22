@@ -19,7 +19,22 @@ if (!empty($_GET['job'])) {
     if ($decrypted_id && is_numeric($decrypted_id)) {
         $public_job_id = (int) $decrypted_id;
     } else {
+        $job_slug_parts = explode('-', trim($_GET['job']));
+        $last_slug_part = end($job_slug_parts);
+        if (is_numeric($last_slug_part)) {
+            $public_job_id = (int) $last_slug_part;
+        }
+    }
+
+    if (!$public_job_id) {
         $matched_id = findJobPostIdByDescriptionSlug($conn, $_GET['job']);
+        if ($matched_id && is_numeric($matched_id)) {
+            $public_job_id = (int) $matched_id;
+        }
+    }
+
+    if (!$public_job_id) {
+        $matched_id = findJobPostIdByTitleSlug($conn, $_GET['job']);
         if ($matched_id && is_numeric($matched_id)) {
             $public_job_id = (int) $matched_id;
         }

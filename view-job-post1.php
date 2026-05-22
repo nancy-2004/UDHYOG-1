@@ -22,6 +22,49 @@ function indianFormat($num) {
 
 //Including Database Connection From db.php file to avoid rewriting in all files
 require_once("db.php");
+require_once("company/encrypt_helper.php");
+
+function resolvePublicJobPostId($conn) {
+    if (!empty($_GET['job'])) {
+        $jobSlug = trim($_GET['job']);
+
+        $decodedId = decodeJobSlug($jobSlug);
+        if ($decodedId && is_numeric($decodedId)) {
+            return (int) $decodedId;
+        }
+
+        $parts = explode('-', $jobSlug);
+        $lastPart = end($parts);
+        if (is_numeric($lastPart)) {
+            return (int) $lastPart;
+        }
+
+        $matchedId = findJobPostIdByDescriptionSlug($conn, $jobSlug);
+        if ($matchedId && is_numeric($matchedId)) {
+            return (int) $matchedId;
+        }
+
+        $matchedId = findJobPostIdByTitleSlug($conn, $jobSlug);
+        if ($matchedId && is_numeric($matchedId)) {
+            return (int) $matchedId;
+        }
+    }
+
+    if (!empty($_GET['id'])) {
+        if (is_numeric($_GET['id'])) {
+            return (int) $_GET['id'];
+        }
+
+        $decodedId = decryptId($_GET['id']);
+        if ($decodedId && is_numeric($decodedId)) {
+            return (int) $decodedId;
+        }
+    }
+
+    return 0;
+}
+
+$public_job_id = resolvePublicJobPostId($conn);
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -56,6 +99,44 @@ require_once("db.php");
   <link rel="stylesheet" href="css1/main.css">
 
   <link rel="stylesheet" href="css/modern-ui-enhancements.css">
+  <?php
+// Get job data for meta tags early
+$meta_job_id = $public_job_id;
+
+$meta_row = null;
+if ($meta_job_id) {
+    $meta_sql = "SELECT job_post.*, company.companyname, company.logo 
+                 FROM job_post 
+                 LEFT JOIN company ON job_post.id_company = company.id_company 
+                 WHERE id_jobpost = '$meta_job_id'";
+    $meta_result = $conn->query($meta_sql);
+    if ($meta_result && $meta_result->num_rows > 0) {
+        $meta_row = $meta_result->fetch_assoc();
+    }
+}
+
+$og_title    = $meta_row ? $meta_row['jobtitle'] . ' - ' . $meta_row['joblocation'] . ' - ' . $meta_row['companyname'] : 'Job Opening - Udhyog';
+$og_desc     = $meta_row ? strip_tags(substr($meta_row['description'], 0, 150)) . ' Apply Now!' : 'Find jobs on Udhyog.com';
+$og_image    = $meta_row && !empty($meta_row['logo']) ? 'https://www.udhyog.com/uploads/logo/' . $meta_row['logo'] : 'https://www.udhyog.com/img/udhyog.png';
+$og_url      = 'https://www.udhyog.com/' . $_SERVER['REQUEST_URI'];
+?>
+
+<!-- Open Graph Meta Tags -->
+<meta property="og:type"        content="website">
+<meta property="og:title"       content="<?php echo htmlspecialchars($og_title); ?>">
+<meta property="og:description" content="<?php echo htmlspecialchars($og_desc); ?>">
+<meta property="og:image"       content="<?php echo $og_image; ?>">
+<meta property="og:url"         content="<?php echo $og_url; ?>">
+<meta property="og:site_name"   content="Udhyog.com">
+
+<!-- Twitter Card -->
+<meta name="twitter:card"        content="summary">
+<meta name="twitter:title"       content="<?php echo htmlspecialchars($og_title); ?>">
+<meta name="twitter:description" content="<?php echo htmlspecialchars($og_desc); ?>">
+<meta name="twitter:image"       content="<?php echo $og_image; ?>">
+
+<!-- Page Title -->
+<title><?php echo htmlspecialchars($og_title); ?></title>
 
 </head>
 <style>
@@ -574,12 +655,12 @@ require_once("db.php");
 
     <?php
 
-    $sql = "SELECT * FROM job_post 
-LEFT JOIN company 
-ON job_post.id_company = company.id_company 
-WHERE id_jobpost='$_GET[id]'";
+$sql = "SELECT * FROM job_post 
+    LEFT JOIN company 
+    ON job_post.id_company = company.id_company 
+    WHERE id_jobpost='" . intval($public_job_id) . "'";
     $result = $conn->query($sql);
-    if ($result->num_rows > 0) {
+    if ($result && $result->num_rows > 0) {
       while ($row = $result->fetch_assoc()) {
     ?>
 
@@ -664,14 +745,22 @@ WHERE id_jobpost='$_GET[id]'";
                   </span>
 
                 </div>
-                <div class="mt-6">
-                  <a href="register-candidates.php" class="btn btn-secondary">
-                    Register to apply
-                  </a>
-                  <a href="login-candidates.php" class="btn btn-primary">
-                    Apply
-                  </a>
-                </div>
+         <div class="mt-6">
+  <a href="register-candidates.php" class="btn btn-secondary">
+    Register to apply
+  </a>
+  <a href="login-candidates.php?redirect=<?php echo urlencode('view-job-post.php?id=' . $row['id_jobpost']); ?>" class="btn btn-primary">
+    Apply
+  </a>
+<?php
+$desc_slug = strtolower(preg_replace('/[^A-Za-z0-9-]+/', '-', trim(substr(strip_tags(stripcslashes($row['description'])), 0, 50))));
+$desc_slug = trim($desc_slug, '-');
+$job_id = $row['id_jobpost'];
+?>
+<button onclick="copyLink()" class="btn btn-default" id="copyBtn" style="margin:10px;">
+    <i class="fa fa-copy"></i> Copy Link
+</button>
+</div>
               </div>
             </div>
 
@@ -747,9 +836,9 @@ WHERE id_jobpost='$_GET[id]'";
 
         <?php
       }
-    } else {
-
-      $sql = "SELECT * FROM job_post INNER JOIN consultant ON job_post.id_consultant=consultant.id_consultant WHERE id_jobpost='$_GET[id]'";
+} else {
+      $get_id = isset($_GET['id']) ? intval($_GET['id']) : 0;
+      $sql = "SELECT * FROM job_post INNER JOIN consultant ON job_post.id_consultant=consultant.id_consultant WHERE id_jobpost='$get_id'";
       $result = $conn->query($sql);
       if ($result->num_rows > 0) {
         while ($row = $result->fetch_assoc()) {
@@ -869,6 +958,43 @@ WHERE id_jobpost='$_GET[id]'";
       }
     });
   </script>
+<script>
+function copyLink() {
+    var jobSlug = "<?php echo $desc_slug . '-' . $job_id; ?>";
+   var basePath = "<?php $basePath = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'])), '/'); echo $basePath === '' || $basePath === '.' ? '' : $basePath; ?>";
+   var jobUrl = window.location.protocol + '//' + window.location.host + basePath + '/view-job-post1.php?job=' + jobSlug;
+
+    function showCopied() {
+        var btn = document.getElementById('copyBtn');
+        btn.innerHTML = '<i class="fa fa-check"></i> Copied!';
+        btn.classList.remove('btn-default');
+        btn.classList.add('btn-success');
+        setTimeout(function() {
+            btn.innerHTML = '<i class="fa fa-copy"></i> Copy Link';
+            btn.classList.remove('btn-success');
+            btn.classList.add('btn-default');
+        }, 2000);
+    }
+
+    function fallbackCopy() {
+        var temp = document.createElement('textarea');
+        temp.value = jobUrl;
+        temp.style.position = 'fixed';
+        temp.style.opacity = '0';
+        document.body.appendChild(temp);
+        temp.focus();
+        temp.select();
+        try { document.execCommand('copy'); showCopied(); } catch(e) {}
+        document.body.removeChild(temp);
+    }
+
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(jobUrl).then(showCopied).catch(fallbackCopy);
+    } else {
+        fallbackCopy();
+    }
+}
+</script>
 
 </body>
 

@@ -17,12 +17,18 @@ function decryptId($token) {
         return false;
     }
 
-    $parts = explode('::', $decoded, 2);
-    if (count($parts) !== 2 || strlen($parts[0]) !== 16 || $parts[1] === '') {
-        return false;
+    if (strlen($decoded) > 18 && substr($decoded, 16, 2) === '::') {
+        $iv = substr($decoded, 0, 16);
+        $encrypted = substr($decoded, 18);
+    } else {
+        $parts = explode('::', $decoded, 2);
+        if (count($parts) !== 2 || strlen($parts[0]) !== 16 || $parts[1] === '') {
+            return false;
+        }
+
+        list($iv, $encrypted) = $parts;
     }
 
-    list($iv, $encrypted) = $parts;
     return openssl_decrypt($encrypted, 'AES-256-CBC', ENCRYPT_KEY, 0, $iv);
 }
 

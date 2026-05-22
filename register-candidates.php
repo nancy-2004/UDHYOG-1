@@ -1598,7 +1598,7 @@ require_once("db.php");
 			if (file.size > 200000)            { showPopup("Resume must be less than 200KB!");   return; }
 		}
 		
-	alert('Please check your inbox AND spam/junk folder for the account activation email from Udhyog.com');
+	alert('Registration successful! Please verify OTP sent to your mobile number');
 
 		// 5. All good → open OTP modal + send SMS
 		openOtpModal();

@@ -1,11 +1,13 @@
 <?php
+error_reporting(E_ALL);
+ini_set('display_errors', 1);
 
 //To Handle Session Variables on This Page
 session_start();
-if (empty($_SESSION['id_user'])) {
+// Allow public access for WhatsApp/social media crawlers and shared links
+$isLoggedIn = !empty($_SESSION['id_user']);
+if (!$isLoggedIn) {
     $_SESSION['callFrom'] = $_SERVER['REQUEST_URI'];
-    header("Location: ../login-candidates.php");
-    exit();
 }
 // Allow public access to view job details (for preview and sharing)
 // Login is required only for actions like applying, saving, etc.
@@ -15,6 +17,9 @@ require_once("../db.php");
 require_once("encrypt_helper.php");
 if (!empty($_GET['id'])) {
     $job_id = decryptId($_GET['id']);
+    if (!$job_id && is_numeric($_GET['id'])) {
+        $job_id = (int)$_GET['id'];
+    }
     if (!is_numeric($job_id)) {
         header("Location: ../index.php");
         exit();
@@ -140,20 +145,18 @@ if ($stmt_og) {
             ? "$jobTitle opportunity at $companyName in $jobLocation. Experience: $experience. $snippet"
             : $snippet;
 
-        if (!empty($og_data['logo']) && file_exists(__DIR__ . '/../uploads/logo/' . $og_data['logo'])) {
-            $scheme = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on') ? 'https' : 'http';
-            $scriptDir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
-            $baseUrl = $scheme . '://' . $_SERVER['HTTP_HOST'] . ($scriptDir !== '' ? $scriptDir : '');
-            $ogImage = $baseUrl . '/../uploads/logo/' . ltrim($og_data['logo'], '/');
-        }
+     if (!empty($og_data['logo']) && file_exists(__DIR__ . '/../uploads/logo/' . $og_data['logo'])) {
+    $scheme = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on') ? 'https' : 'http';
+    $publicBase = rtrim(str_replace('\\', '/', dirname(dirname($_SERVER['SCRIPT_NAME']))), '/');
+    $ogImage = $scheme . '://' . $_SERVER['HTTP_HOST'] . $publicBase . '/uploads/logo/' . ltrim($og_data['logo'], '/');
+}
     }
 }
 
 if (empty($ogImage)) {
     $scheme = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on') ? 'https' : 'http';
-    $scriptDir = rtrim(dirname($_SERVER['SCRIPT_NAME']), '/\\');
-    $baseUrl = $scheme . '://' . $_SERVER['HTTP_HOST'] . ($scriptDir !== '' ? $scriptDir : '');
-    $ogImage = $baseUrl . '/../img/favicon.png';
+    $publicBase = rtrim(str_replace('\\', '/', dirname(dirname($_SERVER['SCRIPT_NAME']))), '/');
+    $ogImage = $scheme . '://' . $_SERVER['HTTP_HOST'] . $publicBase . '/img/favicon.png';
 }
 
 function timeAgo($datetime)
@@ -482,6 +485,25 @@ function timeAgo($datetime)
             /* optional smaller spacing on mobile */
         }
     }
+    /* When no sidebar, center the content nicely */
+.no-sidebar .card {
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+/* .no-sidebar .card {
+    max-width: 900px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+}
+
+/* Remove the pull-right margin override for no-sidebar */
+/* .no-sidebar .pull-right {
+    margin-top: 0 !important;
+    float: none !important;
+} */ 
 </style>
 
 <body class="theme-purple">
@@ -566,20 +588,40 @@ function timeAgo($datetime)
                         </ul>
                     </li>
 
-                    <?php
+                  
 
-                    $sql = "SELECT * FROM users WHERE id_user='$_SESSION[id_user]'";
-                    $result = $conn->query($sql);
-                    if ($result->num_rows > 0) {
-                        while ($row = $result->fetch_assoc()) {
-                    ?>
-                            <li class="dropdown">
-                                <a href="javascript:void(0);" class="dropdown-toggle" data-toggle="dropdown" role="button">
-                                    <b style="font-family: Roboto,sans-serif;font-size:14px;padding-top: 19px;">Hi, <?php $a = $Userpersonal['firstname'];
-                                                                                                                    echo $foo = ucfirst($a); ?><i style="font-size:14px;" class="material-icons">arrow_drop_down</i></b>
-                            <?php }
-                    } ?>
-                                </a>
+             <?php if ($isLoggedIn): ?>
+<?php
+$sql = "SELECT * FROM users WHERE id_user='" . $_SESSION['id_user'] . "'";
+$result = $conn->query($sql);
+if ($result->num_rows > 0) {
+    while ($row = $result->fetch_assoc ()) {
+?>
+        <li class="dropdown">
+            <a href="javascript:void(0);" class="dropdown-toggle" data-toggle="dropdown" role="button">
+                <b style="font-family: Roboto,sans-serif;font-size:14px;padding-top: 19px;">
+                    Hi, <?php echo ucfirst($Userpersonal['firstname']); ?>
+                    <i style="font-size:14px;" class="material-icons">arrow_drop_down</i>
+                </b>
+            </a>
+            <ul class="dropdown-menu">
+                <li class="body">
+                    <ul class="menu">
+                        <li><a href="resume_service.php">Order</a></li>
+                        <li><a href="index.php">My application</a></li>
+                        <li><a href="viewprofile.php">View profile</a></li>
+                        <li><a href="jobs.php">Jobs</a></li>
+                        <li><a href="settings.php">Settings</a></li>
+                        <li><a href="../logout.php">Logout</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+<?php } } ?>
+<?php else: ?>
+       <li><a href="../login-candidates.php" style="font-family: Roboto,sans-serif;font-size:14px;padding-top:7px;"><b>LOGIN</b></a></li>
+<?php endif; ?>
+                                <!-- </a>
                                 <ul class="dropdown-menu">
                                     <li class="body">
                                         <ul class="menu">
@@ -593,14 +635,15 @@ function timeAgo($datetime)
                                     </li>
 
                                 </ul>
-                            </li>
+                            </li> -->
                 </ul>
             </div>
         </div>
     </nav>
     <section>
         <!-- Left Sidebar -->
-        <aside id="leftsidebar" class="sidebar">
+        <?php if ($isLoggedIn): ?>
+<aside id="leftsidebar" class="sidebar">
             <!-- User Info -->
             <div class="user-info">
                 <div class="image">
@@ -723,11 +766,12 @@ function timeAgo($datetime)
             </div>
             <!-- #Menu -->
         </aside>
+<?php endif; ?>
 
 
     </section>
-
-    <section class="content">
+<section class="content <?php echo !$isLoggedIn ? 'no-sidebar' : ''; ?>" 
+         <?php if (!$isLoggedIn): ?>style="margin-left: 0 !important;"<?php endif; ?>>
         <div class="container-fluid">
             <div class="row clearfix">
                 <!-- Task Info -->
@@ -789,6 +833,20 @@ $result1 = $stmt1->get_result();
                                     <p style="font-weight: bold;">Qualification: <span style="font-weight: 400;"><?php echo $row['qualification']; ?></span></p>
                                     <p style="font-weight: bold;">Experience: <span style="font-weight: 400;"><?php echo $row['exp_from']; ?> - <?php echo $row['exp_to']; ?></span></p>
                                 </div>
+                                <?php
+if(isset($_SESSION['mcq_error'])){
+?>
+
+<div class="alert alert-danger" style="margin-top:20px;">
+    <?php
+    echo $_SESSION['mcq_error'];
+    unset($_SESSION['mcq_error']);
+    ?>
+</div>
+
+<?php } ?>
+
+                                
 
                                 <?php
                                 // Check if user is logged in and has already applied
@@ -806,8 +864,48 @@ $result1 = $stmt1->get_result();
                                         </div>
                                     <?php } else { ?>
                                         <div class="margin-top-30">
-                                            <a href="../apply.php?id=<?php echo $row['id_jobpost']; ?>"
-                                                class="pull-right apply-btn">
+                                            <?php
+$disableApply = false;
+
+if (!empty($_SESSION['id_user'])) {
+
+    $stmtFail = $conn->prepare("
+        SELECT * FROM job_mcq_attempts 
+        WHERE id_user=? 
+        AND id_jobpost=? 
+        AND status='failed'
+    ");
+
+    $stmtFail->bind_param("ii", $_SESSION['id_user'], $job_id);
+    $stmtFail->execute();
+
+    $failResult = $stmtFail->get_result();
+
+    if ($failResult->num_rows > 0) {
+        $disableApply = true;
+    }
+}
+?>
+
+<?php if ($disableApply) { ?>
+
+<button class="pull-right apply-btn"
+        disabled
+        style="opacity:0.6;cursor:not-allowed;border:none;">
+    <i class="material-icons">block</i>
+    <span>NOT ELIGIBLE TO APPLY</span>
+</button>
+
+<?php } else { ?>
+
+<a href="job_mcq_test.php?id=<?php echo encryptId($row['id_jobpost']); ?>"
+   class="pull-right apply-btn">
+    <i class="material-icons">quiz</i>
+    <span>TAKE TEST & APPLY</span>
+</a>
+
+<?php } ?>
+                                                <!-- class="pull-right apply-btn">
                                                 <i class="material-icons">send</i>
                                                 <span>APPLY FOR THIS JOB</span>
                                             </a>
@@ -816,7 +914,7 @@ $result1 = $stmt1->get_result();
                                                 <i class="material-icons" style="vertical-align: middle;">phone</i>
                                                 <span>CALL</span>
                                             </a>
-                                        </div>
+                                        </div> -->
                                     <?php } 
                                 } else {
                                     // User not logged in - show login prompt

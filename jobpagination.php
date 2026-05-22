@@ -692,56 +692,66 @@ $sql = "SELECT jp.*, popular.job_count
 
 				<?php } ?>
 				<br>
-				<div class="section-headers">
-					<center>
-						<h2>Recent Candidates</h2>
-					</center>
-				</div>
+			<div class="section-headers">
+	<center>
+		<h2>Recent Candidates</h2>
+	</center>
+</div>
 
-				<?php
-				$sql = "SELECT * FROM users ORDER BY id_user DESC LIMIT 0,5";
-				$result = $conn->query($sql);
-				if ($result->num_rows > 0) {
-					while ($row = $result->fetch_assoc()) {
-				?>
-						<div class="card hover-lift" style="margin-bottom: 15px;">
-							<div class="card-body" style="padding: 15px;">
-								<p style="font-size: 16px; font-weight: 700; color: #1f2937; margin-bottom: 8px;">
-									<?php $a = $row['firstname'];
-									echo $foo = ucwords($a); ?>
-								</p>
-								<p style="font-size: 14px; font-weight: 600; color: #00c0ef; margin-bottom: 10px;">
-									<?php $a = $row['designation'];
-									echo $foo = ucwords($a); ?>
-								</p>
-								<div class="job-meta" style="margin-bottom: 8px;">
-									<span class="job-meta-item" style="font-size: 13px;">
-										<i class="fa fa-graduation-cap"></i> <?php echo $row['quali']; ?>
-									</span>
-								</div>
-								<div class="job-meta" style="margin-bottom: 8px;">
-									<span class="job-meta-item" style="font-size: 13px;">
-										<i class="fa fa-check-circle"></i> <?php $a = $row['skills'];
-																												echo ucfirst($a); ?>
-									</span>
-								</div>
-								<div class="job-meta" style="margin-bottom: 8px;">
-									<span class="job-meta-item" style="font-size: 13px;">
-										<i class="fa fa-map-marker"></i> <?php $a = $row['loc'];
-																											echo $foo = ucwords($a); ?>
-									</span>
-								</div>
-								<div class="job-meta">
-									<span class="job-meta-item" style="font-size: 13px;">
-										<i class="fa fa-briefcase"></i> <?php echo $row['exp']; ?>
-									</span>
-								</div>
-							</div>
-						</div>
-				<?php
+<?php
+$sql = "SELECT * FROM users ORDER BY id_user DESC LIMIT 0,5";
+$result = $conn->query($sql);
+if ($result->num_rows > 0) {
+	while ($row = $result->fetch_assoc()) {
+?>
+<div class="card hover-lift" style="margin-bottom: 15px;">
+	<div class="card-body" style="padding: 15px;">
+		<p style="font-size: 16px; font-weight: 700; color: #1f2937; margin-bottom: 8px;">
+			<?php echo ucwords($row['firstname']); ?>
+		</p>
+		<p style="font-size: 14px; font-weight: 600; color: #00c0ef; margin-bottom: 10px;">
+			<?php echo ucwords($row['designation']); ?>
+		</p>
+		<div class="job-meta" style="margin-bottom: 8px;">
+			<span class="job-meta-item" style="font-size: 13px;">
+				<i class="fa fa-graduation-cap"></i> <?php echo $row['quali']; ?>
+			</span>
+		</div>
+		<div class="job-meta" style="margin-bottom: 8px;">
+			<span class="job-meta-item" style="font-size: 13px;">
+				<i class="fa fa-check-circle"></i> 
+				<?php 
+				$skills = $row['skills'];
+				if (!empty($skills)) {
+					$skillsArray = array_map('trim', explode(',', $skills));
+					$displaySkills = array_slice($skillsArray, 0, 3);
+					$formattedSkills = array_map(function($skill) {
+						return ucfirst(strtolower($skill));
+					}, $displaySkills);
+					echo implode(', ', $formattedSkills);
+					if (count($skillsArray) > 3) {
+						echo '...';
 					}
 				}
 				?>
+			</span>
+		</div>
+		<div class="job-meta" style="margin-bottom: 8px;">
+			<span class="job-meta-item" style="font-size: 13px;">
+				<i class="fa fa-map-marker"></i> <?php echo ucwords($row['loc']); ?>
+			</span>
+		</div>
+		<div class="job-meta">
+			<span class="job-meta-item" style="font-size: 13px;">
+				<i class="fa fa-briefcase"></i> <?php echo $row['exp']; ?>
+			</span>
+		</div>
+	</div>
+</div>
+<?php
+	}
+}
+?>
 			</div>
 		</div>
 	</div>

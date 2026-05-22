@@ -79,6 +79,7 @@ if (isset($_POST)) {
 	$funother = mysqli_real_escape_string($conn, $_POST['funother']);
 	$role = mysqli_real_escape_string($conn, $_POST['role']);
 	$loc_other = mysqli_real_escape_string($conn, $_POST['loc_other']);
+	$mcq_data = isset($_POST['mcq_data']) ? mysqli_real_escape_string($conn, $_POST['mcq_data']) : '';
 	$qualification = implode(', ', (array)$_POST['qualification']);
 	$languagesknown = implode(', ', (array)$_POST['languagesknown']);
 
@@ -99,11 +100,11 @@ if (isset($_POST)) {
 	$createdat = new DateTime("now", new DateTimeZone("Asia/Kolkata"));
 	$createdat = $createdat->format("Y-m-d H:i:s");
 	//Insert Job Post Query 
-	$sql = "INSERT INTO job_post(id_company, jobtitle, website,description, 
-	 min_salary,max_salary,currency,exp_annum, exp_from, exp_to, qualification,skills,jobtype,industrytype,joblocation,hire,languagesknown,email,phone,address,industry,role,fun_area,funother,loc_other,createdat) 
+$sql = "INSERT INTO job_post(id_company, jobtitle, website, description, 
+	 min_salary, max_salary, currency, exp_annum, exp_from, exp_to, qualification, skills, jobtype, industrytype, joblocation, hire, languagesknown, email, phone, address, industry, role, fun_area, funother, loc_other, createdat, mcq_questions) 
 	 VALUES 
-	 ('$_SESSION[id_company]','$jobtitle', '$website','$description', 
-	 '$min_salary', '$max_salary','$currency','$exp_annum','$exp_from','$exp_to', '$qualification','$skills','$jobtype','$industrytype','$joblocation','$hire','$languagesknown','$email','$phone','$address','$industry','$role','$fun_area','$funother','$loc_other', '$createdat')";
+	 ('$_SESSION[id_company]', '$jobtitle', '$website', '$description', 
+	 '$min_salary', '$max_salary', '$currency', '$exp_annum', '$exp_from', '$exp_to', '$qualification', '$skills', '$jobtype', '$industrytype', '$joblocation', '$hire', '$languagesknown', '$email', '$phone', '$address', '$industry', '$role', '$fun_area', '$funother', '$loc_other', '$createdat', '$mcq_data')";
 	if ($conn->query($sql)) {
 		$job_id = $conn->insert_id;
 

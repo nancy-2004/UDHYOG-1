@@ -476,7 +476,7 @@ require_once("db.php");
                   <p class="text-center"><?php echo $_SESSION['loginActiveError']; unset($_SESSION['loginActiveError']); ?></p>
                 <?php } ?>
 
-                <form method="post" action="checklogin.php" autocomplete="on">
+                <form method="post" action="checklogin.php?redirect=<?php echo urlencode($_GET['redirect'] ?? ''); ?>" autocomplete="on">
                   <div class="form-group">
                     <input type="text" class="form-control" id="email" name="email" placeholder="Email or Phone Number" required>
                   </div>

@@ -440,22 +440,27 @@ font-weight:bold;">
 							<div class="alert alert-info">
 <?php
 $total_credits = $company['plan_credits'];
-$used_credits  = $total_credits - $company['resume_credits'];
-$avail_credits = $company['resume_credits'];
+
+if ($company['is_unlimited'] == 1) {
+    $total_credits  = 'Unlimited';
+    $used_credits   = 'N/A';
+    $avail_credits  = 'Unlimited';
+} else {
+    $used_credits  = $total_credits - $company['resume_credits'];
+    $avail_credits = $company['resume_credits'];
+}
 ?>
 
 <div style="font-size:14px; line-height:28px;">
 
-    <?php if(strtolower($total_credits) == 'unlimited') { ?>
-        
+    <?php if ($company['is_unlimited'] == 1) { ?>
+
         <div><strong>Available Credits:</strong> Unlimited!</div>
 
     <?php } else { ?>
 
         <div><strong>Total Credits:</strong> <?php echo $total_credits; ?></div>
-        
         <div><strong>Used Credits:</strong> <?php echo $used_credits; ?></div>
-        
         <div><strong>Available Credits:</strong> <?php echo $avail_credits; ?></div>
 
     <?php } ?>
